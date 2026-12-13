@@ -1,0 +1,82 @@
+projects:
+  # npm (8 high-Scorecard projects, Scorecard >= 6.2)
+  - name: express
+    ecosystem: npm
+    version: "5.3.0"
+    repo: expressjs/express
+
+  - name: fastify
+    ecosystem: npm
+    version: "5.12.9"
+    repo: fastify/fastify
+
+  - name: axios
+    ecosystem: npm
+    version: "1.22.0"
+    repo: axios/axios
+
+  - name: webpack
+    ecosystem: npm
+    version: "5.113.0"
+    repo: webpack/webpack
+
+  - name: yargs
+    ecosystem: npm
+    version: "18.2.1"
+    repo: yargs/yargs
+
+  - name: vite
+    ecosystem: npm
+    version: "8.4.2"
+    repo: vitejs/vite
+
+  - name: eslint
+    ecosystem: npm
+    version: "10.17.0"
+    repo: eslint/eslint
+
+  - name: next
+    ecosystem: npm
+    version: "16.5.1"
+    repo: vercel/next.js
+
+  # PyPI (8 high-Scorecard projects, Scorecard >= 6.3, multi-level runtime trees)
+  - name: apache-airflow
+    ecosystem: pypi
+    version: "3.4.1"
+    repo: apache/airflow
+
+  - name: streamlit
+    ecosystem: pypi
+    version: "1.68.0"
+    repo: streamlit/streamlit
+
+  - name: boto3
+    ecosystem: pypi
+    version: "1.44.23"
+    repo: boto/boto3
+
+  - name: prefect
+    ecosystem: pypi
+    version: "3.9.8"
+    repo: PrefectHQ/prefect
+
+  - name: celery
+    ecosystem: pypi
+    version: "5.7.0"
+    repo: celery/celery
+
+  - name: scrapy
+    ecosystem: pypi
+    version: "2.20.0"
+    repo: scrapy/scrapy
+
+  - name: jupyterlab
+    ecosystem: pypi
+    version: "4.6.7"
+    repo: jupyterlab/jupyterlab
+
+  - name: dbt-core
+    ecosystem: pypi
+    version: "1.12.8"
+    repo: dbt-labs/dbt-core
