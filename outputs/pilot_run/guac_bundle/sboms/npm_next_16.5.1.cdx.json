@@ -1,0 +1,239 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "bear-upgrade-blockers",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "bom-ref": "pkg:npm/next@16.5.1",
+      "name": "next",
+      "version": "16.5.1",
+      "purl": "pkg:npm/next@16.5.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/vercel/next.js"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40next/env@16.5.1",
+      "name": "@next/env",
+      "version": "16.5.1",
+      "purl": "pkg:npm/%40next/env@16.5.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/vercel/next.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40next/safe-image-optimization@0.0.5",
+      "name": "@next/safe-image-optimization",
+      "version": "0.0.5",
+      "purl": "pkg:npm/%40next/safe-image-optimization@0.0.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/vercel-labs/next-safe-image-optimization"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40swc/helpers@0.5.24",
+      "name": "@swc/helpers",
+      "version": "0.5.24",
+      "purl": "pkg:npm/%40swc/helpers@0.5.24",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/swc-project/swc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/baseline-browser-mapping@2.11.44",
+      "name": "baseline-browser-mapping",
+      "version": "2.11.44",
+      "purl": "pkg:npm/baseline-browser-mapping@2.11.44",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/web-platform-dx/baseline-browser-mapping"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/caniuse-lite@1.0.30001832",
+      "name": "caniuse-lite",
+      "version": "1.0.30001832",
+      "purl": "pkg:npm/caniuse-lite@1.0.30001832",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/browserslist/caniuse-lite"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/client-only@0.0.1",
+      "name": "client-only",
+      "version": "0.0.1",
+      "purl": "pkg:npm/client-only@0.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/facebook/react"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/nanoid@3.3.20",
+      "name": "nanoid",
+      "version": "3.3.20",
+      "purl": "pkg:npm/nanoid@3.3.20",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/ai/nanoid"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/picocolors@1.1.1",
+      "name": "picocolors",
+      "version": "1.1.1",
+      "purl": "pkg:npm/picocolors@1.1.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/alexeyraspopov/picocolors"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/postcss@8.5.23",
+      "name": "postcss",
+      "version": "8.5.23",
+      "purl": "pkg:npm/postcss@8.5.23",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/postcss/postcss"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/source-map-js@1.3.0",
+      "name": "source-map-js",
+      "version": "1.3.0",
+      "purl": "pkg:npm/source-map-js@1.3.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/7rulnik/source-map-js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/styled-jsx@5.1.6",
+      "name": "styled-jsx",
+      "version": "5.1.6",
+      "purl": "pkg:npm/styled-jsx@5.1.6",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/vercel/styled-jsx"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:npm/%40next/env@16.5.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40next/safe-image-optimization@0.0.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40swc/helpers@0.5.24",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/baseline-browser-mapping@2.11.44",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/caniuse-lite@1.0.30001832",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/client-only@0.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/nanoid@3.3.20",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/next@16.5.1",
+      "dependsOn": [
+        "pkg:npm/%40next/env@16.5.1",
+        "pkg:npm/%40next/safe-image-optimization@0.0.5",
+        "pkg:npm/%40swc/helpers@0.5.24",
+        "pkg:npm/baseline-browser-mapping@2.11.44",
+        "pkg:npm/caniuse-lite@1.0.30001832",
+        "pkg:npm/postcss@8.5.23",
+        "pkg:npm/styled-jsx@5.1.6"
+      ]
+    },
+    {
+      "ref": "pkg:npm/picocolors@1.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/postcss@8.5.23",
+      "dependsOn": [
+        "pkg:npm/nanoid@3.3.20",
+        "pkg:npm/picocolors@1.1.1",
+        "pkg:npm/source-map-js@1.3.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/source-map-js@1.3.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/styled-jsx@5.1.6",
+      "dependsOn": [
+        "pkg:npm/client-only@0.0.1"
+      ]
+    }
+  ]
+}

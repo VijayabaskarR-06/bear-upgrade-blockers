@@ -1,0 +1,1195 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "bear-upgrade-blockers",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "bom-ref": "pkg:npm/webpack@5.113.0",
+      "name": "webpack",
+      "version": "5.113.0",
+      "purl": "pkg:npm/webpack@5.113.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/webpack/webpack"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40jridgewell/gen-mapping@0.3.13",
+      "name": "@jridgewell/gen-mapping",
+      "version": "0.3.13",
+      "purl": "pkg:npm/%40jridgewell/gen-mapping@0.3.13",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jridgewell/sourcemaps"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40jridgewell/resolve-uri@3.1.3",
+      "name": "@jridgewell/resolve-uri",
+      "version": "3.1.3",
+      "purl": "pkg:npm/%40jridgewell/resolve-uri@3.1.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jridgewell/resolve-uri"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40jridgewell/source-map@0.3.11",
+      "name": "@jridgewell/source-map",
+      "version": "0.3.11",
+      "purl": "pkg:npm/%40jridgewell/source-map@0.3.11",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jridgewell/sourcemaps"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40jridgewell/sourcemap-codec@1.6.0",
+      "name": "@jridgewell/sourcemap-codec",
+      "version": "1.6.0",
+      "purl": "pkg:npm/%40jridgewell/sourcemap-codec@1.6.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jridgewell/sourcemaps"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40jridgewell/trace-mapping@0.3.31",
+      "name": "@jridgewell/trace-mapping",
+      "version": "0.3.31",
+      "purl": "pkg:npm/%40jridgewell/trace-mapping@0.3.31",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jridgewell/sourcemaps"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/estree@1.0.11",
+      "name": "@types/estree",
+      "version": "1.0.11",
+      "purl": "pkg:npm/%40types/estree@1.0.11",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/json-schema@7.0.15",
+      "name": "@types/json-schema",
+      "version": "7.0.15",
+      "purl": "pkg:npm/%40types/json-schema@7.0.15",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/node@26.6.12",
+      "name": "@types/node",
+      "version": "26.6.12",
+      "purl": "pkg:npm/%40types/node@26.6.12",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40webassemblyjs/ast@1.14.1",
+      "name": "@webassemblyjs/ast",
+      "version": "1.14.1",
+      "purl": "pkg:npm/%40webassemblyjs/ast@1.14.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/xtuc/webassemblyjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40webassemblyjs/floating-point-hex-parser@1.13.2",
+      "name": "@webassemblyjs/floating-point-hex-parser",
+      "version": "1.13.2",
+      "purl": "pkg:npm/%40webassemblyjs/floating-point-hex-parser@1.13.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/xtuc/webassemblyjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40webassemblyjs/helper-api-error@1.13.2",
+      "name": "@webassemblyjs/helper-api-error",
+      "version": "1.13.2",
+      "purl": "pkg:npm/%40webassemblyjs/helper-api-error@1.13.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/xtuc/webassemblyjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40webassemblyjs/helper-buffer@1.14.1",
+      "name": "@webassemblyjs/helper-buffer",
+      "version": "1.14.1",
+      "purl": "pkg:npm/%40webassemblyjs/helper-buffer@1.14.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/xtuc/webassemblyjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40webassemblyjs/helper-numbers@1.13.2",
+      "name": "@webassemblyjs/helper-numbers",
+      "version": "1.13.2",
+      "purl": "pkg:npm/%40webassemblyjs/helper-numbers@1.13.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/xtuc/webassemblyjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40webassemblyjs/helper-wasm-bytecode@1.13.2",
+      "name": "@webassemblyjs/helper-wasm-bytecode",
+      "version": "1.13.2",
+      "purl": "pkg:npm/%40webassemblyjs/helper-wasm-bytecode@1.13.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/xtuc/webassemblyjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40webassemblyjs/helper-wasm-section@1.14.1",
+      "name": "@webassemblyjs/helper-wasm-section",
+      "version": "1.14.1",
+      "purl": "pkg:npm/%40webassemblyjs/helper-wasm-section@1.14.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/xtuc/webassemblyjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40webassemblyjs/ieee754@1.13.2",
+      "name": "@webassemblyjs/ieee754",
+      "version": "1.13.2",
+      "purl": "pkg:npm/%40webassemblyjs/ieee754@1.13.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/xtuc/webassemblyjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40webassemblyjs/leb128@1.13.2",
+      "name": "@webassemblyjs/leb128",
+      "version": "1.13.2",
+      "purl": "pkg:npm/%40webassemblyjs/leb128@1.13.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/xtuc/webassemblyjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40webassemblyjs/utf8@1.13.2",
+      "name": "@webassemblyjs/utf8",
+      "version": "1.13.2",
+      "purl": "pkg:npm/%40webassemblyjs/utf8@1.13.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/xtuc/webassemblyjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40webassemblyjs/wasm-edit@1.14.1",
+      "name": "@webassemblyjs/wasm-edit",
+      "version": "1.14.1",
+      "purl": "pkg:npm/%40webassemblyjs/wasm-edit@1.14.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/xtuc/webassemblyjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40webassemblyjs/wasm-gen@1.14.1",
+      "name": "@webassemblyjs/wasm-gen",
+      "version": "1.14.1",
+      "purl": "pkg:npm/%40webassemblyjs/wasm-gen@1.14.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/xtuc/webassemblyjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40webassemblyjs/wasm-opt@1.14.1",
+      "name": "@webassemblyjs/wasm-opt",
+      "version": "1.14.1",
+      "purl": "pkg:npm/%40webassemblyjs/wasm-opt@1.14.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/xtuc/webassemblyjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40webassemblyjs/wasm-parser@1.14.1",
+      "name": "@webassemblyjs/wasm-parser",
+      "version": "1.14.1",
+      "purl": "pkg:npm/%40webassemblyjs/wasm-parser@1.14.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/xtuc/webassemblyjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40webassemblyjs/wast-printer@1.14.1",
+      "name": "@webassemblyjs/wast-printer",
+      "version": "1.14.1",
+      "purl": "pkg:npm/%40webassemblyjs/wast-printer@1.14.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/xtuc/webassemblyjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40xtuc/ieee754@1.2.0",
+      "name": "@xtuc/ieee754",
+      "version": "1.2.0",
+      "purl": "pkg:npm/%40xtuc/ieee754@1.2.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/feross/ieee754"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40xtuc/long@4.2.2",
+      "name": "@xtuc/long",
+      "version": "4.2.2",
+      "purl": "pkg:npm/%40xtuc/long@4.2.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/dcodeIO/long.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/acorn@8.19.2",
+      "name": "acorn",
+      "version": "8.19.2",
+      "purl": "pkg:npm/acorn@8.19.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/acornjs/acorn"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ajv-formats@3.0.1",
+      "name": "ajv-formats",
+      "version": "3.0.1",
+      "purl": "pkg:npm/ajv-formats@3.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/ajv-validator/ajv-formats"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ajv-keywords@5.1.0",
+      "name": "ajv-keywords",
+      "version": "5.1.0",
+      "purl": "pkg:npm/ajv-keywords@5.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/epoberezkin/ajv-keywords"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ajv@8.20.0",
+      "name": "ajv",
+      "version": "8.20.0",
+      "purl": "pkg:npm/ajv@8.20.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/ajv-validator/ajv"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/baseline-browser-mapping@2.11.44",
+      "name": "baseline-browser-mapping",
+      "version": "2.11.44",
+      "purl": "pkg:npm/baseline-browser-mapping@2.11.44",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/web-platform-dx/baseline-browser-mapping"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/browserslist@4.29.6",
+      "name": "browserslist",
+      "version": "4.29.6",
+      "purl": "pkg:npm/browserslist@4.29.6",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/browserslist/browserslist"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/buffer-from@1.1.2",
+      "name": "buffer-from",
+      "version": "1.1.2",
+      "purl": "pkg:npm/buffer-from@1.1.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/LinusU/buffer-from"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/caniuse-lite@1.0.30001832",
+      "name": "caniuse-lite",
+      "version": "1.0.30001832",
+      "purl": "pkg:npm/caniuse-lite@1.0.30001832",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/browserslist/caniuse-lite"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/chrome-trace-event@1.0.4",
+      "name": "chrome-trace-event",
+      "version": "1.0.4",
+      "purl": "pkg:npm/chrome-trace-event@1.0.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/samccone/chrome-trace-event"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/commander@2.20.3",
+      "name": "commander",
+      "version": "2.20.3",
+      "purl": "pkg:npm/commander@2.20.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tj/commander.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/electron-to-chromium@1.5.506",
+      "name": "electron-to-chromium",
+      "version": "1.5.506",
+      "purl": "pkg:npm/electron-to-chromium@1.5.506",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Kilian/electron-to-chromium"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/enhanced-resolve@5.27.2",
+      "name": "enhanced-resolve",
+      "version": "5.27.2",
+      "purl": "pkg:npm/enhanced-resolve@5.27.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/webpack/enhanced-resolve"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/escalade@3.2.0",
+      "name": "escalade",
+      "version": "3.2.0",
+      "purl": "pkg:npm/escalade@3.2.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/lukeed/escalade"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/events@3.3.0",
+      "name": "events",
+      "version": "3.3.0",
+      "purl": "pkg:npm/events@3.3.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Gozala/events"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fast-deep-equal@3.1.3",
+      "name": "fast-deep-equal",
+      "version": "3.1.3",
+      "purl": "pkg:npm/fast-deep-equal@3.1.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/epoberezkin/fast-deep-equal"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fast-uri@3.1.9",
+      "name": "fast-uri",
+      "version": "3.1.9",
+      "purl": "pkg:npm/fast-uri@3.1.9",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastify/fast-uri"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/graceful-fs@4.2.12",
+      "name": "graceful-fs",
+      "version": "4.2.12",
+      "purl": "pkg:npm/graceful-fs@4.2.12",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/isaacs/node-graceful-fs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/has-flag@4.0.0",
+      "name": "has-flag",
+      "version": "4.0.0",
+      "purl": "pkg:npm/has-flag@4.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sindresorhus/has-flag"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/jest-worker@27.5.1",
+      "name": "jest-worker",
+      "version": "27.5.1",
+      "purl": "pkg:npm/jest-worker@27.5.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/facebook/jest"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/json-schema-traverse@1.0.0",
+      "name": "json-schema-traverse",
+      "version": "1.0.0",
+      "purl": "pkg:npm/json-schema-traverse@1.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/epoberezkin/json-schema-traverse"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/merge-stream@2.0.0",
+      "name": "merge-stream",
+      "version": "2.0.0",
+      "purl": "pkg:npm/merge-stream@2.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/grncdr/merge-stream"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/mime-db@1.54.0",
+      "name": "mime-db",
+      "version": "1.54.0",
+      "purl": "pkg:npm/mime-db@1.54.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jshttp/mime-db"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/minimizer-webpack-plugin@5.16.1",
+      "name": "minimizer-webpack-plugin",
+      "version": "5.16.1",
+      "purl": "pkg:npm/minimizer-webpack-plugin@5.16.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/webpack/minimizer-webpack-plugin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/node-releases@2.0.69",
+      "name": "node-releases",
+      "version": "2.0.69",
+      "purl": "pkg:npm/node-releases@2.0.69",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/chicoxyzzy/node-releases"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/picocolors@1.1.1",
+      "name": "picocolors",
+      "version": "1.1.1",
+      "purl": "pkg:npm/picocolors@1.1.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/alexeyraspopov/picocolors"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/require-from-string@2.0.2",
+      "name": "require-from-string",
+      "version": "2.0.2",
+      "purl": "pkg:npm/require-from-string@2.0.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/floatdrop/require-from-string"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/schema-utils@4.8.7",
+      "name": "schema-utils",
+      "version": "4.8.7",
+      "purl": "pkg:npm/schema-utils@4.8.7",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/webpack/schema-utils"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/source-map-support@0.5.21",
+      "name": "source-map-support",
+      "version": "0.5.21",
+      "purl": "pkg:npm/source-map-support@0.5.21",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/evanw/node-source-map-support"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/source-map@0.6.1",
+      "name": "source-map",
+      "version": "0.6.1",
+      "purl": "pkg:npm/source-map@0.6.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/mozilla/source-map"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/supports-color@8.1.1",
+      "name": "supports-color",
+      "version": "8.1.1",
+      "purl": "pkg:npm/supports-color@8.1.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/chalk/supports-color"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/tapable@2.3.6",
+      "name": "tapable",
+      "version": "2.3.6",
+      "purl": "pkg:npm/tapable@2.3.6",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/webpack/tapable"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/terser@5.51.4",
+      "name": "terser",
+      "version": "5.51.4",
+      "purl": "pkg:npm/terser@5.51.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/terser/terser"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/undici-types@8.9.0",
+      "name": "undici-types",
+      "version": "8.9.0",
+      "purl": "pkg:npm/undici-types@8.9.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/nodejs/undici"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/update-browserslist-db@1.4.0",
+      "name": "update-browserslist-db",
+      "version": "1.4.0",
+      "purl": "pkg:npm/update-browserslist-db@1.4.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/browserslist/update-db"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/watchpack@2.6.4",
+      "name": "watchpack",
+      "version": "2.6.4",
+      "purl": "pkg:npm/watchpack@2.6.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/webpack/watchpack"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/webpack-sources@3.8.0",
+      "name": "webpack-sources",
+      "version": "3.8.0",
+      "purl": "pkg:npm/webpack-sources@3.8.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/webpack/webpack-sources"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:npm/%40jridgewell/gen-mapping@0.3.13",
+      "dependsOn": [
+        "pkg:npm/%40jridgewell/sourcemap-codec@1.6.0",
+        "pkg:npm/%40jridgewell/trace-mapping@0.3.31"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40jridgewell/resolve-uri@3.1.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40jridgewell/source-map@0.3.11",
+      "dependsOn": [
+        "pkg:npm/%40jridgewell/gen-mapping@0.3.13",
+        "pkg:npm/%40jridgewell/trace-mapping@0.3.31"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40jridgewell/sourcemap-codec@1.6.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40jridgewell/trace-mapping@0.3.31",
+      "dependsOn": [
+        "pkg:npm/%40jridgewell/resolve-uri@3.1.3",
+        "pkg:npm/%40jridgewell/sourcemap-codec@1.6.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40types/estree@1.0.11",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40types/json-schema@7.0.15",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40types/node@26.6.12",
+      "dependsOn": [
+        "pkg:npm/undici-types@8.9.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40webassemblyjs/ast@1.14.1",
+      "dependsOn": [
+        "pkg:npm/%40webassemblyjs/helper-numbers@1.13.2",
+        "pkg:npm/%40webassemblyjs/helper-wasm-bytecode@1.13.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40webassemblyjs/floating-point-hex-parser@1.13.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40webassemblyjs/helper-api-error@1.13.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40webassemblyjs/helper-buffer@1.14.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40webassemblyjs/helper-numbers@1.13.2",
+      "dependsOn": [
+        "pkg:npm/%40webassemblyjs/floating-point-hex-parser@1.13.2",
+        "pkg:npm/%40webassemblyjs/helper-api-error@1.13.2",
+        "pkg:npm/%40xtuc/long@4.2.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40webassemblyjs/helper-wasm-bytecode@1.13.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40webassemblyjs/helper-wasm-section@1.14.1",
+      "dependsOn": [
+        "pkg:npm/%40webassemblyjs/ast@1.14.1",
+        "pkg:npm/%40webassemblyjs/helper-buffer@1.14.1",
+        "pkg:npm/%40webassemblyjs/helper-wasm-bytecode@1.13.2",
+        "pkg:npm/%40webassemblyjs/wasm-gen@1.14.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40webassemblyjs/ieee754@1.13.2",
+      "dependsOn": [
+        "pkg:npm/%40xtuc/ieee754@1.2.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40webassemblyjs/leb128@1.13.2",
+      "dependsOn": [
+        "pkg:npm/%40xtuc/long@4.2.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40webassemblyjs/utf8@1.13.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40webassemblyjs/wasm-edit@1.14.1",
+      "dependsOn": [
+        "pkg:npm/%40webassemblyjs/ast@1.14.1",
+        "pkg:npm/%40webassemblyjs/helper-buffer@1.14.1",
+        "pkg:npm/%40webassemblyjs/helper-wasm-bytecode@1.13.2",
+        "pkg:npm/%40webassemblyjs/helper-wasm-section@1.14.1",
+        "pkg:npm/%40webassemblyjs/wasm-gen@1.14.1",
+        "pkg:npm/%40webassemblyjs/wasm-opt@1.14.1",
+        "pkg:npm/%40webassemblyjs/wasm-parser@1.14.1",
+        "pkg:npm/%40webassemblyjs/wast-printer@1.14.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40webassemblyjs/wasm-gen@1.14.1",
+      "dependsOn": [
+        "pkg:npm/%40webassemblyjs/ast@1.14.1",
+        "pkg:npm/%40webassemblyjs/helper-wasm-bytecode@1.13.2",
+        "pkg:npm/%40webassemblyjs/ieee754@1.13.2",
+        "pkg:npm/%40webassemblyjs/leb128@1.13.2",
+        "pkg:npm/%40webassemblyjs/utf8@1.13.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40webassemblyjs/wasm-opt@1.14.1",
+      "dependsOn": [
+        "pkg:npm/%40webassemblyjs/ast@1.14.1",
+        "pkg:npm/%40webassemblyjs/helper-buffer@1.14.1",
+        "pkg:npm/%40webassemblyjs/wasm-gen@1.14.1",
+        "pkg:npm/%40webassemblyjs/wasm-parser@1.14.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40webassemblyjs/wasm-parser@1.14.1",
+      "dependsOn": [
+        "pkg:npm/%40webassemblyjs/ast@1.14.1",
+        "pkg:npm/%40webassemblyjs/helper-api-error@1.13.2",
+        "pkg:npm/%40webassemblyjs/helper-wasm-bytecode@1.13.2",
+        "pkg:npm/%40webassemblyjs/ieee754@1.13.2",
+        "pkg:npm/%40webassemblyjs/leb128@1.13.2",
+        "pkg:npm/%40webassemblyjs/utf8@1.13.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40webassemblyjs/wast-printer@1.14.1",
+      "dependsOn": [
+        "pkg:npm/%40webassemblyjs/ast@1.14.1",
+        "pkg:npm/%40xtuc/long@4.2.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40xtuc/ieee754@1.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40xtuc/long@4.2.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/acorn@8.19.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/ajv-formats@3.0.1",
+      "dependsOn": [
+        "pkg:npm/ajv@8.20.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/ajv-keywords@5.1.0",
+      "dependsOn": [
+        "pkg:npm/fast-deep-equal@3.1.3"
+      ]
+    },
+    {
+      "ref": "pkg:npm/ajv@8.20.0",
+      "dependsOn": [
+        "pkg:npm/fast-deep-equal@3.1.3",
+        "pkg:npm/fast-uri@3.1.9",
+        "pkg:npm/json-schema-traverse@1.0.0",
+        "pkg:npm/require-from-string@2.0.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/baseline-browser-mapping@2.11.44",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/browserslist@4.29.6",
+      "dependsOn": [
+        "pkg:npm/baseline-browser-mapping@2.11.44",
+        "pkg:npm/caniuse-lite@1.0.30001832",
+        "pkg:npm/electron-to-chromium@1.5.506",
+        "pkg:npm/node-releases@2.0.69",
+        "pkg:npm/update-browserslist-db@1.4.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/buffer-from@1.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/caniuse-lite@1.0.30001832",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/chrome-trace-event@1.0.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/commander@2.20.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/electron-to-chromium@1.5.506",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/enhanced-resolve@5.27.2",
+      "dependsOn": [
+        "pkg:npm/graceful-fs@4.2.12",
+        "pkg:npm/tapable@2.3.6"
+      ]
+    },
+    {
+      "ref": "pkg:npm/escalade@3.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/events@3.3.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/fast-deep-equal@3.1.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/fast-uri@3.1.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/graceful-fs@4.2.12",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/has-flag@4.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/jest-worker@27.5.1",
+      "dependsOn": [
+        "pkg:npm/%40types/node@26.6.12",
+        "pkg:npm/merge-stream@2.0.0",
+        "pkg:npm/supports-color@8.1.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/json-schema-traverse@1.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/merge-stream@2.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/mime-db@1.54.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/minimizer-webpack-plugin@5.16.1",
+      "dependsOn": [
+        "pkg:npm/jest-worker@27.5.1",
+        "pkg:npm/schema-utils@4.8.7",
+        "pkg:npm/terser@5.51.4"
+      ]
+    },
+    {
+      "ref": "pkg:npm/node-releases@2.0.69",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/picocolors@1.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/require-from-string@2.0.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/schema-utils@4.8.7",
+      "dependsOn": [
+        "pkg:npm/%40types/json-schema@7.0.15",
+        "pkg:npm/ajv-formats@3.0.1",
+        "pkg:npm/ajv-keywords@5.1.0",
+        "pkg:npm/ajv@8.20.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/source-map-support@0.5.21",
+      "dependsOn": [
+        "pkg:npm/buffer-from@1.1.2",
+        "pkg:npm/source-map@0.6.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/source-map@0.6.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/supports-color@8.1.1",
+      "dependsOn": [
+        "pkg:npm/has-flag@4.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/tapable@2.3.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/terser@5.51.4",
+      "dependsOn": [
+        "pkg:npm/%40jridgewell/source-map@0.3.11",
+        "pkg:npm/acorn@8.19.2",
+        "pkg:npm/commander@2.20.3",
+        "pkg:npm/source-map-support@0.5.21"
+      ]
+    },
+    {
+      "ref": "pkg:npm/undici-types@8.9.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/update-browserslist-db@1.4.0",
+      "dependsOn": [
+        "pkg:npm/escalade@3.2.0",
+        "pkg:npm/picocolors@1.1.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/watchpack@2.6.4",
+      "dependsOn": [
+        "pkg:npm/graceful-fs@4.2.12"
+      ]
+    },
+    {
+      "ref": "pkg:npm/webpack-sources@3.8.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/webpack@5.113.0",
+      "dependsOn": [
+        "pkg:npm/%40types/estree@1.0.11",
+        "pkg:npm/%40types/json-schema@7.0.15",
+        "pkg:npm/%40webassemblyjs/ast@1.14.1",
+        "pkg:npm/%40webassemblyjs/wasm-edit@1.14.1",
+        "pkg:npm/%40webassemblyjs/wasm-parser@1.14.1",
+        "pkg:npm/browserslist@4.29.6",
+        "pkg:npm/chrome-trace-event@1.0.4",
+        "pkg:npm/enhanced-resolve@5.27.2",
+        "pkg:npm/events@3.3.0",
+        "pkg:npm/graceful-fs@4.2.12",
+        "pkg:npm/mime-db@1.54.0",
+        "pkg:npm/minimizer-webpack-plugin@5.16.1",
+        "pkg:npm/schema-utils@4.8.7",
+        "pkg:npm/tapable@2.3.6",
+        "pkg:npm/watchpack@2.6.4",
+        "pkg:npm/webpack-sources@3.8.0"
+      ]
+    }
+  ]
+}

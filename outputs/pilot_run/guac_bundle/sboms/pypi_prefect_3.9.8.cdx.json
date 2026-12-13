@@ -1,0 +1,1896 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "bear-upgrade-blockers",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "bom-ref": "pkg:pypi/prefect@3.9.8",
+      "name": "prefect",
+      "version": "3.9.8",
+      "purl": "pkg:pypi/prefect@3.9.8",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/PrefectHQ/prefect"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/aiosqlite@0.22.1",
+      "name": "aiosqlite",
+      "version": "0.22.1",
+      "purl": "pkg:pypi/aiosqlite@0.22.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/omnilib/aiosqlite"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/alembic@1.20.1",
+      "name": "alembic",
+      "version": "1.20.1",
+      "purl": "pkg:pypi/alembic@1.20.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sqlalchemy/alembic"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/amplitude-analytics@1.3.0",
+      "name": "amplitude-analytics",
+      "version": "1.3.0",
+      "purl": "pkg:pypi/amplitude-analytics@1.3.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/amplitude/Amplitude-Python"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/annotated-doc@0.0.7",
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "purl": "pkg:pypi/annotated-doc@0.0.7",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastapi/annotated-doc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/annotated-types@0.8.0",
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "purl": "pkg:pypi/annotated-types@0.8.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/annotated-types/annotated-types"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/anyio@4.16.0",
+      "name": "anyio",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/anyio@4.16.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/agronholm/anyio"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/apprise@2.4.0",
+      "name": "apprise",
+      "version": "2.4.0",
+      "purl": "pkg:pypi/apprise@2.4.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/caronc/apprise"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/asgi-lifespan@2.1.0",
+      "name": "asgi-lifespan",
+      "version": "2.1.0",
+      "purl": "pkg:pypi/asgi-lifespan@2.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/florimondmanca/asgi-lifespan"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/asyncpg@0.32.0",
+      "name": "asyncpg",
+      "version": "0.32.0",
+      "purl": "pkg:pypi/asyncpg@0.32.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/MagicStack/asyncpg"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/attrs@26.1.0",
+      "name": "attrs",
+      "version": "26.1.0",
+      "purl": "pkg:pypi/attrs@26.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-attrs/attrs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/beartype@0.23.1",
+      "name": "beartype",
+      "version": "0.23.1",
+      "purl": "pkg:pypi/beartype@0.23.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/beartype/beartype"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/burner-redis@0.1.7",
+      "name": "burner-redis",
+      "version": "0.1.7",
+      "purl": "pkg:pypi/burner-redis@0.1.7",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/PrefectHQ/burner-redis"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cachetools@8.0.5",
+      "name": "cachetools",
+      "version": "8.0.5",
+      "purl": "pkg:pypi/cachetools@8.0.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tkem/cachetools"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/certifi@2026.11.20",
+      "name": "certifi",
+      "version": "2026.11.20",
+      "purl": "pkg:pypi/certifi@2026.11.20",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/certifi/python-certifi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cffi@2.1.1",
+      "name": "cffi",
+      "version": "2.1.1",
+      "purl": "pkg:pypi/cffi@2.1.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-cffi/cffi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/charset-normalizer@3.5.3",
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "purl": "pkg:pypi/charset-normalizer@3.5.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jawah/charset_normalizer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/click@8.5.1",
+      "name": "click",
+      "version": "8.5.1",
+      "purl": "pkg:pypi/click@8.5.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pallets/click"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cloudpickle@3.1.3",
+      "name": "cloudpickle",
+      "version": "3.1.3",
+      "purl": "pkg:pypi/cloudpickle@3.1.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/cloudpipe/cloudpickle"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/colorama@0.4.6",
+      "name": "colorama",
+      "version": "0.4.6",
+      "purl": "pkg:pypi/colorama@0.4.6",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tartley/colorama"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/coolname@5.0.0",
+      "name": "coolname",
+      "version": "5.0.0",
+      "purl": "pkg:pypi/coolname@5.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/alexanderlukanin13/coolname"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cronsim@2.9.0",
+      "name": "cronsim",
+      "version": "2.9.0",
+      "purl": "pkg:pypi/cronsim@2.9.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/cuu508/cronsim"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cryptography@51.0.1",
+      "name": "cryptography",
+      "version": "51.0.1",
+      "purl": "pkg:pypi/cryptography@51.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pyca/cryptography"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cyclopts@5.7.5",
+      "name": "cyclopts",
+      "version": "5.7.5",
+      "purl": "pkg:pypi/cyclopts@5.7.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/BrianPugh/cyclopts"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/dateparser@1.5.1",
+      "name": "dateparser",
+      "version": "1.5.1",
+      "purl": "pkg:pypi/dateparser@1.5.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/scrapinghub/dateparser"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/docker@7.2.0",
+      "name": "docker",
+      "version": "7.2.0",
+      "purl": "pkg:pypi/docker@7.2.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/docker/docker-py"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/docstring-parser@0.18.0",
+      "name": "docstring-parser",
+      "version": "0.18.0",
+      "purl": "pkg:pypi/docstring-parser@0.18.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/rr-/docstring_parser"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/exceptiongroup@1.3.2",
+      "name": "exceptiongroup",
+      "version": "1.3.2",
+      "purl": "pkg:pypi/exceptiongroup@1.3.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/agronholm/exceptiongroup"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/fastapi@0.165.2",
+      "name": "fastapi",
+      "version": "0.165.2",
+      "purl": "pkg:pypi/fastapi@0.165.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastapi/fastapi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/fsspec@2026.9.0",
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "purl": "pkg:pypi/fsspec@2026.9.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fsspec/filesystem_spec"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/graphviz@0.21.0",
+      "name": "graphviz",
+      "version": "0.21.0",
+      "purl": "pkg:pypi/graphviz@0.21.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/xflr6/graphviz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/griffe@2.4.1",
+      "name": "griffe",
+      "version": "2.4.1",
+      "purl": "pkg:pypi/griffe@2.4.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/mkdocstrings/griffe"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/griffecli@2.4.1",
+      "name": "griffecli",
+      "version": "2.4.1",
+      "purl": "pkg:pypi/griffecli@2.4.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/mkdocstrings/griffe"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/griffelib@2.4.1",
+      "name": "griffelib",
+      "version": "2.4.1",
+      "purl": "pkg:pypi/griffelib@2.4.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/mkdocstrings/griffe"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/h11@0.16.0",
+      "name": "h11",
+      "version": "0.16.0",
+      "purl": "pkg:pypi/h11@0.16.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-hyper/h11"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/httpcore@1.0.9",
+      "name": "httpcore",
+      "version": "1.0.9",
+      "purl": "pkg:pypi/httpcore@1.0.9",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/encode/httpcore"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/httpx@0.29.0",
+      "name": "httpx",
+      "version": "0.29.0",
+      "purl": "pkg:pypi/httpx@0.29.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/encode/httpx"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/humanize@4.17.0",
+      "name": "humanize",
+      "version": "4.17.0",
+      "purl": "pkg:pypi/humanize@4.17.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-humanize/humanize"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/idna@3.22.0",
+      "name": "idna",
+      "version": "3.22.0",
+      "purl": "pkg:pypi/idna@3.22.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/kjd/idna"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jinja2-humanize-extension@0.4.1",
+      "name": "jinja2-humanize-extension",
+      "version": "0.4.1",
+      "purl": "pkg:pypi/jinja2-humanize-extension@0.4.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/metwork-framework/jinja2_humanize_extension"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jinja2@3.1.6",
+      "name": "jinja2",
+      "version": "3.1.6",
+      "purl": "pkg:pypi/jinja2@3.1.6",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pallets/jinja"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jsonpatch@1.48.0",
+      "name": "jsonpatch",
+      "version": "1.48.0",
+      "purl": "pkg:pypi/jsonpatch@1.48.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/stefankoegl/python-json-patch"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jsonpointer@3.12.0",
+      "name": "jsonpointer",
+      "version": "3.12.0",
+      "purl": "pkg:pypi/jsonpointer@3.12.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/stefankoegl/python-json-pointer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jsonschema-specifications@2025.9.1",
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "purl": "pkg:pypi/jsonschema-specifications@2025.9.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-jsonschema/jsonschema-specifications"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jsonschema@4.26.0",
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "purl": "pkg:pypi/jsonschema@4.26.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-jsonschema/jsonschema"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/mako@1.4.3",
+      "name": "mako",
+      "version": "1.4.3",
+      "purl": "pkg:pypi/mako@1.4.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sqlalchemy/mako"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/markdown-it-py@4.3.0",
+      "name": "markdown-it-py",
+      "version": "4.3.0",
+      "purl": "pkg:pypi/markdown-it-py@4.3.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/executablebooks/markdown-it-py"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/markdown@3.11.4",
+      "name": "markdown",
+      "version": "3.11.4",
+      "purl": "pkg:pypi/markdown@3.11.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Python-Markdown/markdown"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/markupsafe@3.0.4",
+      "name": "markupsafe",
+      "version": "3.0.4",
+      "purl": "pkg:pypi/markupsafe@3.0.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pallets/markupsafe"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/mdurl@0.1.2",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "purl": "pkg:pypi/mdurl@0.1.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/executablebooks/mdurl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/oauthlib@4.0.1",
+      "name": "oauthlib",
+      "version": "4.0.1",
+      "purl": "pkg:pypi/oauthlib@4.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/oauthlib/oauthlib"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/opentelemetry-api@1.46.1",
+      "name": "opentelemetry-api",
+      "version": "1.46.1",
+      "purl": "pkg:pypi/opentelemetry-api@1.46.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/open-telemetry/opentelemetry-python"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/packaging@26.4.0",
+      "name": "packaging",
+      "version": "26.4.0",
+      "purl": "pkg:pypi/packaging@26.4.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pypa/packaging"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pathspec@1.1.1",
+      "name": "pathspec",
+      "version": "1.1.1",
+      "purl": "pkg:pypi/pathspec@1.1.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/cpburnz/python-pathspec"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pluggy@1.7.0",
+      "name": "pluggy",
+      "version": "1.7.0",
+      "purl": "pkg:pypi/pluggy@1.7.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pytest-dev/pluggy"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/prometheus-client@0.26.0",
+      "name": "prometheus-client",
+      "version": "0.26.0",
+      "purl": "pkg:pypi/prometheus-client@0.26.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/prometheus/client_python"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/py-key-value-aio@0.5.0",
+      "name": "py-key-value-aio",
+      "version": "0.5.0",
+      "purl": "pkg:pypi/py-key-value-aio@0.5.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pycparser@3.12.0",
+      "name": "pycparser",
+      "version": "3.12.0",
+      "purl": "pkg:pypi/pycparser@3.12.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/eliben/pycparser"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydantic-core@2.50.5",
+      "name": "pydantic-core",
+      "version": "2.50.5",
+      "purl": "pkg:pypi/pydantic-core@2.50.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pydantic/pydantic"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydantic-extra-types@2.11.2",
+      "name": "pydantic-extra-types",
+      "version": "2.11.2",
+      "purl": "pkg:pypi/pydantic-extra-types@2.11.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pydantic/pydantic-extra-types"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydantic-settings@2.16.4",
+      "name": "pydantic-settings",
+      "version": "2.16.4",
+      "purl": "pkg:pypi/pydantic-settings@2.16.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pydantic/pydantic-settings"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydantic@2.14.4",
+      "name": "pydantic",
+      "version": "2.14.4",
+      "purl": "pkg:pypi/pydantic@2.14.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pydantic/pydantic"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydocket@0.34.0",
+      "name": "pydocket",
+      "version": "0.34.0",
+      "purl": "pkg:pypi/pydocket@0.34.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/chrisguidry/docket"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pygments@2.21.0",
+      "name": "pygments",
+      "version": "2.21.0",
+      "purl": "pkg:pypi/pygments@2.21.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pygments/pygments"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-dateutil@2.9.0.post0",
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "purl": "pkg:pypi/python-dateutil@2.9.0.post0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/dateutil/dateutil"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-dotenv@1.2.4",
+      "name": "python-dotenv",
+      "version": "1.2.4",
+      "purl": "pkg:pypi/python-dotenv@1.2.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/theskumar/python-dotenv"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-json-logger@4.2.0",
+      "name": "python-json-logger",
+      "version": "4.2.0",
+      "purl": "pkg:pypi/python-json-logger@4.2.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/nhairs/python-json-logger"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-slugify@9.2.1",
+      "name": "python-slugify",
+      "version": "9.2.1",
+      "purl": "pkg:pypi/python-slugify@9.2.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/un33k/python-slugify"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pytz@2026.6.0",
+      "name": "pytz",
+      "version": "2026.6.0",
+      "purl": "pkg:pypi/pytz@2026.6.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/stub42/pytz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyyaml@6.0.4",
+      "name": "pyyaml",
+      "version": "6.0.4",
+      "purl": "pkg:pypi/pyyaml@6.0.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/yaml/pyyaml"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/readchar@4.2.2",
+      "name": "readchar",
+      "version": "4.2.2",
+      "purl": "pkg:pypi/readchar@4.2.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/magmax/python-readchar"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/redis@8.2.0",
+      "name": "redis",
+      "version": "8.2.0",
+      "purl": "pkg:pypi/redis@8.2.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/redis/redis-py"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/referencing@0.37.0",
+      "name": "referencing",
+      "version": "0.37.0",
+      "purl": "pkg:pypi/referencing@0.37.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-jsonschema/referencing"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/regex@2026.12.10",
+      "name": "regex",
+      "version": "2026.12.10",
+      "purl": "pkg:pypi/regex@2026.12.10",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/mrabarnett/mrab-regex"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/requests-oauthlib@2.0.0",
+      "name": "requests-oauthlib",
+      "version": "2.0.0",
+      "purl": "pkg:pypi/requests-oauthlib@2.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/requests/requests-oauthlib"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/requests@2.34.2",
+      "name": "requests",
+      "version": "2.34.2",
+      "purl": "pkg:pypi/requests@2.34.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/psf/requests"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/rfc3339-validator@0.1.4",
+      "name": "rfc3339-validator",
+      "version": "0.1.4",
+      "purl": "pkg:pypi/rfc3339-validator@0.1.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/naimetti/rfc3339-validator"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/rich-rst@2.2.0",
+      "name": "rich-rst",
+      "version": "2.2.0",
+      "purl": "pkg:pypi/rich-rst@2.2.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/wasi-master/rich-rst"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/rich@15.0.0",
+      "name": "rich",
+      "version": "15.0.0",
+      "purl": "pkg:pypi/rich@15.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Textualize/rich"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/rpds-py@2026.9.1",
+      "name": "rpds-py",
+      "version": "2026.9.1",
+      "purl": "pkg:pypi/rpds-py@2026.9.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/crate-py/rpds"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/ruamel-yaml@0.19.1",
+      "name": "ruamel-yaml",
+      "version": "0.19.1",
+      "purl": "pkg:pypi/ruamel-yaml@0.19.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/semver@3.2.1",
+      "name": "semver",
+      "version": "3.2.1",
+      "purl": "pkg:pypi/semver@3.2.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-semver/python-semver"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/shellingham@1.5.4",
+      "name": "shellingham",
+      "version": "1.5.4",
+      "purl": "pkg:pypi/shellingham@1.5.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sarugaku/shellingham"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/six@1.17.0",
+      "name": "six",
+      "version": "1.17.0",
+      "purl": "pkg:pypi/six@1.17.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/benjaminp/six"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/sniffio@1.3.1",
+      "name": "sniffio",
+      "version": "1.3.1",
+      "purl": "pkg:pypi/sniffio@1.3.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-trio/sniffio"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/sqlalchemy@2.1.10",
+      "name": "sqlalchemy",
+      "version": "2.1.10",
+      "purl": "pkg:pypi/sqlalchemy@2.1.10",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sqlalchemy/sqlalchemy"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/starlette@1.10.0",
+      "name": "starlette",
+      "version": "1.10.0",
+      "purl": "pkg:pypi/starlette@1.10.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Kludex/starlette"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/text-unidecode@1.3.0",
+      "name": "text-unidecode",
+      "version": "1.3.0",
+      "purl": "pkg:pypi/text-unidecode@1.3.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/kmike/text-unidecode"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/toml@0.10.2",
+      "name": "toml",
+      "version": "0.10.2",
+      "purl": "pkg:pypi/toml@0.10.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/uiri/toml"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typer@0.29.3",
+      "name": "typer",
+      "version": "0.29.3",
+      "purl": "pkg:pypi/typer@0.29.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastapi/typer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typing-extensions@4.16.0",
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python/typing_extensions"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typing-inspection@0.4.5",
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "purl": "pkg:pypi/typing-inspection@0.4.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pydantic/typing-inspection"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tzlocal@5.4.5",
+      "name": "tzlocal",
+      "version": "5.4.5",
+      "purl": "pkg:pypi/tzlocal@5.4.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/regebro/tzlocal"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/uncalled-for@0.6.4",
+      "name": "uncalled-for",
+      "version": "0.6.4",
+      "purl": "pkg:pypi/uncalled-for@0.6.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/chrisguidry/uncalled-for"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/urllib3@2.8.0",
+      "name": "urllib3",
+      "version": "2.8.0",
+      "purl": "pkg:pypi/urllib3@2.8.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/urllib3/urllib3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/uvicorn@0.56.0",
+      "name": "uvicorn",
+      "version": "0.56.0",
+      "purl": "pkg:pypi/uvicorn@0.56.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Kludex/uvicorn"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/watchfiles@1.3.0",
+      "name": "watchfiles",
+      "version": "1.3.0",
+      "purl": "pkg:pypi/watchfiles@1.3.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/samuelcolvin/watchfiles"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/websockets@17.4.0",
+      "name": "websockets",
+      "version": "17.4.0",
+      "purl": "pkg:pypi/websockets@17.4.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-websockets/websockets"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/whenever@0.11.0",
+      "name": "whenever",
+      "version": "0.11.0",
+      "purl": "pkg:pypi/whenever@0.11.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/ariebovenberg/whenever"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:pypi/aiosqlite@0.22.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/alembic@1.20.1",
+      "dependsOn": [
+        "pkg:pypi/mako@1.4.3",
+        "pkg:pypi/sqlalchemy@2.1.10",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/amplitude-analytics@1.3.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/annotated-doc@0.0.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/annotated-types@0.8.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/anyio@4.16.0",
+      "dependsOn": [
+        "pkg:pypi/idna@3.22.0",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/apprise@2.4.0",
+      "dependsOn": [
+        "pkg:pypi/certifi@2026.11.20",
+        "pkg:pypi/click@8.5.1",
+        "pkg:pypi/markdown@3.11.4",
+        "pkg:pypi/pyyaml@6.0.4",
+        "pkg:pypi/requests-oauthlib@2.0.0",
+        "pkg:pypi/requests@2.34.2",
+        "pkg:pypi/urllib3@2.8.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/asgi-lifespan@2.1.0",
+      "dependsOn": [
+        "pkg:pypi/sniffio@1.3.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/asyncpg@0.32.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/attrs@26.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/beartype@0.23.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/burner-redis@0.1.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cachetools@8.0.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/certifi@2026.11.20",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cffi@2.1.1",
+      "dependsOn": [
+        "pkg:pypi/pycparser@3.12.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/charset-normalizer@3.5.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/click@8.5.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cloudpickle@3.1.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/colorama@0.4.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/coolname@5.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cronsim@2.9.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cryptography@51.0.1",
+      "dependsOn": [
+        "pkg:pypi/cffi@2.1.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/cyclopts@5.7.5",
+      "dependsOn": [
+        "pkg:pypi/attrs@26.1.0",
+        "pkg:pypi/docstring-parser@0.18.0",
+        "pkg:pypi/rich-rst@2.2.0",
+        "pkg:pypi/rich@15.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/dateparser@1.5.1",
+      "dependsOn": [
+        "pkg:pypi/python-dateutil@2.9.0.post0",
+        "pkg:pypi/pytz@2026.6.0",
+        "pkg:pypi/regex@2026.12.10",
+        "pkg:pypi/tzlocal@5.4.5"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/docker@7.2.0",
+      "dependsOn": [
+        "pkg:pypi/requests@2.34.2",
+        "pkg:pypi/urllib3@2.8.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/docstring-parser@0.18.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/exceptiongroup@1.3.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/fastapi@0.165.2",
+      "dependsOn": [
+        "pkg:pypi/annotated-doc@0.0.7",
+        "pkg:pypi/anyio@4.16.0",
+        "pkg:pypi/opentelemetry-api@1.46.1",
+        "pkg:pypi/pydantic@2.14.4",
+        "pkg:pypi/starlette@1.10.0",
+        "pkg:pypi/typing-extensions@4.16.0",
+        "pkg:pypi/typing-inspection@0.4.5"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/fsspec@2026.9.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/graphviz@0.21.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/griffe@2.4.1",
+      "dependsOn": [
+        "pkg:pypi/griffecli@2.4.1",
+        "pkg:pypi/griffelib@2.4.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/griffecli@2.4.1",
+      "dependsOn": [
+        "pkg:pypi/colorama@0.4.6",
+        "pkg:pypi/griffelib@2.4.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/griffelib@2.4.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/h11@0.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/httpcore@1.0.9",
+      "dependsOn": [
+        "pkg:pypi/certifi@2026.11.20",
+        "pkg:pypi/h11@0.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/httpx@0.29.0",
+      "dependsOn": [
+        "pkg:pypi/anyio@4.16.0",
+        "pkg:pypi/certifi@2026.11.20",
+        "pkg:pypi/httpcore@1.0.9",
+        "pkg:pypi/idna@3.22.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/humanize@4.17.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/idna@3.22.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/jinja2-humanize-extension@0.4.1",
+      "dependsOn": [
+        "pkg:pypi/humanize@4.17.0",
+        "pkg:pypi/jinja2@3.1.6"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/jinja2@3.1.6",
+      "dependsOn": [
+        "pkg:pypi/markupsafe@3.0.4"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/jsonpatch@1.48.0",
+      "dependsOn": [
+        "pkg:pypi/jsonpointer@3.12.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/jsonpointer@3.12.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/jsonschema-specifications@2025.9.1",
+      "dependsOn": [
+        "pkg:pypi/referencing@0.37.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/jsonschema@4.26.0",
+      "dependsOn": [
+        "pkg:pypi/attrs@26.1.0",
+        "pkg:pypi/jsonschema-specifications@2025.9.1",
+        "pkg:pypi/referencing@0.37.0",
+        "pkg:pypi/rpds-py@2026.9.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/mako@1.4.3",
+      "dependsOn": [
+        "pkg:pypi/markupsafe@3.0.4"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/markdown-it-py@4.3.0",
+      "dependsOn": [
+        "pkg:pypi/mdurl@0.1.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/markdown@3.11.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/markupsafe@3.0.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/mdurl@0.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/oauthlib@4.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/opentelemetry-api@1.46.1",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/packaging@26.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pathspec@1.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pluggy@1.7.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/prefect@3.9.8",
+      "dependsOn": [
+        "pkg:pypi/aiosqlite@0.22.1",
+        "pkg:pypi/alembic@1.20.1",
+        "pkg:pypi/amplitude-analytics@1.3.0",
+        "pkg:pypi/anyio@4.16.0",
+        "pkg:pypi/apprise@2.4.0",
+        "pkg:pypi/asgi-lifespan@2.1.0",
+        "pkg:pypi/asyncpg@0.32.0",
+        "pkg:pypi/cachetools@8.0.5",
+        "pkg:pypi/certifi@2026.11.20",
+        "pkg:pypi/click@8.5.1",
+        "pkg:pypi/cloudpickle@3.1.3",
+        "pkg:pypi/coolname@5.0.0",
+        "pkg:pypi/cryptography@51.0.1",
+        "pkg:pypi/cyclopts@5.7.5",
+        "pkg:pypi/dateparser@1.5.1",
+        "pkg:pypi/docker@7.2.0",
+        "pkg:pypi/exceptiongroup@1.3.2",
+        "pkg:pypi/fastapi@0.165.2",
+        "pkg:pypi/fsspec@2026.9.0",
+        "pkg:pypi/graphviz@0.21.0",
+        "pkg:pypi/griffe@2.4.1",
+        "pkg:pypi/httpcore@1.0.9",
+        "pkg:pypi/httpx@0.29.0",
+        "pkg:pypi/humanize@4.17.0",
+        "pkg:pypi/jinja2-humanize-extension@0.4.1",
+        "pkg:pypi/jinja2@3.1.6",
+        "pkg:pypi/jsonpatch@1.48.0",
+        "pkg:pypi/jsonschema@4.26.0",
+        "pkg:pypi/opentelemetry-api@1.46.1",
+        "pkg:pypi/packaging@26.4.0",
+        "pkg:pypi/pathspec@1.1.1",
+        "pkg:pypi/pluggy@1.7.0",
+        "pkg:pypi/prometheus-client@0.26.0",
+        "pkg:pypi/pydantic-core@2.50.5",
+        "pkg:pypi/pydantic-extra-types@2.11.2",
+        "pkg:pypi/pydantic-settings@2.16.4",
+        "pkg:pypi/pydantic@2.14.4",
+        "pkg:pypi/pydocket@0.34.0",
+        "pkg:pypi/python-dateutil@2.9.0.post0",
+        "pkg:pypi/python-slugify@9.2.1",
+        "pkg:pypi/pytz@2026.6.0",
+        "pkg:pypi/pyyaml@6.0.4",
+        "pkg:pypi/readchar@4.2.2",
+        "pkg:pypi/redis@8.2.0",
+        "pkg:pypi/rfc3339-validator@0.1.4",
+        "pkg:pypi/rich@15.0.0",
+        "pkg:pypi/ruamel-yaml@0.19.1",
+        "pkg:pypi/semver@3.2.1",
+        "pkg:pypi/sniffio@1.3.1",
+        "pkg:pypi/sqlalchemy@2.1.10",
+        "pkg:pypi/starlette@1.10.0",
+        "pkg:pypi/toml@0.10.2",
+        "pkg:pypi/typing-extensions@4.16.0",
+        "pkg:pypi/uvicorn@0.56.0",
+        "pkg:pypi/websockets@17.4.0",
+        "pkg:pypi/whenever@0.11.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/prometheus-client@0.26.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/py-key-value-aio@0.5.0",
+      "dependsOn": [
+        "pkg:pypi/beartype@0.23.1",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pycparser@3.12.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pydantic-core@2.50.5",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pydantic-extra-types@2.11.2",
+      "dependsOn": [
+        "pkg:pypi/pydantic@2.14.4",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pydantic-settings@2.16.4",
+      "dependsOn": [
+        "pkg:pypi/pydantic@2.14.4",
+        "pkg:pypi/python-dotenv@1.2.4",
+        "pkg:pypi/typing-extensions@4.16.0",
+        "pkg:pypi/typing-inspection@0.4.5"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pydantic@2.14.4",
+      "dependsOn": [
+        "pkg:pypi/annotated-types@0.8.0",
+        "pkg:pypi/pydantic-core@2.50.5",
+        "pkg:pypi/typing-extensions@4.16.0",
+        "pkg:pypi/typing-inspection@0.4.5"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pydocket@0.34.0",
+      "dependsOn": [
+        "pkg:pypi/burner-redis@0.1.7",
+        "pkg:pypi/cloudpickle@3.1.3",
+        "pkg:pypi/cronsim@2.9.0",
+        "pkg:pypi/opentelemetry-api@1.46.1",
+        "pkg:pypi/prometheus-client@0.26.0",
+        "pkg:pypi/py-key-value-aio@0.5.0",
+        "pkg:pypi/python-json-logger@4.2.0",
+        "pkg:pypi/redis@8.2.0",
+        "pkg:pypi/rich@15.0.0",
+        "pkg:pypi/typer@0.29.3",
+        "pkg:pypi/typing-extensions@4.16.0",
+        "pkg:pypi/uncalled-for@0.6.4",
+        "pkg:pypi/watchfiles@1.3.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pygments@2.21.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/python-dateutil@2.9.0.post0",
+      "dependsOn": [
+        "pkg:pypi/six@1.17.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/python-dotenv@1.2.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/python-json-logger@4.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/python-slugify@9.2.1",
+      "dependsOn": [
+        "pkg:pypi/text-unidecode@1.3.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pytz@2026.6.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pyyaml@6.0.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/readchar@4.2.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/redis@8.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/referencing@0.37.0",
+      "dependsOn": [
+        "pkg:pypi/attrs@26.1.0",
+        "pkg:pypi/rpds-py@2026.9.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/regex@2026.12.10",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/requests-oauthlib@2.0.0",
+      "dependsOn": [
+        "pkg:pypi/oauthlib@4.0.1",
+        "pkg:pypi/requests@2.34.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/requests@2.34.2",
+      "dependsOn": [
+        "pkg:pypi/certifi@2026.11.20",
+        "pkg:pypi/charset-normalizer@3.5.3",
+        "pkg:pypi/idna@3.22.0",
+        "pkg:pypi/urllib3@2.8.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/rfc3339-validator@0.1.4",
+      "dependsOn": [
+        "pkg:pypi/six@1.17.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/rich-rst@2.2.0",
+      "dependsOn": [
+        "pkg:pypi/pygments@2.21.0",
+        "pkg:pypi/rich@15.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/rich@15.0.0",
+      "dependsOn": [
+        "pkg:pypi/markdown-it-py@4.3.0",
+        "pkg:pypi/pygments@2.21.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/rpds-py@2026.9.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/ruamel-yaml@0.19.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/semver@3.2.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/shellingham@1.5.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/six@1.17.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sniffio@1.3.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sqlalchemy@2.1.10",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/starlette@1.10.0",
+      "dependsOn": [
+        "pkg:pypi/anyio@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/text-unidecode@1.3.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/toml@0.10.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/typer@0.29.3",
+      "dependsOn": [
+        "pkg:pypi/annotated-doc@0.0.7",
+        "pkg:pypi/pydantic@2.14.4",
+        "pkg:pypi/rich@15.0.0",
+        "pkg:pypi/shellingham@1.5.4"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/typing-extensions@4.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/typing-inspection@0.4.5",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/tzlocal@5.4.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/uncalled-for@0.6.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/urllib3@2.8.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/uvicorn@0.56.0",
+      "dependsOn": [
+        "pkg:pypi/click@8.5.1",
+        "pkg:pypi/h11@0.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/watchfiles@1.3.0",
+      "dependsOn": [
+        "pkg:pypi/anyio@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/websockets@17.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/whenever@0.11.0",
+      "dependsOn": []
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "checks": [
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project is \"actively maintained\".",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#maintained"
+      },
+      "name": "Maintained",
+      "reason": "30 commit(s) and 10 issue activity found in the last 90 days -- score normalized to 10",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#code-review"
+      },
+      "name": "Code-Review",
+      "reason": "all changesets reviewed",
+      "score": 10
+    },
+    {
+      "details": [
+        "Info: security policy file detected: SECURITY.md:1",
+        "Info: Found linked content: SECURITY.md:1",
+        "Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1",
+        "Info: Found text in security policy: SECURITY.md:1"
+      ],
+      "documentation": {
+        "short": "Determines if the project has published a security policy.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#security-policy"
+      },
+      "name": "Security-Policy",
+      "reason": "security policy file detected",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dangerous-workflow"
+      },
+      "name": "Dangerous-Workflow",
+      "reason": "no dangerous workflow patterns detected",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#cii-best-practices"
+      },
+      "name": "CII-Best-Practices",
+      "reason": "no effort to earn an OpenSSF best practices badge detected",
+      "score": 0
+    },
+    {
+      "details": [
+        "Info: jobLevel 'checks' permission set to 'read': .github/workflows/ai-fix-ci-annotations.yml:44",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/ai-fix-ci-annotations.yml:43",
+        "Info: jobLevel 'issues' permission set to 'read': .github/workflows/ai-fix-ci-annotations.yml:145",
+        "Info: jobLevel 'pull-requests' permission set to 'read': .github/workflows/ai-fix-ci-annotations.yml:146",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ai-fix-ci-annotations.yml:142",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/ai-fix-ci-annotations.yml:143",
+        "Info: jobLevel 'checks' permission set to 'read': .github/workflows/ai-fix-ci-annotations.yml:144",
+        "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/ai-fix-ci-annotations.yml:301",
+        "Warn: jobLevel 'actions' permission set to 'write': .github/workflows/ai-fix-develop-ci.yml:435",
+        "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/ai-fix-develop-ci.yml:498",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/ai-fix-develop-ci.yml:85",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ai-fix-develop-ci.yml:253",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/ai-fix-develop-ci.yml:254",
+        "Info: jobLevel 'issues' permission set to 'read': .github/workflows/ai-fix-develop-ci.yml:255",
+        "Info: jobLevel 'pull-requests' permission set to 'read': .github/workflows/ai-fix-develop-ci.yml:256",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ai-fix-flaky-e2e-tests.yml:60",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/ai-fix-flaky-e2e-tests.yml:61",
+        "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/ai-fix-flaky-e2e-tests.yml:170",
+        "Info: jobLevel 'issues' permission set to 'read': .github/workflows/ai-fix-nightly.yml:132",
+        "Info: jobLevel 'pull-requests' permission set to 'read': .github/workflows/ai-fix-nightly.yml:133",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ai-fix-nightly.yml:130",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/ai-fix-nightly.yml:131",
+        "Warn: jobLevel 'actions' permission set to 'write': .github/workflows/ai-fix-nightly.yml:303",
+        "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/ai-fix-nightly.yml:341",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/ai-fix-nightly.yml:53",
+        "Info: jobLevel 'issues' permission set to 'read': .github/workflows/ai-issue-triage.yml:33",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ai-issue-triage.yml:32",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ai-issue-triage.yml:190",
+        "Info: jobLevel 'pull-requests' permission set to 'read': .github/workflows/ai-pr-review.yml:255",
+        "Info: jobLevel 'issues' permission set to 'read': .github/workflows/ai-pr-review.yml:256",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ai-pr-review.yml:254",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ai-pr-review.yml:425",
+        "Info: jobLevel 'issues' permission set to 'read': .github/workflows/ai-pr-review.yml:112",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ai-pr-review.yml:110",
+        "Info: jobLevel 'pull-requests' permission set to 'read': .github/workflows/ai-pr-review.yml:111",
+        "Info: jobLevel 'pull-requests' permission set to 'read': .github/workflows/ai-qa-testing.yml:49",
+        "Info: jobLevel 'issues' permission set to 'read': .github/workflows/ai-qa-testing.yml:50",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/ai-qa-testing.yml:51",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ai-qa-testing.yml:48",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ai-qa-testing.yml:182",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ai-test-coverage.yml:148",
+        "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/ai-test-coverage.yml:245",
+        "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/ai-test-coverage.yml:382",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ai-test-coverage.yml:50",
+        "Info: jobLevel 'pull-requests' permission set to 'read': .github/workflows/ai-update-docs.yml:56",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ai-update-docs.yml:55",
+        "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/ai-update-docs.yml:298",
+        "Info: jobLevel 'checks' permission set to 'read': .github/workflows/autoapprove-dependabot-prs.yml:59",
+        "Info: jobLevel 'statuses' permission set to 'read': .github/workflows/autoapprove-dependabot-prs.yml:61",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/autoapprove-dependabot-prs.yml:58",
+        "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/autofix.yml:15",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/codeql-analysis.yml:17",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/codeql-analysis.yml:18",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/copilot-setup-steps.yml:22",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/js-tests.yml:262",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/js-tests.yml:126",
+        "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/nightly.yml:20",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/nightly.yml:78",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/nightly.yml:73",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/nightly.yml:94",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/nightly.yml:99",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/nightly.yml:109",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/nightly.yml:110",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/performance.yml:73",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/playwright.yml:107",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/pr-preview.yml:254",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/pr-preview.yml:256",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/pr-preview.yml:417",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/pr-preview.yml:419",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/pr-preview.yml:610",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/pr-preview.yml:138",
+        "Warn: jobLevel 'statuses' permission set to 'write': .github/workflows/pr-preview.yml:139",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/python-tests.yml:265",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/python-tests.yml:474",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/release.yml:31",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/release.yml:36",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/release.yml:45",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/release.yml:46",
+        "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/release.yml:63",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/release.yml:17",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/release.yml:22",
+        "Info: jobLevel 'pull-requests' permission set to 'read': .github/workflows/require-labels.yml:12",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/snapshot-autofix.yml:57",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/snapshot-autofix.yml:58",
+        "Info: jobLevel 'pull-requests' permission set to 'read': .github/workflows/snapshot-autofix.yml:59",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/snapshot-autofix.yml:284",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/snapshot-autofix.yml:314",
+        "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/snapshot-autofix.yml:367",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/snapshot-autofix.yml:366",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/snapshot-hygiene.yml:33",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/spec-validation.yml:21",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/ai-fix-ci-annotations.yml:35",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/ai-fix-develop-ci.yml:67",
+        "Warn: no topLevel permission defined: .github/workflows/ai-fix-flaky-e2e-tests.yml:1",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/ai-fix-nightly.yml:43",
+        "Warn: no topLevel permission defined: .github/workflows/ai-issue-triage.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/ai-pr-review.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/ai-qa-testing.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/ai-test-coverage.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/ai-update-docs.yml:1",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/autoapprove-dependabot-prs.yml:46",
+        "Warn: no topLevel permission defined: .github/workflows/autofix.yml:1",
+        "Warn: topLevel 'contents' permission set to 'write': .github/workflows/bump-component-v2-lib.yml:17",
+        "Warn: topLevel 'contents' permission set to 'write': .github/workflows/cherry-pick-to-release-branch.yml:21",
+        "Warn: topLevel 'contents' permission set to 'write': .github/workflows/cleanup-orphaned-fix-prs.yml:27",
+        "Warn: no topLevel permission defined: .github/workflows/cli-regression.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/codeql-analysis.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/community-voting.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/copilot-setup-steps.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/enforce-pre-commit.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/ensure-relative-imports.yml:1",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/flaky-js-test-verification.yml:19",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/flaky-test-verification.yml:19",
+        "Warn: no topLevel permission defined: .github/workflows/fork-pr-welcome.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/js-tests.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/js-unit-tests.yml:1",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/load-testing.yml:21",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/meta-skill-discovery.yml:22",
+        "Warn: no topLevel permission defined: .github/workflows/nightly.yml:1",
+        "Warn: topLevel 'contents' permission set to 'write': .github/workflows/patch-release-branch-creation.yml:21",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/performance.yml:18",
+        "Warn: no topLevel permission defined: .github/workflows/playwright-changed-files.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/playwright-custom-components.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/playwright.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/pr-preview.yml:1",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/publish-component-v2-lib.yml:21",
+        "Warn: no topLevel permission defined: .github/workflows/python-bare-executions.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/python-tests.yml:1",
+        "Warn: topLevel 'contents' permission set to 'write': .github/workflows/release-branch-creation.yml:21",
+        "Warn: topLevel 'contents' permission set to 'write': .github/workflows/release-tag-and-pr-creation.yml:17",
+        "Warn: no topLevel permission defined: .github/workflows/release.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/require-labels.yml:1",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/snapshot-autofix.yml:31",
+        "Warn: no topLevel permission defined: .github/workflows/snapshot-hygiene.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/spec-validation.yml:1",
+        "Warn: topLevel 'contents' permission set to 'write': .github/workflows/update-browserslist-db.yml:18",
+        "Warn: topLevel 'contents' permission set to 'write': .github/workflows/update-emojis-material-icons.yml:18",
+        "Warn: topLevel 'contents' permission set to 'write': .github/workflows/update-python-lock.yml:16"
+      ],
+      "documentation": {
+        "short": "Determines if the project's workflows follow the principle of least privilege.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#token-permissions"
+      },
+      "name": "Token-Permissions",
+      "reason": "detected GitHub workflow tokens with excessive permissions",
+      "score": 0
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#binary-artifacts"
+      },
+      "name": "Binary-Artifacts",
+      "reason": "no binaries found in the repo",
+      "score": 10
+    },
+    {
+      "details": [
+        "Info: project has a license file: LICENSE:0",
+        "Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0"
+      ],
+      "documentation": {
+        "short": "Determines if the project has defined a license.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#license"
+      },
+      "name": "License",
+      "reason": "license file detected",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project cryptographically signs release artifacts.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#signed-releases"
+      },
+      "name": "Signed-Releases",
+      "reason": "no releases found",
+      "score": -1
+    },
+    {
+      "details": [
+        "Info: 'allow deletion' disabled on branch 'develop'",
+        "Info: 'force pushes' disabled on branch 'develop'",
+        "Info: 'branch protection settings apply to administrators' is required to merge on branch 'develop'",
+        "Warn: required approving review count is 1 on branch 'develop'",
+        "Info: codeowner review is required on branch 'develop'",
+        "Info: status check found to merge onto on branch 'develop'",
+        "Info: PRs are required in order to make changes on branch 'develop'"
+      ],
+      "documentation": {
+        "short": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#branch-protection"
+      },
+      "name": "Branch-Protection",
+      "reason": "branch protection is not maximal on development and all release branches",
+      "score": 8
+    },
+    {
+      "details": [
+        "Warn: containerImage not pinned by hash: .devcontainer/Dockerfile:15: pin your Docker image by updating mcr.microsoft.com/devcontainers/python:3.12 to mcr.microsoft.com/devcontainers/python:3.12@sha256:4c12f5b63120240d923320ddc16fb8a386d4a5e35236f3d0b6e5c2c170355041",
+        "Warn: downloadThenRun not pinned by hash: .devcontainer/Dockerfile:31-32",
+        "Warn: pipCommand not pinned by hash: .devcontainer/Dockerfile:38",
+        "Warn: downloadThenRun not pinned by hash: .github/workflows/ai-fix-ci-annotations.yml:181",
+        "Warn: downloadThenRun not pinned by hash: .github/workflows/ai-fix-develop-ci.yml:297",
+        "Warn: downloadThenRun not pinned by hash: .github/workflows/ai-fix-flaky-e2e-tests.yml:101",
+        "Warn: downloadThenRun not pinned by hash: .github/workflows/ai-fix-nightly.yml:170",
+        "Warn: downloadThenRun not pinned by hash: .github/workflows/ai-issue-triage.yml:55",
+        "Warn: downloadThenRun not pinned by hash: .github/workflows/ai-pr-review.yml:165",
+        "Warn: downloadThenRun not pinned by hash: .github/workflows/ai-pr-review.yml:299",
+        "Warn: downloadThenRun not pinned by hash: .github/workflows/ai-qa-testing.yml:103",
+        "Warn: downloadThenRun not pinned by hash: .github/workflows/ai-test-coverage.yml:83",
+        "Warn: downloadThenRun not pinned by hash: .github/workflows/ai-test-coverage.yml:181",
+        "Warn: downloadThenRun not pinned by hash: .github/workflows/ai-update-docs.yml:155",
+        "Warn: pipCommand not pinned by hash: .github/workflows/enforce-pre-commit.yml:52",
+        "Warn: pipCommand not pinned by hash: .github/workflows/meta-skill-discovery.yml:65",
+        "Warn: npmCommand not pinned by hash: .github/workflows/publish-component-v2-lib.yml:52",
+        "Warn: pipCommand not pinned by hash: .github/workflows/python-tests.yml:291",
+        "Info: 172 out of 172 GitHub-owned GitHubAction dependencies pinned",
+        "Info:   3 out of   3 third-party GitHubAction dependencies pinned",
+        "Info:   0 out of   1 npmCommand dependencies pinned",
+        "Info:   0 out of   1 containerImage dependencies pinned",
+        "Info:   0 out of  12 downloadThenRun dependencies pinned",
+        "Info:   0 out of   4 pipCommand dependencies pinned"
+      ],
+      "documentation": {
+        "short": "Determines if the project has declared and pinned the dependencies of its build process.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#pinned-dependencies"
+      },
+      "name": "Pinned-Dependencies",
+      "reason": "dependency not pinned by hash detected -- score normalized to 6",
+      "score": 6
+    },
+    {
+      "details": [
+        "Warn: no fuzzer integrations found"
+      ],
+      "documentation": {
+        "short": "Determines if the project uses fuzzing.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#fuzzing"
+      },
+      "name": "Fuzzing",
+      "reason": "project is not fuzzed",
+      "score": 0
+    },
+    {
+      "details": [
+        "Info: Project packages its releases by way of GitHub Actions.: .github/workflows/nightly.yml:146"
+      ],
+      "documentation": {
+        "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#packaging"
+      },
+      "name": "Packaging",
+      "reason": "packaging workflow detected",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project uses static code analysis.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#sast"
+      },
+      "name": "SAST",
+      "reason": "internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `cursor` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.",
+      "score": -1
+    }
+  ],
+  "date": "2026-11-30",
+  "repo": {
+    "commit": "7661f384a7e0de7bfdd359ba9182929474295358",
+    "name": "github.com/streamlit/streamlit"
+  },
+  "score": 7.4,
+  "scorecard": {
+    "commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+    "version": "v5.7.0"
+  }
+}

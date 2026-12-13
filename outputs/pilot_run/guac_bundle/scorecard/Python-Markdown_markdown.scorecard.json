@@ -1,0 +1,228 @@
+{
+  "checks": [
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project is \"actively maintained\".",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#maintained"
+      },
+      "name": "Maintained",
+      "reason": "30 commit(s) and 18 issue activity found in the last 90 days -- score normalized to 10",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#code-review"
+      },
+      "name": "Code-Review",
+      "reason": "Found 28/30 approved changesets -- score normalized to 9",
+      "score": 9
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dangerous-workflow"
+      },
+      "name": "Dangerous-Workflow",
+      "reason": "no dangerous workflow patterns detected",
+      "score": 10
+    },
+    {
+      "details": [
+        "Warn: no topLevel permission defined: .github/workflows/changelog-enforcer.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/changelog-validator.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/deploy.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/manual_deploy.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/tox.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/version_check.yml:1",
+        "Info: no jobLevel write permissions found"
+      ],
+      "documentation": {
+        "short": "Determines if the project's workflows follow the principle of least privilege.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#token-permissions"
+      },
+      "name": "Token-Permissions",
+      "reason": "detected GitHub workflow tokens with excessive permissions",
+      "score": 0
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#binary-artifacts"
+      },
+      "name": "Binary-Artifacts",
+      "reason": "no binaries found in the repo",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#cii-best-practices"
+      },
+      "name": "CII-Best-Practices",
+      "reason": "no effort to earn an OpenSSF best practices badge detected",
+      "score": 0
+    },
+    {
+      "details": [
+        "Warn: no security policy file detected",
+        "Warn: no security file to analyze",
+        "Warn: no security file to analyze",
+        "Warn: no security file to analyze"
+      ],
+      "documentation": {
+        "short": "Determines if the project has published a security policy.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#security-policy"
+      },
+      "name": "Security-Policy",
+      "reason": "security policy file not detected",
+      "score": 0
+    },
+    {
+      "details": [
+        "Info: OSSFuzz integration found"
+      ],
+      "documentation": {
+        "short": "Determines if the project uses fuzzing.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#fuzzing"
+      },
+      "name": "Fuzzing",
+      "reason": "project is fuzzed",
+      "score": 10
+    },
+    {
+      "details": [
+        "Info: project has a license file: LICENSE.md:0",
+        "Info: FSF or OSI recognized license: BSD 3-Clause \"New\" or \"Revised\" License: LICENSE.md:0"
+      ],
+      "documentation": {
+        "short": "Determines if the project has defined a license.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#license"
+      },
+      "name": "License",
+      "reason": "license file detected",
+      "score": 10
+    },
+    {
+      "details": [
+        "Info: Project packages its releases by way of GitHub Actions.: .github/workflows/deploy.yml:10"
+      ],
+      "documentation": {
+        "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#packaging"
+      },
+      "name": "Packaging",
+      "reason": "packaging workflow detected",
+      "score": 10
+    },
+    {
+      "details": [
+        "Warn: release artifact 3.11.4 not signed: https://api.github.com/repos/Python-Markdown/markdown/releases/458351565",
+        "Warn: release artifact 3.11.3 not signed: https://api.github.com/repos/Python-Markdown/markdown/releases/435695769",
+        "Warn: release artifact 3.11.2 not signed: https://api.github.com/repos/Python-Markdown/markdown/releases/417675001",
+        "Warn: release artifact 3.11.1 not signed: https://api.github.com/repos/Python-Markdown/markdown/releases/412033372",
+        "Warn: release artifact 3.11.0 not signed: https://api.github.com/repos/Python-Markdown/markdown/releases/396645509",
+        "Warn: release artifact 3.11.4 is not immutable: https://api.github.com/repos/Python-Markdown/markdown/releases/458351565",
+        "Warn: release artifact 3.11.3 is not immutable: https://api.github.com/repos/Python-Markdown/markdown/releases/435695769",
+        "Warn: release artifact 3.11.2 is not immutable: https://api.github.com/repos/Python-Markdown/markdown/releases/417675001",
+        "Warn: release artifact 3.11.1 is not immutable: https://api.github.com/repos/Python-Markdown/markdown/releases/412033372",
+        "Warn: release artifact 3.11.0 is not immutable: https://api.github.com/repos/Python-Markdown/markdown/releases/396645509",
+        "Warn: release artifact 3.11.4 does not have provenance: https://api.github.com/repos/Python-Markdown/markdown/releases/458351565",
+        "Warn: release artifact 3.11.3 does not have provenance: https://api.github.com/repos/Python-Markdown/markdown/releases/435695769",
+        "Warn: release artifact 3.11.2 does not have provenance: https://api.github.com/repos/Python-Markdown/markdown/releases/417675001",
+        "Warn: release artifact 3.11.1 does not have provenance: https://api.github.com/repos/Python-Markdown/markdown/releases/412033372",
+        "Warn: release artifact 3.11.0 does not have provenance: https://api.github.com/repos/Python-Markdown/markdown/releases/396645509"
+      ],
+      "documentation": {
+        "short": "Determines if the project cryptographically signs release artifacts.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#signed-releases"
+      },
+      "name": "Signed-Releases",
+      "reason": "Project has not signed or included provenance with any releases.",
+      "score": 0
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#branch-protection"
+      },
+      "name": "Branch-Protection",
+      "reason": "internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md",
+      "score": -1
+    },
+    {
+      "details": [
+        "Warn: 0 commits out of 30 are checked with a SAST tool"
+      ],
+      "documentation": {
+        "short": "Determines if the project uses static code analysis.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#sast"
+      },
+      "name": "SAST",
+      "reason": "SAST tool is not run on all commits -- score normalized to 0",
+      "score": 0
+    },
+    {
+      "details": [
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/changelog-enforcer.yml:15: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/changelog-enforcer.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/changelog-validator.yml:16: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/changelog-validator.yml/master?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/changelog-validator.yml:19: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/changelog-validator.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/changelog-validator.yml:31: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/changelog-validator.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/changelog-validator.yml:33: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/changelog-validator.yml/master?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/changelog-validator.yml:43: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/changelog-validator.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/deploy.yml:13: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/deploy.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/deploy.yml:15: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/deploy.yml/master?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/deploy.yml:26: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/deploy.yml/master?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/deploy.yml:36: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/deploy.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/deploy.yml:56: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/deploy.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/deploy.yml:60: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/deploy.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/deploy.yml:66: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/deploy.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/manual_deploy.yml:18: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/manual_deploy.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/manual_deploy.yml:23: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/manual_deploy.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/manual_deploy.yml:29: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/manual_deploy.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tox.yml:43: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/tox.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tox.yml:45: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/tox.yml/master?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/tox.yml:57: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/tox.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tox.yml:76: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/tox.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tox.yml:78: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/tox.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/version_check.yml:15: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/version_check.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/version_check.yml:17: update your workflow using https://app.stepsecurity.io/secureworkflow/Python-Markdown/markdown/version_check.yml/master?enable=pin",
+        "Warn: pipCommand not pinned by hash: .github/workflows/changelog-validator.yml:38",
+        "Warn: pipCommand not pinned by hash: .github/workflows/deploy.yml:72",
+        "Warn: pipCommand not pinned by hash: .github/workflows/deploy.yml:73",
+        "Warn: pipCommand not pinned by hash: .github/workflows/deploy.yml:20",
+        "Warn: pipCommand not pinned by hash: .github/workflows/manual_deploy.yml:35",
+        "Warn: pipCommand not pinned by hash: .github/workflows/manual_deploy.yml:36",
+        "Warn: pipCommand not pinned by hash: .github/workflows/tox.yml:52",
+        "Warn: pipCommand not pinned by hash: .github/workflows/tox.yml:83",
+        "Warn: pipCommand not pinned by hash: .github/workflows/version_check.yml:22",
+        "Info:   0 out of  17 GitHub-owned GitHubAction dependencies pinned",
+        "Info:   1 out of   7 third-party GitHubAction dependencies pinned",
+        "Info:   0 out of   9 pipCommand dependencies pinned"
+      ],
+      "documentation": {
+        "short": "Determines if the project has declared and pinned the dependencies of its build process.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#pinned-dependencies"
+      },
+      "name": "Pinned-Dependencies",
+      "reason": "dependency not pinned by hash detected -- score normalized to 0",
+      "score": 0
+    }
+  ],
+  "date": "2026-11-30",
+  "repo": {
+    "commit": "3d2c99c929823dd87b2862f5320a7ac129e8fc9b",
+    "name": "github.com/Python-Markdown/markdown"
+  },
+  "score": 5.7,
+  "scorecard": {
+    "commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+    "version": "v5.7.0"
+  }
+}

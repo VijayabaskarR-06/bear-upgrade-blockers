@@ -1,0 +1,303 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "bear-upgrade-blockers",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "bom-ref": "pkg:pypi/celery@5.7.0",
+      "name": "celery",
+      "version": "5.7.0",
+      "purl": "pkg:pypi/celery@5.7.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/celery/celery"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/amqp@5.4.2",
+      "name": "amqp",
+      "version": "5.4.2",
+      "purl": "pkg:pypi/amqp@5.4.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/celery/py-amqp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/billiard@4.3.2",
+      "name": "billiard",
+      "version": "4.3.2",
+      "purl": "pkg:pypi/billiard@4.3.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/celery/billiard"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/click-didyoumean@0.3.1",
+      "name": "click-didyoumean",
+      "version": "0.3.1",
+      "purl": "pkg:pypi/click-didyoumean@0.3.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/click-contrib/click-didyoumean"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/click-plugins@1.1.1.2",
+      "name": "click-plugins",
+      "version": "1.1.1.2",
+      "purl": "pkg:pypi/click-plugins@1.1.1.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/click-contrib/click-plugins"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/click-repl@0.4.1",
+      "name": "click-repl",
+      "version": "0.4.1",
+      "purl": "pkg:pypi/click-repl@0.4.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/click-contrib/click-repl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/click@8.5.1",
+      "name": "click",
+      "version": "8.5.1",
+      "purl": "pkg:pypi/click@8.5.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pallets/click"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/kombu@5.7.0",
+      "name": "kombu",
+      "version": "5.7.0",
+      "purl": "pkg:pypi/kombu@5.7.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/celery/kombu"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/prompt-toolkit@3.0.53",
+      "name": "prompt-toolkit",
+      "version": "3.0.53",
+      "purl": "pkg:pypi/prompt-toolkit@3.0.53",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/prompt-toolkit/python-prompt-toolkit"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-dateutil@2.9.0.post0",
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "purl": "pkg:pypi/python-dateutil@2.9.0.post0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/dateutil/dateutil"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/six@1.17.0",
+      "name": "six",
+      "version": "1.17.0",
+      "purl": "pkg:pypi/six@1.17.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/benjaminp/six"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typing-extensions@4.16.0",
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python/typing_extensions"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tzlocal@5.4.5",
+      "name": "tzlocal",
+      "version": "5.4.5",
+      "purl": "pkg:pypi/tzlocal@5.4.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/regebro/tzlocal"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/vine@5.1.0",
+      "name": "vine",
+      "version": "5.1.0",
+      "purl": "pkg:pypi/vine@5.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/celery/vine"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/wcwidth@0.9.6",
+      "name": "wcwidth",
+      "version": "0.9.6",
+      "purl": "pkg:pypi/wcwidth@0.9.6",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jquast/wcwidth"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:pypi/amqp@5.4.2",
+      "dependsOn": [
+        "pkg:pypi/vine@5.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/billiard@4.3.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/celery@5.7.0",
+      "dependsOn": [
+        "pkg:pypi/billiard@4.3.2",
+        "pkg:pypi/click-didyoumean@0.3.1",
+        "pkg:pypi/click-plugins@1.1.1.2",
+        "pkg:pypi/click-repl@0.4.1",
+        "pkg:pypi/click@8.5.1",
+        "pkg:pypi/kombu@5.7.0",
+        "pkg:pypi/python-dateutil@2.9.0.post0",
+        "pkg:pypi/tzlocal@5.4.5",
+        "pkg:pypi/vine@5.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/click-didyoumean@0.3.1",
+      "dependsOn": [
+        "pkg:pypi/click@8.5.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/click-plugins@1.1.1.2",
+      "dependsOn": [
+        "pkg:pypi/click@8.5.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/click-repl@0.4.1",
+      "dependsOn": [
+        "pkg:pypi/click@8.5.1",
+        "pkg:pypi/prompt-toolkit@3.0.53",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/click@8.5.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/kombu@5.7.0",
+      "dependsOn": [
+        "pkg:pypi/amqp@5.4.2",
+        "pkg:pypi/vine@5.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/prompt-toolkit@3.0.53",
+      "dependsOn": [
+        "pkg:pypi/wcwidth@0.9.6"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/python-dateutil@2.9.0.post0",
+      "dependsOn": [
+        "pkg:pypi/six@1.17.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/six@1.17.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/typing-extensions@4.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/tzlocal@5.4.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/vine@5.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/wcwidth@0.9.6",
+      "dependsOn": []
+    }
+  ]
+}

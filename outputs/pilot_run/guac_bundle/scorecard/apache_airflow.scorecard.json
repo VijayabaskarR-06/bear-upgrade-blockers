@@ -1,0 +1,235 @@
+{
+  "checks": [
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#code-review"
+      },
+      "name": "Code-Review",
+      "reason": "all changesets reviewed",
+      "score": 10
+    },
+    {
+      "details": [
+        "Warn: no GitHub/GitLab publishing workflow detected."
+      ],
+      "documentation": {
+        "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#packaging"
+      },
+      "name": "Packaging",
+      "reason": "packaging workflow not detected",
+      "score": -1
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project is \"actively maintained\".",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#maintained"
+      },
+      "name": "Maintained",
+      "reason": "30 commit(s) and 9 issue activity found in the last 90 days -- score normalized to 10",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dangerous-workflow"
+      },
+      "name": "Dangerous-Workflow",
+      "reason": "no workflows found",
+      "score": -1
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project's workflows follow the principle of least privilege.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#token-permissions"
+      },
+      "name": "Token-Permissions",
+      "reason": "No tokens found",
+      "score": -1
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#cii-best-practices"
+      },
+      "name": "CII-Best-Practices",
+      "reason": "no effort to earn an OpenSSF best practices badge detected",
+      "score": 0
+    },
+    {
+      "details": [
+        "Info: project has a license file: LICENSE:0",
+        "Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0"
+      ],
+      "documentation": {
+        "short": "Determines if the project has defined a license.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#license"
+      },
+      "name": "License",
+      "reason": "license file detected",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#binary-artifacts"
+      },
+      "name": "Binary-Artifacts",
+      "reason": "no binaries found in the repo",
+      "score": 10
+    },
+    {
+      "details": [
+        "Info: security policy file detected: github.com/apache/.github/.github/SECURITY.md:1",
+        "Info: Found linked content: github.com/apache/.github/.github/SECURITY.md:1",
+        "Info: Found disclosure, vulnerability, and/or timelines in security policy: github.com/apache/.github/.github/SECURITY.md:1",
+        "Info: Found text in security policy: github.com/apache/.github/.github/SECURITY.md:1"
+      ],
+      "documentation": {
+        "short": "Determines if the project has published a security policy.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#security-policy"
+      },
+      "name": "Security-Policy",
+      "reason": "security policy file detected",
+      "score": 10
+    },
+    {
+      "details": [
+        "Info: signed release artifact: apache-airflow-ts-sdk-1.0.0-src.tar.gz.asc: https://github.com/apache/airflow/releases/tag/ts-sdk/1.0.0",
+        "Info: signed release artifact: apache-airflow-java-sdk-1.0.0-src.tar.gz.asc: https://github.com/apache/airflow/releases/tag/java-sdk/1.0.0",
+        "Info: signed release artifact: apache-airflow-go-sdk-1.0.0-src.tar.gz.asc: https://github.com/apache/airflow/releases/tag/go-sdk/v1.0.0",
+        "Info: signed release artifact: apache_airflow-3.4.0-py3-none-any.whl.asc: https://github.com/apache/airflow/releases/tag/3.4.0",
+        "Info: signed release artifact: apache_airflow-3.3.2-py3-none-any.whl.asc: https://github.com/apache/airflow/releases/tag/3.3.2",
+        "Warn: release artifact ts-sdk/1.0.0 does not have provenance: https://api.github.com/repos/apache/airflow/releases/444015458",
+        "Warn: release artifact java-sdk/1.0.0 does not have provenance: https://api.github.com/repos/apache/airflow/releases/443991241",
+        "Warn: release artifact go-sdk/v1.0.0 does not have provenance: https://api.github.com/repos/apache/airflow/releases/444038217",
+        "Warn: release artifact 3.4.0 does not have provenance: https://api.github.com/repos/apache/airflow/releases/436510240",
+        "Warn: release artifact 3.3.2 does not have provenance: https://api.github.com/repos/apache/airflow/releases/390631037"
+      ],
+      "documentation": {
+        "short": "Determines if the project cryptographically signs release artifacts.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#signed-releases"
+      },
+      "name": "Signed-Releases",
+      "reason": "5 out of the last 5 releases have a total of 5 signed artifacts.",
+      "score": 8
+    },
+    {
+      "details": [
+        "Info: 'allow deletion' disabled on branch 'main'",
+        "Info: 'force pushes' disabled on branch 'main'",
+        "Warn: 'branch protection settings apply to administrators' is disabled on branch 'main'",
+        "Warn: 'stale review dismissal' is disabled on branch 'main'",
+        "Warn: required approving review count is 1 on branch 'main'",
+        "Warn: codeowners review is not required on branch 'main'",
+        "Warn: 'last push approval' is disabled on branch 'main'",
+        "Warn: 'up-to-date branches' is disabled on branch 'main'",
+        "Info: status check found to merge onto on branch 'main'",
+        "Info: PRs are required in order to make changes on branch 'main'"
+      ],
+      "documentation": {
+        "short": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#branch-protection"
+      },
+      "name": "Branch-Protection",
+      "reason": "branch protection is not maximal on development and all release branches",
+      "score": 4
+    },
+    {
+      "details": [
+        "Info: OSSFuzz integration found"
+      ],
+      "documentation": {
+        "short": "Determines if the project uses fuzzing.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#fuzzing"
+      },
+      "name": "Fuzzing",
+      "reason": "project is fuzzed",
+      "score": 10
+    },
+    {
+      "details": [
+        "Warn: containerImage not pinned by hash: Dockerfile:2484",
+        "Warn: containerImage not pinned by hash: Dockerfile:2542",
+        "Warn: containerImage not pinned by hash: Dockerfile:2556",
+        "Warn: containerImage not pinned by hash: Dockerfile:2752",
+        "Warn: containerImage not pinned by hash: Dockerfile:2805",
+        "Warn: containerImage not pinned by hash: Dockerfile.ci:2169",
+        "Warn: containerImage not pinned by hash: Dockerfile.ci:2250",
+        "Warn: containerImage not pinned by hash: airflow-e2e-tests/docker/openlineage-compat.Dockerfile:25",
+        "Warn: containerImage not pinned by hash: chart/dockerfiles/pgbouncer-exporter/Dockerfile:21",
+        "Warn: containerImage not pinned by hash: chart/dockerfiles/pgbouncer-exporter/Dockerfile:38",
+        "Warn: containerImage not pinned by hash: chart/dockerfiles/pgbouncer/Dockerfile:18",
+        "Warn: containerImage not pinned by hash: chart/dockerfiles/pgbouncer/Dockerfile:52",
+        "Warn: containerImage not pinned by hash: docker-stack-docs/docker-examples/extending/add-airflow-configuration/Dockerfile:20",
+        "Warn: containerImage not pinned by hash: docker-stack-docs/docker-examples/extending/add-apt-packages/Dockerfile:20",
+        "Warn: containerImage not pinned by hash: docker-stack-docs/docker-examples/extending/add-build-essential-extend/Dockerfile:20",
+        "Warn: containerImage not pinned by hash: docker-stack-docs/docker-examples/extending/add-providers/Dockerfile:20",
+        "Warn: containerImage not pinned by hash: docker-stack-docs/docker-examples/extending/add-pypi-packages-constraints/Dockerfile:20",
+        "Warn: containerImage not pinned by hash: docker-stack-docs/docker-examples/extending/add-pypi-packages-uv/Dockerfile:20",
+        "Warn: containerImage not pinned by hash: docker-stack-docs/docker-examples/extending/add-pypi-packages/Dockerfile:20",
+        "Warn: containerImage not pinned by hash: docker-stack-docs/docker-examples/extending/add-python-venv/Dockerfile:20",
+        "Warn: containerImage not pinned by hash: docker-stack-docs/docker-examples/extending/add-requirement-packages/Dockerfile:20",
+        "Warn: containerImage not pinned by hash: docker-stack-docs/docker-examples/extending/custom-providers/Dockerfile:20",
+        "Warn: containerImage not pinned by hash: docker-stack-docs/docker-examples/extending/embedding-dags/Dockerfile:20",
+        "Warn: containerImage not pinned by hash: docker-stack-docs/docker-examples/extending/slim-with-providers/Dockerfile:20",
+        "Warn: containerImage not pinned by hash: docker-stack-docs/docker-examples/extending/writable-directory/Dockerfile:20",
+        "Warn: containerImage not pinned by hash: docker-stack-docs/docker-images-recipes/gcloud.Dockerfile:19",
+        "Warn: containerImage not pinned by hash: docker-stack-docs/docker-images-recipes/go-beam.Dockerfile:19",
+        "Warn: containerImage not pinned by hash: docker-stack-docs/docker-images-recipes/hadoop.Dockerfile:19",
+        "Warn: containerImage not pinned by hash: providers/amazon/src/airflow/providers/amazon/aws/executors/Dockerfile:19: pin your Docker image by updating apache/airflow:latest to apache/airflow:latest@sha256:a8d9d19c563c768b2bc605ef26440f28a9164ea886064e99c599b057432ff572",
+        "Warn: containerImage not pinned by hash: providers/amazon/src/airflow/providers/amazon/aws/executors/aws_lambda/docker/Dockerfile:20: pin your Docker image by updating public.ecr.aws/lambda/python:3.12 to public.ecr.aws/lambda/python:3.12@sha256:ad2f55fe2cf91a997bc986410cab85a41b7c7bae65ba881e69173a76d022133e",
+        "Warn: containerImage not pinned by hash: providers/google/tests/system/google/cloud/vertex_ai/resources/agent_engine/Dockerfile:17: pin your Docker image by updating python:3.12-slim to python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+        "Warn: pipCommand not pinned by hash: Dockerfile:2738-2746",
+        "Warn: pipCommand not pinned by hash: docker-stack-docs/docker-examples/extending/add-build-essential-extend/Dockerfile:29",
+        "Warn: pipCommand not pinned by hash: docker-stack-docs/docker-examples/extending/add-providers/Dockerfile:30",
+        "Warn: pipCommand not pinned by hash: docker-stack-docs/docker-examples/extending/add-pypi-packages-constraints/Dockerfile:21",
+        "Warn: pipCommand not pinned by hash: docker-stack-docs/docker-examples/extending/add-pypi-packages/Dockerfile:21",
+        "Warn: pipCommand not pinned by hash: docker-stack-docs/docker-examples/extending/add-python-venv/Dockerfile:22-23",
+        "Warn: pipCommand not pinned by hash: docker-stack-docs/docker-examples/extending/add-requirement-packages/Dockerfile:22",
+        "Warn: pipCommand not pinned by hash: docker-stack-docs/docker-examples/extending/custom-providers/Dockerfile:21",
+        "Warn: pipCommand not pinned by hash: docker-stack-docs/docker-examples/extending/slim-with-providers/Dockerfile:21-26",
+        "Warn: pipCommand not pinned by hash: providers/amazon/src/airflow/providers/amazon/aws/executors/aws_lambda/docker/Dockerfile:43",
+        "Warn: pipCommand not pinned by hash: providers/amazon/src/airflow/providers/amazon/aws/executors/aws_lambda/docker/Dockerfile:43",
+        "Info:   2 out of  33 containerImage dependencies pinned",
+        "Info:   1 out of  12 pipCommand dependencies pinned"
+      ],
+      "documentation": {
+        "short": "Determines if the project has declared and pinned the dependencies of its build process.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#pinned-dependencies"
+      },
+      "name": "Pinned-Dependencies",
+      "reason": "dependency not pinned by hash detected -- score normalized to 0",
+      "score": 0
+    },
+    {
+      "details": [
+        "Warn: 24 commits out of 30 are checked with a SAST tool"
+      ],
+      "documentation": {
+        "short": "Determines if the project uses static code analysis.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#sast"
+      },
+      "name": "SAST",
+      "reason": "SAST tool is not run on all commits -- score normalized to 8",
+      "score": 8
+    }
+  ],
+  "date": "2026-11-30",
+  "repo": {
+    "commit": "5b7ec7c61e3517c926e4eafb08a76c1c6615adb8",
+    "name": "github.com/apache/airflow"
+  },
+  "score": 7.7,
+  "scorecard": {
+    "commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+    "version": "v5.7.0"
+  }
+}

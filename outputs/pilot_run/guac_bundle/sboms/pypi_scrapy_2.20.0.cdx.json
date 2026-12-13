@@ -1,0 +1,918 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "bear-upgrade-blockers",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "bom-ref": "pkg:pypi/scrapy@2.20.0",
+      "name": "scrapy",
+      "version": "2.20.0",
+      "purl": "pkg:pypi/scrapy@2.20.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/scrapy/scrapy"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/aiodns@4.0.4",
+      "name": "aiodns",
+      "version": "4.0.4",
+      "purl": "pkg:pypi/aiodns@4.0.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/aio-libs/aiodns"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/aioftp@0.28.3",
+      "name": "aioftp",
+      "version": "0.28.3",
+      "purl": "pkg:pypi/aioftp@0.28.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/aio-libs/aioftp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/aiohappyeyeballs@2.7.1",
+      "name": "aiohappyeyeballs",
+      "version": "2.7.1",
+      "purl": "pkg:pypi/aiohappyeyeballs@2.7.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/aio-libs/aiohappyeyeballs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/aiohttp@3.14.5",
+      "name": "aiohttp",
+      "version": "3.14.5",
+      "purl": "pkg:pypi/aiohttp@3.14.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/aio-libs/aiohttp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/aiosignal@1.4.0",
+      "name": "aiosignal",
+      "version": "1.4.0",
+      "purl": "pkg:pypi/aiosignal@1.4.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/aio-libs/aiosignal"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/attrs@26.1.0",
+      "name": "attrs",
+      "version": "26.1.0",
+      "purl": "pkg:pypi/attrs@26.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-attrs/attrs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/automat@25.4.16",
+      "name": "automat",
+      "version": "25.4.16",
+      "purl": "pkg:pypi/automat@25.4.16",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/glyph/automat"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/brotli@1.2.1",
+      "name": "brotli",
+      "version": "1.2.1",
+      "purl": "pkg:pypi/brotli@1.2.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/google/brotli"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/certifi@2026.11.20",
+      "name": "certifi",
+      "version": "2026.11.20",
+      "purl": "pkg:pypi/certifi@2026.11.20",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/certifi/python-certifi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cffi@2.1.1",
+      "name": "cffi",
+      "version": "2.1.1",
+      "purl": "pkg:pypi/cffi@2.1.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-cffi/cffi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/charset-normalizer@3.5.3",
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "purl": "pkg:pypi/charset-normalizer@3.5.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jawah/charset_normalizer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/constantly@23.10.4",
+      "name": "constantly",
+      "version": "23.10.4",
+      "purl": "pkg:pypi/constantly@23.10.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/twisted/constantly"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cryptography@51.0.1",
+      "name": "cryptography",
+      "version": "51.0.1",
+      "purl": "pkg:pypi/cryptography@51.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pyca/cryptography"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cssselect@1.6.0",
+      "name": "cssselect",
+      "version": "1.6.0",
+      "purl": "pkg:pypi/cssselect@1.6.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/scrapy/cssselect"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/defusedxml@0.7.1",
+      "name": "defusedxml",
+      "version": "0.7.1",
+      "purl": "pkg:pypi/defusedxml@0.7.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tiran/defusedxml"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/filelock@4.5.1",
+      "name": "filelock",
+      "version": "4.5.1",
+      "purl": "pkg:pypi/filelock@4.5.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tox-dev/filelock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/formerly@0.1.0",
+      "name": "formerly",
+      "version": "0.1.0",
+      "purl": "pkg:pypi/formerly@0.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/scrapy/formerly"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/frostwork@0.2.2",
+      "name": "frostwork",
+      "version": "0.2.2",
+      "purl": "pkg:pypi/frostwork@0.2.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/scrapy/frostwork"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/frozenlist@1.8.0",
+      "name": "frozenlist",
+      "version": "1.8.0",
+      "purl": "pkg:pypi/frozenlist@1.8.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/aio-libs/frozenlist"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/hyperlink@21.0.0",
+      "name": "hyperlink",
+      "version": "21.0.0",
+      "purl": "pkg:pypi/hyperlink@21.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-hyper/hyperlink"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/idna@3.22.0",
+      "name": "idna",
+      "version": "3.22.0",
+      "purl": "pkg:pypi/idna@3.22.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/kjd/idna"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/incremental@24.11.0",
+      "name": "incremental",
+      "version": "24.11.0",
+      "purl": "pkg:pypi/incremental@24.11.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/twisted/incremental"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/itemadapter@0.14.0",
+      "name": "itemadapter",
+      "version": "0.14.0",
+      "purl": "pkg:pypi/itemadapter@0.14.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/scrapy/itemadapter"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/itemloaders@1.5.0",
+      "name": "itemloaders",
+      "version": "1.5.0",
+      "purl": "pkg:pypi/itemloaders@1.5.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/scrapy/itemloaders"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jmespath@1.1.0",
+      "name": "jmespath",
+      "version": "1.1.0",
+      "purl": "pkg:pypi/jmespath@1.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jmespath/jmespath.py"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/lxml@6.2.1",
+      "name": "lxml",
+      "version": "6.2.1",
+      "purl": "pkg:pypi/lxml@6.2.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/lxml/lxml"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/multidict@7.2.1",
+      "name": "multidict",
+      "version": "7.2.1",
+      "purl": "pkg:pypi/multidict@7.2.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/aio-libs/multidict"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/packaging@26.4.0",
+      "name": "packaging",
+      "version": "26.4.0",
+      "purl": "pkg:pypi/packaging@26.4.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pypa/packaging"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/parsel@1.12.1",
+      "name": "parsel",
+      "version": "1.12.1",
+      "purl": "pkg:pypi/parsel@1.12.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/scrapy/parsel"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/platformdirs@4.14.10",
+      "name": "platformdirs",
+      "version": "4.14.10",
+      "purl": "pkg:pypi/platformdirs@4.14.10",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tox-dev/platformdirs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/propcache@0.5.4",
+      "name": "propcache",
+      "version": "0.5.4",
+      "purl": "pkg:pypi/propcache@0.5.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/aio-libs/propcache"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/protego@0.7.0",
+      "name": "protego",
+      "version": "0.7.0",
+      "purl": "pkg:pypi/protego@0.7.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/scrapy/protego"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pycares@5.2.1",
+      "name": "pycares",
+      "version": "5.2.1",
+      "purl": "pkg:pypi/pycares@5.2.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/saghul/pycares"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pycparser@3.12.0",
+      "name": "pycparser",
+      "version": "3.12.0",
+      "purl": "pkg:pypi/pycparser@3.12.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/eliben/pycparser"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydispatcher@2.0.7",
+      "name": "pydispatcher",
+      "version": "2.0.7",
+      "purl": "pkg:pypi/pydispatcher@2.0.7",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/mcfletch/pydispatcher"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyopenssl@26.5.1",
+      "name": "pyopenssl",
+      "version": "26.5.1",
+      "purl": "pkg:pypi/pyopenssl@26.5.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pyca/pyopenssl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/queuelib@1.10.0",
+      "name": "queuelib",
+      "version": "1.10.0",
+      "purl": "pkg:pypi/queuelib@1.10.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/scrapy/queuelib"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/requests-file@3.0.1",
+      "name": "requests-file",
+      "version": "3.0.1",
+      "purl": "pkg:pypi/requests-file@3.0.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/requests@2.34.2",
+      "name": "requests",
+      "version": "2.34.2",
+      "purl": "pkg:pypi/requests@2.34.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/psf/requests"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/service-identity@26.1.0",
+      "name": "service-identity",
+      "version": "26.1.0",
+      "purl": "pkg:pypi/service-identity@26.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pyca/service-identity"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tldextract@5.4.0",
+      "name": "tldextract",
+      "version": "5.4.0",
+      "purl": "pkg:pypi/tldextract@5.4.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/john-kurkowski/tldextract"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/twisted@26.10.0",
+      "name": "twisted",
+      "version": "26.10.0",
+      "purl": "pkg:pypi/twisted@26.10.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/twisted/twisted"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typing-extensions@4.16.0",
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python/typing_extensions"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/urllib3@2.8.0",
+      "name": "urllib3",
+      "version": "2.8.0",
+      "purl": "pkg:pypi/urllib3@2.8.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/urllib3/urllib3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/w3lib@2.6.0",
+      "name": "w3lib",
+      "version": "2.6.0",
+      "purl": "pkg:pypi/w3lib@2.6.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/scrapy/w3lib"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/yarl@1.25.1",
+      "name": "yarl",
+      "version": "1.25.1",
+      "purl": "pkg:pypi/yarl@1.25.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/aio-libs/yarl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/zope-interface@8.7.0",
+      "name": "zope-interface",
+      "version": "8.7.0",
+      "purl": "pkg:pypi/zope-interface@8.7.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/zopefoundation/zope.interface"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:pypi/aiodns@4.0.4",
+      "dependsOn": [
+        "pkg:pypi/pycares@5.2.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/aioftp@0.28.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/aiohappyeyeballs@2.7.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/aiohttp@3.14.5",
+      "dependsOn": [
+        "pkg:pypi/aiohappyeyeballs@2.7.1",
+        "pkg:pypi/aiosignal@1.4.0",
+        "pkg:pypi/attrs@26.1.0",
+        "pkg:pypi/frozenlist@1.8.0",
+        "pkg:pypi/multidict@7.2.1",
+        "pkg:pypi/propcache@0.5.4",
+        "pkg:pypi/yarl@1.25.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/aiosignal@1.4.0",
+      "dependsOn": [
+        "pkg:pypi/frozenlist@1.8.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/attrs@26.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/automat@25.4.16",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/brotli@1.2.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/certifi@2026.11.20",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cffi@2.1.1",
+      "dependsOn": [
+        "pkg:pypi/pycparser@3.12.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/charset-normalizer@3.5.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/constantly@23.10.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cryptography@51.0.1",
+      "dependsOn": [
+        "pkg:pypi/cffi@2.1.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/cssselect@1.6.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/defusedxml@0.7.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/filelock@4.5.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/formerly@0.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/frostwork@0.2.2",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/frozenlist@1.8.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/hyperlink@21.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/idna@3.22.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/incremental@24.11.0",
+      "dependsOn": [
+        "pkg:pypi/packaging@26.4.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/itemadapter@0.14.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/itemloaders@1.5.0",
+      "dependsOn": [
+        "pkg:pypi/itemadapter@0.14.0",
+        "pkg:pypi/jmespath@1.1.0",
+        "pkg:pypi/parsel@1.12.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/jmespath@1.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/lxml@6.2.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/multidict@7.2.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/packaging@26.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/parsel@1.12.1",
+      "dependsOn": [
+        "pkg:pypi/cssselect@1.6.0",
+        "pkg:pypi/jmespath@1.1.0",
+        "pkg:pypi/lxml@6.2.1",
+        "pkg:pypi/w3lib@2.6.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/platformdirs@4.14.10",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/propcache@0.5.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/protego@0.7.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pycares@5.2.1",
+      "dependsOn": [
+        "pkg:pypi/cffi@2.1.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pycparser@3.12.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pydispatcher@2.0.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pyopenssl@26.5.1",
+      "dependsOn": [
+        "pkg:pypi/cryptography@51.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/queuelib@1.10.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/requests-file@3.0.1",
+      "dependsOn": [
+        "pkg:pypi/requests@2.34.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/requests@2.34.2",
+      "dependsOn": [
+        "pkg:pypi/certifi@2026.11.20",
+        "pkg:pypi/charset-normalizer@3.5.3",
+        "pkg:pypi/idna@3.22.0",
+        "pkg:pypi/urllib3@2.8.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/scrapy@2.20.0",
+      "dependsOn": [
+        "pkg:pypi/aiodns@4.0.4",
+        "pkg:pypi/aioftp@0.28.3",
+        "pkg:pypi/aiohttp@3.14.5",
+        "pkg:pypi/brotli@1.2.1",
+        "pkg:pypi/cryptography@51.0.1",
+        "pkg:pypi/cssselect@1.6.0",
+        "pkg:pypi/defusedxml@0.7.1",
+        "pkg:pypi/formerly@0.1.0",
+        "pkg:pypi/frostwork@0.2.2",
+        "pkg:pypi/itemadapter@0.14.0",
+        "pkg:pypi/itemloaders@1.5.0",
+        "pkg:pypi/lxml@6.2.1",
+        "pkg:pypi/packaging@26.4.0",
+        "pkg:pypi/parsel@1.12.1",
+        "pkg:pypi/platformdirs@4.14.10",
+        "pkg:pypi/protego@0.7.0",
+        "pkg:pypi/pydispatcher@2.0.7",
+        "pkg:pypi/pyopenssl@26.5.1",
+        "pkg:pypi/queuelib@1.10.0",
+        "pkg:pypi/service-identity@26.1.0",
+        "pkg:pypi/tldextract@5.4.0",
+        "pkg:pypi/twisted@26.10.0",
+        "pkg:pypi/w3lib@2.6.0",
+        "pkg:pypi/zope-interface@8.7.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/service-identity@26.1.0",
+      "dependsOn": [
+        "pkg:pypi/attrs@26.1.0",
+        "pkg:pypi/cryptography@51.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/tldextract@5.4.0",
+      "dependsOn": [
+        "pkg:pypi/filelock@4.5.1",
+        "pkg:pypi/idna@3.22.0",
+        "pkg:pypi/requests-file@3.0.1",
+        "pkg:pypi/requests@2.34.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/twisted@26.10.0",
+      "dependsOn": [
+        "pkg:pypi/attrs@26.1.0",
+        "pkg:pypi/automat@25.4.16",
+        "pkg:pypi/constantly@23.10.4",
+        "pkg:pypi/hyperlink@21.0.0",
+        "pkg:pypi/incremental@24.11.0",
+        "pkg:pypi/typing-extensions@4.16.0",
+        "pkg:pypi/zope-interface@8.7.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/typing-extensions@4.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/urllib3@2.8.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/w3lib@2.6.0",
+      "dependsOn": [
+        "pkg:pypi/frostwork@0.2.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/yarl@1.25.1",
+      "dependsOn": [
+        "pkg:pypi/idna@3.22.0",
+        "pkg:pypi/multidict@7.2.1",
+        "pkg:pypi/propcache@0.5.4"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/zope-interface@8.7.0",
+      "dependsOn": []
+    }
+  ]
+}
