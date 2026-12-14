@@ -1,0 +1,1442 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "bear-upgrade-blockers",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "bom-ref": "pkg:npm/eslint@10.17.0",
+      "name": "eslint",
+      "version": "10.17.0",
+      "purl": "pkg:npm/eslint@10.17.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/eslint/eslint"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cacheable/memory@2.2.0",
+      "name": "@cacheable/memory",
+      "version": "2.2.0",
+      "purl": "pkg:npm/%40cacheable/memory@2.2.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jaredwray/cacheable"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40cacheable/utils@2.5.0",
+      "name": "@cacheable/utils",
+      "version": "2.5.0",
+      "purl": "pkg:npm/%40cacheable/utils@2.5.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jaredwray/cacheable"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40eslint-community/eslint-utils@4.10.1",
+      "name": "@eslint-community/eslint-utils",
+      "version": "4.10.1",
+      "purl": "pkg:npm/%40eslint-community/eslint-utils@4.10.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/eslint-community/eslint-utils"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40eslint-community/regexpp@4.12.4",
+      "name": "@eslint-community/regexpp",
+      "version": "4.12.4",
+      "purl": "pkg:npm/%40eslint-community/regexpp@4.12.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/eslint-community/regexpp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40eslint/config-array@0.23.7",
+      "name": "@eslint/config-array",
+      "version": "0.23.7",
+      "purl": "pkg:npm/%40eslint/config-array@0.23.7",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/eslint/rewrite"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40eslint/config-helpers@0.7.0",
+      "name": "@eslint/config-helpers",
+      "version": "0.7.0",
+      "purl": "pkg:npm/%40eslint/config-helpers@0.7.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/eslint/rewrite"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40eslint/core@1.2.1",
+      "name": "@eslint/core",
+      "version": "1.2.1",
+      "purl": "pkg:npm/%40eslint/core@1.2.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/eslint/rewrite"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40eslint/object-schema@3.0.5",
+      "name": "@eslint/object-schema",
+      "version": "3.0.5",
+      "purl": "pkg:npm/%40eslint/object-schema@3.0.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/eslint/rewrite"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40eslint/plugin-kit@0.7.3",
+      "name": "@eslint/plugin-kit",
+      "version": "0.7.3",
+      "purl": "pkg:npm/%40eslint/plugin-kit@0.7.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/eslint/rewrite"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40humanfs/core@0.19.2",
+      "name": "@humanfs/core",
+      "version": "0.19.2",
+      "purl": "pkg:npm/%40humanfs/core@0.19.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/humanwhocodes/humanfs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40humanfs/node@0.16.8",
+      "name": "@humanfs/node",
+      "version": "0.16.8",
+      "purl": "pkg:npm/%40humanfs/node@0.16.8",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/humanwhocodes/humanfs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40humanfs/types@0.15.0",
+      "name": "@humanfs/types",
+      "version": "0.15.0",
+      "purl": "pkg:npm/%40humanfs/types@0.15.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/humanwhocodes/humanfs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40humanwhocodes/module-importer@1.0.1",
+      "name": "@humanwhocodes/module-importer",
+      "version": "1.0.1",
+      "purl": "pkg:npm/%40humanwhocodes/module-importer@1.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/humanwhocodes/module-importer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40humanwhocodes/retry@0.4.3",
+      "name": "@humanwhocodes/retry",
+      "version": "0.4.3",
+      "purl": "pkg:npm/%40humanwhocodes/retry@0.4.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/humanwhocodes/retry"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0",
+      "name": "@isaacs/nonrecursive-glob-match",
+      "version": "1.1.0",
+      "purl": "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40keyv/bigmap@1.3.1",
+      "name": "@keyv/bigmap",
+      "version": "1.3.1",
+      "purl": "pkg:npm/%40keyv/bigmap@1.3.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jaredwray/keyv"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40keyv/serialize@1.1.1",
+      "name": "@keyv/serialize",
+      "version": "1.1.1",
+      "purl": "pkg:npm/%40keyv/serialize@1.1.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jaredwray/keyv"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/estree@1.0.11",
+      "name": "@types/estree",
+      "version": "1.0.11",
+      "purl": "pkg:npm/%40types/estree@1.0.11",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/json-schema@7.0.15",
+      "name": "@types/json-schema",
+      "version": "7.0.15",
+      "purl": "pkg:npm/%40types/json-schema@7.0.15",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/acorn-jsx@5.3.2",
+      "name": "acorn-jsx",
+      "version": "5.3.2",
+      "purl": "pkg:npm/acorn-jsx@5.3.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/acornjs/acorn-jsx"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/acorn@8.19.2",
+      "name": "acorn",
+      "version": "8.19.2",
+      "purl": "pkg:npm/acorn@8.19.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/acornjs/acorn"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ajv@6.15.0",
+      "name": "ajv",
+      "version": "6.15.0",
+      "purl": "pkg:npm/ajv@6.15.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/ajv-validator/ajv"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/balanced-match@4.0.4",
+      "name": "balanced-match",
+      "version": "4.0.4",
+      "purl": "pkg:npm/balanced-match@4.0.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/juliangruber/balanced-match"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/brace-expansion@5.1.4",
+      "name": "brace-expansion",
+      "version": "5.1.4",
+      "purl": "pkg:npm/brace-expansion@5.1.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/juliangruber/brace-expansion"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cacheable@2.5.0",
+      "name": "cacheable",
+      "version": "2.5.0",
+      "purl": "pkg:npm/cacheable@2.5.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jaredwray/cacheable"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cross-spawn@7.1.2",
+      "name": "cross-spawn",
+      "version": "7.1.2",
+      "purl": "pkg:npm/cross-spawn@7.1.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/moxystudio/node-cross-spawn"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/debug@4.4.3",
+      "name": "debug",
+      "version": "4.4.3",
+      "purl": "pkg:npm/debug@4.4.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/debug-js/debug"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/deep-is@0.1.4",
+      "name": "deep-is",
+      "version": "0.1.4",
+      "purl": "pkg:npm/deep-is@0.1.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/thlorenz/deep-is"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/escape-string-regexp@4.0.0",
+      "name": "escape-string-regexp",
+      "version": "4.0.0",
+      "purl": "pkg:npm/escape-string-regexp@4.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sindresorhus/escape-string-regexp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/eslint-scope@9.1.3",
+      "name": "eslint-scope",
+      "version": "9.1.3",
+      "purl": "pkg:npm/eslint-scope@9.1.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/eslint/js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/eslint-visitor-keys@3.4.3",
+      "name": "eslint-visitor-keys",
+      "version": "3.4.3",
+      "purl": "pkg:npm/eslint-visitor-keys@3.4.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/eslint/eslint-visitor-keys"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/eslint-visitor-keys@5.0.1",
+      "name": "eslint-visitor-keys",
+      "version": "5.0.1",
+      "purl": "pkg:npm/eslint-visitor-keys@5.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/eslint/js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/espree@11.2.0",
+      "name": "espree",
+      "version": "11.2.0",
+      "purl": "pkg:npm/espree@11.2.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/eslint/js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/esquery@1.7.0",
+      "name": "esquery",
+      "version": "1.7.0",
+      "purl": "pkg:npm/esquery@1.7.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/estools/esquery"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/estraverse@5.3.0",
+      "name": "estraverse",
+      "version": "5.3.0",
+      "purl": "pkg:npm/estraverse@5.3.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/estools/estraverse"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/esutils@2.0.3",
+      "name": "esutils",
+      "version": "2.0.3",
+      "purl": "pkg:npm/esutils@2.0.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/estools/esutils"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fast-deep-equal@3.1.3",
+      "name": "fast-deep-equal",
+      "version": "3.1.3",
+      "purl": "pkg:npm/fast-deep-equal@3.1.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/epoberezkin/fast-deep-equal"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fast-json-stable-stringify@2.1.0",
+      "name": "fast-json-stable-stringify",
+      "version": "2.1.0",
+      "purl": "pkg:npm/fast-json-stable-stringify@2.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/epoberezkin/fast-json-stable-stringify"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fast-levenshtein@2.0.6",
+      "name": "fast-levenshtein",
+      "version": "2.0.6",
+      "purl": "pkg:npm/fast-levenshtein@2.0.6",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/hiddentao/fast-levenshtein"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/file-entry-cache@11.1.5",
+      "name": "file-entry-cache",
+      "version": "11.1.5",
+      "purl": "pkg:npm/file-entry-cache@11.1.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jaredwray/cacheable"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/find-up@5.0.0",
+      "name": "find-up",
+      "version": "5.0.0",
+      "purl": "pkg:npm/find-up@5.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sindresorhus/find-up"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/flat-cache@6.1.23",
+      "name": "flat-cache",
+      "version": "6.1.23",
+      "purl": "pkg:npm/flat-cache@6.1.23",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jaredwray/cacheable"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/flatted@3.6.1",
+      "name": "flatted",
+      "version": "3.6.1",
+      "purl": "pkg:npm/flatted@3.6.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/WebReflection/flatted"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/glob-parent@6.0.2",
+      "name": "glob-parent",
+      "version": "6.0.2",
+      "purl": "pkg:npm/glob-parent@6.0.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/gulpjs/glob-parent"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/hashery@1.5.1",
+      "name": "hashery",
+      "version": "1.5.1",
+      "purl": "pkg:npm/hashery@1.5.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jaredwray/hashery"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/hookified@1.15.1",
+      "name": "hookified",
+      "version": "1.15.1",
+      "purl": "pkg:npm/hookified@1.15.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jaredwray/hookified"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/hookified@2.2.0",
+      "name": "hookified",
+      "version": "2.2.0",
+      "purl": "pkg:npm/hookified@2.2.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jaredwray/hookified"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ignore@5.3.2",
+      "name": "ignore",
+      "version": "5.3.2",
+      "purl": "pkg:npm/ignore@5.3.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/kaelzhang/node-ignore"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/imurmurhash@0.1.4",
+      "name": "imurmurhash",
+      "version": "0.1.4",
+      "purl": "pkg:npm/imurmurhash@0.1.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jensyt/imurmurhash-js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/is-extglob@2.1.1",
+      "name": "is-extglob",
+      "version": "2.1.1",
+      "purl": "pkg:npm/is-extglob@2.1.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jonschlinkert/is-extglob"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/is-glob@4.0.3",
+      "name": "is-glob",
+      "version": "4.0.3",
+      "purl": "pkg:npm/is-glob@4.0.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/micromatch/is-glob"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/isexe@2.0.0",
+      "name": "isexe",
+      "version": "2.0.0",
+      "purl": "pkg:npm/isexe@2.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/isaacs/isexe"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/json-schema-traverse@0.4.1",
+      "name": "json-schema-traverse",
+      "version": "0.4.1",
+      "purl": "pkg:npm/json-schema-traverse@0.4.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/epoberezkin/json-schema-traverse"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/json-stable-stringify-without-jsonify@1.0.1",
+      "name": "json-stable-stringify-without-jsonify",
+      "version": "1.0.1",
+      "purl": "pkg:npm/json-stable-stringify-without-jsonify@1.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/samn/json-stable-stringify"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/keyv@5.6.0",
+      "name": "keyv",
+      "version": "5.6.0",
+      "purl": "pkg:npm/keyv@5.6.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jaredwray/keyv"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/levn@0.4.1",
+      "name": "levn",
+      "version": "0.4.1",
+      "purl": "pkg:npm/levn@0.4.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/gkz/levn"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/locate-path@6.0.0",
+      "name": "locate-path",
+      "version": "6.0.0",
+      "purl": "pkg:npm/locate-path@6.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sindresorhus/locate-path"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/minimatch@11.0.12",
+      "name": "minimatch",
+      "version": "11.0.12",
+      "purl": "pkg:npm/minimatch@11.0.12",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/isaacs/minimatch"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ms@2.1.3",
+      "name": "ms",
+      "version": "2.1.3",
+      "purl": "pkg:npm/ms@2.1.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/vercel/ms"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/natural-compare@1.4.0",
+      "name": "natural-compare",
+      "version": "1.4.0",
+      "purl": "pkg:npm/natural-compare@1.4.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/litejs/natural-compare-lite"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/optionator@0.9.4",
+      "name": "optionator",
+      "version": "0.9.4",
+      "purl": "pkg:npm/optionator@0.9.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/gkz/optionator"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/p-limit@3.1.0",
+      "name": "p-limit",
+      "version": "3.1.0",
+      "purl": "pkg:npm/p-limit@3.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sindresorhus/p-limit"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/p-locate@5.0.0",
+      "name": "p-locate",
+      "version": "5.0.0",
+      "purl": "pkg:npm/p-locate@5.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sindresorhus/p-locate"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/path-exists@4.0.0",
+      "name": "path-exists",
+      "version": "4.0.0",
+      "purl": "pkg:npm/path-exists@4.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sindresorhus/path-exists"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/path-key@3.1.1",
+      "name": "path-key",
+      "version": "3.1.1",
+      "purl": "pkg:npm/path-key@3.1.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sindresorhus/path-key"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/prelude-ls@1.2.1",
+      "name": "prelude-ls",
+      "version": "1.2.1",
+      "purl": "pkg:npm/prelude-ls@1.2.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/gkz/prelude-ls"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/punycode@2.3.1",
+      "name": "punycode",
+      "version": "2.3.1",
+      "purl": "pkg:npm/punycode@2.3.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/mathiasbynens/punycode.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/qified@0.10.1",
+      "name": "qified",
+      "version": "0.10.1",
+      "purl": "pkg:npm/qified@0.10.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jaredwray/qified"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/shebang-command@2.0.0",
+      "name": "shebang-command",
+      "version": "2.0.0",
+      "purl": "pkg:npm/shebang-command@2.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/kevva/shebang-command"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/shebang-regex@3.0.0",
+      "name": "shebang-regex",
+      "version": "3.0.0",
+      "purl": "pkg:npm/shebang-regex@3.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sindresorhus/shebang-regex"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/type-check@0.4.0",
+      "name": "type-check",
+      "version": "0.4.0",
+      "purl": "pkg:npm/type-check@0.4.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/gkz/type-check"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/uri-js@4.4.1",
+      "name": "uri-js",
+      "version": "4.4.1",
+      "purl": "pkg:npm/uri-js@4.4.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/garycourt/uri-js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/which@2.0.2",
+      "name": "which",
+      "version": "2.0.2",
+      "purl": "pkg:npm/which@2.0.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/isaacs/node-which"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/word-wrap@1.2.5",
+      "name": "word-wrap",
+      "version": "1.2.5",
+      "purl": "pkg:npm/word-wrap@1.2.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jonschlinkert/word-wrap"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/yocto-queue@0.1.0",
+      "name": "yocto-queue",
+      "version": "0.1.0",
+      "purl": "pkg:npm/yocto-queue@0.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sindresorhus/yocto-queue"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:npm/%40cacheable/memory@2.2.0",
+      "dependsOn": [
+        "pkg:npm/%40cacheable/utils@2.5.0",
+        "pkg:npm/%40keyv/bigmap@1.3.1",
+        "pkg:npm/hookified@1.15.1",
+        "pkg:npm/keyv@5.6.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40cacheable/utils@2.5.0",
+      "dependsOn": [
+        "pkg:npm/hashery@1.5.1",
+        "pkg:npm/keyv@5.6.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40eslint-community/eslint-utils@4.10.1",
+      "dependsOn": [
+        "pkg:npm/eslint-visitor-keys@3.4.3"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40eslint-community/regexpp@4.12.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40eslint/config-array@0.23.7",
+      "dependsOn": [
+        "pkg:npm/%40eslint/object-schema@3.0.5",
+        "pkg:npm/debug@4.4.3",
+        "pkg:npm/minimatch@11.0.12"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40eslint/config-helpers@0.7.0",
+      "dependsOn": [
+        "pkg:npm/%40eslint/core@1.2.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40eslint/core@1.2.1",
+      "dependsOn": [
+        "pkg:npm/%40types/json-schema@7.0.15"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40eslint/object-schema@3.0.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40eslint/plugin-kit@0.7.3",
+      "dependsOn": [
+        "pkg:npm/%40eslint/core@1.2.1",
+        "pkg:npm/levn@0.4.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40humanfs/core@0.19.2",
+      "dependsOn": [
+        "pkg:npm/%40humanfs/types@0.15.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40humanfs/node@0.16.8",
+      "dependsOn": [
+        "pkg:npm/%40humanfs/core@0.19.2",
+        "pkg:npm/%40humanfs/types@0.15.0",
+        "pkg:npm/%40humanwhocodes/retry@0.4.3"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40humanfs/types@0.15.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40humanwhocodes/module-importer@1.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40humanwhocodes/retry@0.4.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40keyv/bigmap@1.3.1",
+      "dependsOn": [
+        "pkg:npm/hashery@1.5.1",
+        "pkg:npm/hookified@1.15.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40keyv/serialize@1.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40types/estree@1.0.11",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40types/json-schema@7.0.15",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/acorn-jsx@5.3.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/acorn@8.19.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/ajv@6.15.0",
+      "dependsOn": [
+        "pkg:npm/fast-deep-equal@3.1.3",
+        "pkg:npm/fast-json-stable-stringify@2.1.0",
+        "pkg:npm/json-schema-traverse@0.4.1",
+        "pkg:npm/uri-js@4.4.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/balanced-match@4.0.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/brace-expansion@5.1.4",
+      "dependsOn": [
+        "pkg:npm/balanced-match@4.0.4"
+      ]
+    },
+    {
+      "ref": "pkg:npm/cacheable@2.5.0",
+      "dependsOn": [
+        "pkg:npm/%40cacheable/memory@2.2.0",
+        "pkg:npm/%40cacheable/utils@2.5.0",
+        "pkg:npm/hookified@1.15.1",
+        "pkg:npm/keyv@5.6.0",
+        "pkg:npm/qified@0.10.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/cross-spawn@7.1.2",
+      "dependsOn": [
+        "pkg:npm/path-key@3.1.1",
+        "pkg:npm/shebang-command@2.0.0",
+        "pkg:npm/which@2.0.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/debug@4.4.3",
+      "dependsOn": [
+        "pkg:npm/ms@2.1.3"
+      ]
+    },
+    {
+      "ref": "pkg:npm/deep-is@0.1.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/escape-string-regexp@4.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/eslint-scope@9.1.3",
+      "dependsOn": [
+        "pkg:npm/%40types/estree@1.0.11",
+        "pkg:npm/estraverse@5.3.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/eslint-visitor-keys@3.4.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/eslint-visitor-keys@5.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/eslint@10.17.0",
+      "dependsOn": [
+        "pkg:npm/%40eslint-community/eslint-utils@4.10.1",
+        "pkg:npm/%40eslint-community/regexpp@4.12.4",
+        "pkg:npm/%40eslint/config-array@0.23.7",
+        "pkg:npm/%40eslint/config-helpers@0.7.0",
+        "pkg:npm/%40eslint/core@1.2.1",
+        "pkg:npm/%40eslint/plugin-kit@0.7.3",
+        "pkg:npm/%40humanfs/node@0.16.8",
+        "pkg:npm/%40humanwhocodes/module-importer@1.0.1",
+        "pkg:npm/%40humanwhocodes/retry@0.4.3",
+        "pkg:npm/%40types/estree@1.0.11",
+        "pkg:npm/ajv@6.15.0",
+        "pkg:npm/cross-spawn@7.1.2",
+        "pkg:npm/debug@4.4.3",
+        "pkg:npm/escape-string-regexp@4.0.0",
+        "pkg:npm/eslint-scope@9.1.3",
+        "pkg:npm/eslint-visitor-keys@5.0.1",
+        "pkg:npm/espree@11.2.0",
+        "pkg:npm/esquery@1.7.0",
+        "pkg:npm/esutils@2.0.3",
+        "pkg:npm/fast-deep-equal@3.1.3",
+        "pkg:npm/file-entry-cache@11.1.5",
+        "pkg:npm/find-up@5.0.0",
+        "pkg:npm/glob-parent@6.0.2",
+        "pkg:npm/ignore@5.3.2",
+        "pkg:npm/imurmurhash@0.1.4",
+        "pkg:npm/is-glob@4.0.3",
+        "pkg:npm/json-stable-stringify-without-jsonify@1.0.1",
+        "pkg:npm/minimatch@11.0.12",
+        "pkg:npm/natural-compare@1.4.0",
+        "pkg:npm/optionator@0.9.4"
+      ]
+    },
+    {
+      "ref": "pkg:npm/espree@11.2.0",
+      "dependsOn": [
+        "pkg:npm/acorn-jsx@5.3.2",
+        "pkg:npm/acorn@8.19.2",
+        "pkg:npm/eslint-visitor-keys@5.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/esquery@1.7.0",
+      "dependsOn": [
+        "pkg:npm/estraverse@5.3.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/estraverse@5.3.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/esutils@2.0.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/fast-deep-equal@3.1.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/fast-json-stable-stringify@2.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/fast-levenshtein@2.0.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/file-entry-cache@11.1.5",
+      "dependsOn": [
+        "pkg:npm/flat-cache@6.1.23"
+      ]
+    },
+    {
+      "ref": "pkg:npm/find-up@5.0.0",
+      "dependsOn": [
+        "pkg:npm/locate-path@6.0.0",
+        "pkg:npm/path-exists@4.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/flat-cache@6.1.23",
+      "dependsOn": [
+        "pkg:npm/cacheable@2.5.0",
+        "pkg:npm/flatted@3.6.1",
+        "pkg:npm/hookified@1.15.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/flatted@3.6.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/glob-parent@6.0.2",
+      "dependsOn": [
+        "pkg:npm/is-glob@4.0.3"
+      ]
+    },
+    {
+      "ref": "pkg:npm/hashery@1.5.1",
+      "dependsOn": [
+        "pkg:npm/hookified@1.15.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/hookified@1.15.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/hookified@2.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/ignore@5.3.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/imurmurhash@0.1.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/is-extglob@2.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/is-glob@4.0.3",
+      "dependsOn": [
+        "pkg:npm/is-extglob@2.1.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/isexe@2.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/json-schema-traverse@0.4.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/json-stable-stringify-without-jsonify@1.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/keyv@5.6.0",
+      "dependsOn": [
+        "pkg:npm/%40keyv/serialize@1.1.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/levn@0.4.1",
+      "dependsOn": [
+        "pkg:npm/prelude-ls@1.2.1",
+        "pkg:npm/type-check@0.4.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/locate-path@6.0.0",
+      "dependsOn": [
+        "pkg:npm/p-locate@5.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/minimatch@11.0.12",
+      "dependsOn": [
+        "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0",
+        "pkg:npm/brace-expansion@5.1.4"
+      ]
+    },
+    {
+      "ref": "pkg:npm/ms@2.1.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/natural-compare@1.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/optionator@0.9.4",
+      "dependsOn": [
+        "pkg:npm/deep-is@0.1.4",
+        "pkg:npm/fast-levenshtein@2.0.6",
+        "pkg:npm/levn@0.4.1",
+        "pkg:npm/prelude-ls@1.2.1",
+        "pkg:npm/type-check@0.4.0",
+        "pkg:npm/word-wrap@1.2.5"
+      ]
+    },
+    {
+      "ref": "pkg:npm/p-limit@3.1.0",
+      "dependsOn": [
+        "pkg:npm/yocto-queue@0.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/p-locate@5.0.0",
+      "dependsOn": [
+        "pkg:npm/p-limit@3.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/path-exists@4.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/path-key@3.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/prelude-ls@1.2.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/punycode@2.3.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/qified@0.10.1",
+      "dependsOn": [
+        "pkg:npm/hookified@2.2.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/shebang-command@2.0.0",
+      "dependsOn": [
+        "pkg:npm/shebang-regex@3.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/shebang-regex@3.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/type-check@0.4.0",
+      "dependsOn": [
+        "pkg:npm/prelude-ls@1.2.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/uri-js@4.4.1",
+      "dependsOn": [
+        "pkg:npm/punycode@2.3.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/which@2.0.2",
+      "dependsOn": [
+        "pkg:npm/isexe@2.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/word-wrap@1.2.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/yocto-queue@0.1.0",
+      "dependsOn": []
+    }
+  ]
+}

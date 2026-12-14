@@ -259,4 +259,5 @@ def test_cli_run_command_end_to_end(tmp_path: Path) -> None:
     assert (out_dir / "dataset.json").exists()
     assert (out_dir / "report.md").exists()
     assert (out_dir / "cross_repo_gatekeepers.csv").exists()
+    assert (out_dir / "top_interventions.csv").exists()
     assert (out_dir / "guac_bundle" / "manifest.json").exists()

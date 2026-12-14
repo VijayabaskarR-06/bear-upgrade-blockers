@@ -1,0 +1,651 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "bear-upgrade-blockers",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "bom-ref": "pkg:pypi/streamlit@1.68.0",
+      "name": "streamlit",
+      "version": "1.68.0",
+      "purl": "pkg:pypi/streamlit@1.68.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/streamlit/streamlit"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/altair@6.4.0",
+      "name": "altair",
+      "version": "6.4.0",
+      "purl": "pkg:pypi/altair@6.4.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/vega/altair"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/anyio@4.16.0",
+      "name": "anyio",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/anyio@4.16.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/agronholm/anyio"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/attrs@26.1.0",
+      "name": "attrs",
+      "version": "26.1.0",
+      "purl": "pkg:pypi/attrs@26.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-attrs/attrs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/certifi@2026.11.20",
+      "name": "certifi",
+      "version": "2026.11.20",
+      "purl": "pkg:pypi/certifi@2026.11.20",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/certifi/python-certifi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/charset-normalizer@3.5.3",
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "purl": "pkg:pypi/charset-normalizer@3.5.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jawah/charset_normalizer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/click@8.5.1",
+      "name": "click",
+      "version": "8.5.1",
+      "purl": "pkg:pypi/click@8.5.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pallets/click"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/h11@0.16.0",
+      "name": "h11",
+      "version": "0.16.0",
+      "purl": "pkg:pypi/h11@0.16.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-hyper/h11"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/idna@3.22.0",
+      "name": "idna",
+      "version": "3.22.0",
+      "purl": "pkg:pypi/idna@3.22.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/kjd/idna"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/itsdangerous@2.2.0",
+      "name": "itsdangerous",
+      "version": "2.2.0",
+      "purl": "pkg:pypi/itsdangerous@2.2.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pallets/itsdangerous"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jinja2@3.1.6",
+      "name": "jinja2",
+      "version": "3.1.6",
+      "purl": "pkg:pypi/jinja2@3.1.6",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pallets/jinja"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jsonschema-specifications@2025.9.1",
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "purl": "pkg:pypi/jsonschema-specifications@2025.9.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-jsonschema/jsonschema-specifications"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jsonschema@4.26.0",
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "purl": "pkg:pypi/jsonschema@4.26.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-jsonschema/jsonschema"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/markupsafe@3.0.4",
+      "name": "markupsafe",
+      "version": "3.0.4",
+      "purl": "pkg:pypi/markupsafe@3.0.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pallets/markupsafe"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/narwhals@2.31.0",
+      "name": "narwhals",
+      "version": "2.31.0",
+      "purl": "pkg:pypi/narwhals@2.31.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/narwhals-dev/narwhals"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/numpy@2.5.5",
+      "name": "numpy",
+      "version": "2.5.5",
+      "purl": "pkg:pypi/numpy@2.5.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/numpy/numpy"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/packaging@26.4.0",
+      "name": "packaging",
+      "version": "26.4.0",
+      "purl": "pkg:pypi/packaging@26.4.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pypa/packaging"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pandas@3.1.2",
+      "name": "pandas",
+      "version": "3.1.2",
+      "purl": "pkg:pypi/pandas@3.1.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pandas-dev/pandas"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pillow@13.0.0",
+      "name": "pillow",
+      "version": "13.0.0",
+      "purl": "pkg:pypi/pillow@13.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-pillow/Pillow"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/protobuf@7.37.0",
+      "name": "protobuf",
+      "version": "7.37.0",
+      "purl": "pkg:pypi/protobuf@7.37.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyarrow@26.0.1",
+      "name": "pyarrow",
+      "version": "26.0.1",
+      "purl": "pkg:pypi/pyarrow@26.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/apache/arrow"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydeck@0.9.4",
+      "name": "pydeck",
+      "version": "0.9.4",
+      "purl": "pkg:pypi/pydeck@0.9.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/visgl/deck.gl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-dateutil@4.0.0",
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "purl": "pkg:pypi/python-dateutil@4.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/dateutil/dateutil"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-multipart@0.0.34",
+      "name": "python-multipart",
+      "version": "0.0.34",
+      "purl": "pkg:pypi/python-multipart@0.0.34",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Kludex/python-multipart"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/referencing@0.37.0",
+      "name": "referencing",
+      "version": "0.37.0",
+      "purl": "pkg:pypi/referencing@0.37.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-jsonschema/referencing"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/requests@2.34.2",
+      "name": "requests",
+      "version": "2.34.2",
+      "purl": "pkg:pypi/requests@2.34.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/psf/requests"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/rpds-py@2026.9.1",
+      "name": "rpds-py",
+      "version": "2026.9.1",
+      "purl": "pkg:pypi/rpds-py@2026.9.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/crate-py/rpds"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/starlette@1.10.0",
+      "name": "starlette",
+      "version": "1.10.0",
+      "purl": "pkg:pypi/starlette@1.10.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Kludex/starlette"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typing-extensions@4.16.0",
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python/typing_extensions"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tzdata@2026.6.0",
+      "name": "tzdata",
+      "version": "2026.6.0",
+      "purl": "pkg:pypi/tzdata@2026.6.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python/tzdata"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/urllib3@2.8.0",
+      "name": "urllib3",
+      "version": "2.8.0",
+      "purl": "pkg:pypi/urllib3@2.8.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/urllib3/urllib3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/uvicorn@0.56.0",
+      "name": "uvicorn",
+      "version": "0.56.0",
+      "purl": "pkg:pypi/uvicorn@0.56.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Kludex/uvicorn"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/watchdog@7.1.1",
+      "name": "watchdog",
+      "version": "7.1.1",
+      "purl": "pkg:pypi/watchdog@7.1.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/gorakhargosh/watchdog"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/websockets@17.4.0",
+      "name": "websockets",
+      "version": "17.4.0",
+      "purl": "pkg:pypi/websockets@17.4.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-websockets/websockets"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:pypi/altair@6.4.0",
+      "dependsOn": [
+        "pkg:pypi/jinja2@3.1.6",
+        "pkg:pypi/jsonschema@4.26.0",
+        "pkg:pypi/narwhals@2.31.0",
+        "pkg:pypi/packaging@26.4.0",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/anyio@4.16.0",
+      "dependsOn": [
+        "pkg:pypi/idna@3.22.0",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/attrs@26.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/certifi@2026.11.20",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/charset-normalizer@3.5.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/click@8.5.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/h11@0.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/idna@3.22.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/itsdangerous@2.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/jinja2@3.1.6",
+      "dependsOn": [
+        "pkg:pypi/markupsafe@3.0.4"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/jsonschema-specifications@2025.9.1",
+      "dependsOn": [
+        "pkg:pypi/referencing@0.37.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/jsonschema@4.26.0",
+      "dependsOn": [
+        "pkg:pypi/attrs@26.1.0",
+        "pkg:pypi/jsonschema-specifications@2025.9.1",
+        "pkg:pypi/referencing@0.37.0",
+        "pkg:pypi/rpds-py@2026.9.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/markupsafe@3.0.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/narwhals@2.31.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/numpy@2.5.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/packaging@26.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pandas@3.1.2",
+      "dependsOn": [
+        "pkg:pypi/numpy@2.5.5",
+        "pkg:pypi/python-dateutil@4.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pillow@13.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/protobuf@7.37.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pyarrow@26.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pydeck@0.9.4",
+      "dependsOn": [
+        "pkg:pypi/jinja2@3.1.6",
+        "pkg:pypi/numpy@2.5.5"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/python-dateutil@4.0.0",
+      "dependsOn": [
+        "pkg:pypi/tzdata@2026.6.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/python-multipart@0.0.34",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/referencing@0.37.0",
+      "dependsOn": [
+        "pkg:pypi/attrs@26.1.0",
+        "pkg:pypi/rpds-py@2026.9.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/requests@2.34.2",
+      "dependsOn": [
+        "pkg:pypi/certifi@2026.11.20",
+        "pkg:pypi/charset-normalizer@3.5.3",
+        "pkg:pypi/idna@3.22.0",
+        "pkg:pypi/urllib3@2.8.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/rpds-py@2026.9.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/starlette@1.10.0",
+      "dependsOn": [
+        "pkg:pypi/anyio@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/streamlit@1.68.0",
+      "dependsOn": [
+        "pkg:pypi/altair@6.4.0",
+        "pkg:pypi/anyio@4.16.0",
+        "pkg:pypi/click@8.5.1",
+        "pkg:pypi/itsdangerous@2.2.0",
+        "pkg:pypi/numpy@2.5.5",
+        "pkg:pypi/packaging@26.4.0",
+        "pkg:pypi/pandas@3.1.2",
+        "pkg:pypi/pillow@13.0.0",
+        "pkg:pypi/protobuf@7.37.0",
+        "pkg:pypi/pyarrow@26.0.1",
+        "pkg:pypi/pydeck@0.9.4",
+        "pkg:pypi/python-multipart@0.0.34",
+        "pkg:pypi/requests@2.34.2",
+        "pkg:pypi/starlette@1.10.0",
+        "pkg:pypi/typing-extensions@4.16.0",
+        "pkg:pypi/uvicorn@0.56.0",
+        "pkg:pypi/watchdog@7.1.1",
+        "pkg:pypi/websockets@17.4.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/typing-extensions@4.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/tzdata@2026.6.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/urllib3@2.8.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/uvicorn@0.56.0",
+      "dependsOn": [
+        "pkg:pypi/click@8.5.1",
+        "pkg:pypi/h11@0.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/watchdog@7.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/websockets@17.4.0",
+      "dependsOn": []
+    }
+  ]
+}

@@ -1,0 +1,916 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "bear-upgrade-blockers",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "bom-ref": "pkg:npm/fastify@5.12.9",
+      "name": "fastify",
+      "version": "5.12.9",
+      "purl": "pkg:npm/fastify@5.12.9",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastify/fastify"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40fastify/ajv-compiler@4.0.9",
+      "name": "@fastify/ajv-compiler",
+      "version": "4.0.9",
+      "purl": "pkg:npm/%40fastify/ajv-compiler@4.0.9",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastify/ajv-compiler"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40fastify/deepmerge@3.2.4",
+      "name": "@fastify/deepmerge",
+      "version": "3.2.4",
+      "purl": "pkg:npm/%40fastify/deepmerge@3.2.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastify/deepmerge"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40fastify/error@4.3.0",
+      "name": "@fastify/error",
+      "version": "4.3.0",
+      "purl": "pkg:npm/%40fastify/error@4.3.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastify/fastify-error"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40fastify/fast-json-stringify-compiler@5.2.0",
+      "name": "@fastify/fast-json-stringify-compiler",
+      "version": "5.2.0",
+      "purl": "pkg:npm/%40fastify/fast-json-stringify-compiler@5.2.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastify/fast-json-stringify-compiler"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40fastify/forwarded@3.1.2",
+      "name": "@fastify/forwarded",
+      "version": "3.1.2",
+      "purl": "pkg:npm/%40fastify/forwarded@3.1.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastify/forwarded"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40fastify/merge-json-schemas@0.2.2",
+      "name": "@fastify/merge-json-schemas",
+      "version": "0.2.2",
+      "purl": "pkg:npm/%40fastify/merge-json-schemas@0.2.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastify/merge-json-schemas"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40fastify/proxy-addr@5.1.3",
+      "name": "@fastify/proxy-addr",
+      "version": "5.1.3",
+      "purl": "pkg:npm/%40fastify/proxy-addr@5.1.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastify/proxy-addr"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40pinojs/redact@0.4.0",
+      "name": "@pinojs/redact",
+      "version": "0.4.0",
+      "purl": "pkg:npm/%40pinojs/redact@0.4.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pinojs/redact"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/abstract-logging@2.0.1",
+      "name": "abstract-logging",
+      "version": "2.0.1",
+      "purl": "pkg:npm/abstract-logging@2.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jsumners/abstract-logging"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ajv-formats@3.0.1",
+      "name": "ajv-formats",
+      "version": "3.0.1",
+      "purl": "pkg:npm/ajv-formats@3.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/ajv-validator/ajv-formats"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ajv@8.20.0",
+      "name": "ajv",
+      "version": "8.20.0",
+      "purl": "pkg:npm/ajv@8.20.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/ajv-validator/ajv"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/atomic-sleep@1.0.0",
+      "name": "atomic-sleep",
+      "version": "1.0.0",
+      "purl": "pkg:npm/atomic-sleep@1.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/davidmarkclements/atomic-sleep"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/avvio@9.3.1",
+      "name": "avvio",
+      "version": "9.3.1",
+      "purl": "pkg:npm/avvio@9.3.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastify/avvio"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cookie@2.0.2",
+      "name": "cookie",
+      "version": "2.0.2",
+      "purl": "pkg:npm/cookie@2.0.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jshttp/cookie"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/dequal@2.0.3",
+      "name": "dequal",
+      "version": "2.0.3",
+      "purl": "pkg:npm/dequal@2.0.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/lukeed/dequal"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fast-decode-uri-component@1.0.1",
+      "name": "fast-decode-uri-component",
+      "version": "1.0.1",
+      "purl": "pkg:npm/fast-decode-uri-component@1.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/delvedor/fast-decode-uri-component"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fast-deep-equal@3.1.3",
+      "name": "fast-deep-equal",
+      "version": "3.1.3",
+      "purl": "pkg:npm/fast-deep-equal@3.1.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/epoberezkin/fast-deep-equal"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fast-json-stringify@7.4.1",
+      "name": "fast-json-stringify",
+      "version": "7.4.1",
+      "purl": "pkg:npm/fast-json-stringify@7.4.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastify/fast-json-stringify"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fast-querystring@1.1.2",
+      "name": "fast-querystring",
+      "version": "1.1.2",
+      "purl": "pkg:npm/fast-querystring@1.1.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/anonrig/fast-querystring"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fast-uri@3.1.9",
+      "name": "fast-uri",
+      "version": "3.1.9",
+      "purl": "pkg:npm/fast-uri@3.1.9",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastify/fast-uri"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fast-uri@4.2.4",
+      "name": "fast-uri",
+      "version": "4.2.4",
+      "purl": "pkg:npm/fast-uri@4.2.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastify/fast-uri"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fastq@1.20.3",
+      "name": "fastq",
+      "version": "1.20.3",
+      "purl": "pkg:npm/fastq@1.20.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/mcollina/fastq"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/find-my-way@9.10.2",
+      "name": "find-my-way",
+      "version": "9.10.2",
+      "purl": "pkg:npm/find-my-way@9.10.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/delvedor/find-my-way"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ipaddr.js@2.5.0",
+      "name": "ipaddr.js",
+      "version": "2.5.0",
+      "purl": "pkg:npm/ipaddr.js@2.5.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/whitequark/ipaddr.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/json-schema-ref-resolver@3.0.1",
+      "name": "json-schema-ref-resolver",
+      "version": "3.0.1",
+      "purl": "pkg:npm/json-schema-ref-resolver@3.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastify/json-schema-ref-resolver"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/json-schema-traverse@1.0.0",
+      "name": "json-schema-traverse",
+      "version": "1.0.0",
+      "purl": "pkg:npm/json-schema-traverse@1.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/epoberezkin/json-schema-traverse"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/light-my-request@6.8.4",
+      "name": "light-my-request",
+      "version": "6.8.4",
+      "purl": "pkg:npm/light-my-request@6.8.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastify/light-my-request"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/on-exit-leak-free@2.1.2",
+      "name": "on-exit-leak-free",
+      "version": "2.1.2",
+      "purl": "pkg:npm/on-exit-leak-free@2.1.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/mcollina/on-exit-or-gc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/pino-abstract-transport@3.0.0",
+      "name": "pino-abstract-transport",
+      "version": "3.0.0",
+      "purl": "pkg:npm/pino-abstract-transport@3.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pinojs/pino-abstract-transport"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/pino-std-serializers@7.1.0",
+      "name": "pino-std-serializers",
+      "version": "7.1.0",
+      "purl": "pkg:npm/pino-std-serializers@7.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pinojs/pino-std-serializers"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/pino@10.4.0",
+      "name": "pino",
+      "version": "10.4.0",
+      "purl": "pkg:npm/pino@10.4.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pinojs/pino"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/process-warning@5.1.1",
+      "name": "process-warning",
+      "version": "5.1.1",
+      "purl": "pkg:npm/process-warning@5.1.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastify/process-warning"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/quick-format-unescaped@4.0.4",
+      "name": "quick-format-unescaped",
+      "version": "4.0.4",
+      "purl": "pkg:npm/quick-format-unescaped@4.0.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/davidmarkclements/quick-format"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/real-require@1.0.0",
+      "name": "real-require",
+      "version": "1.0.0",
+      "purl": "pkg:npm/real-require@1.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pinojs/real-require"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/require-from-string@2.0.2",
+      "name": "require-from-string",
+      "version": "2.0.2",
+      "purl": "pkg:npm/require-from-string@2.0.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/floatdrop/require-from-string"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ret@0.5.1",
+      "name": "ret",
+      "version": "0.5.1",
+      "purl": "pkg:npm/ret@0.5.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fent/ret.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/reusify@1.1.0",
+      "name": "reusify",
+      "version": "1.1.0",
+      "purl": "pkg:npm/reusify@1.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/mcollina/reusify"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/rfdc@1.4.1",
+      "name": "rfdc",
+      "version": "1.4.1",
+      "purl": "pkg:npm/rfdc@1.4.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/davidmarkclements/rfdc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/safe-regex2@5.1.2",
+      "name": "safe-regex2",
+      "version": "5.1.2",
+      "purl": "pkg:npm/safe-regex2@5.1.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastify/safe-regex2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/safe-stable-stringify@2.5.0",
+      "name": "safe-stable-stringify",
+      "version": "2.5.0",
+      "purl": "pkg:npm/safe-stable-stringify@2.5.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/BridgeAR/safe-stable-stringify"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/secure-json-parse@4.1.1",
+      "name": "secure-json-parse",
+      "version": "4.1.1",
+      "purl": "pkg:npm/secure-json-parse@4.1.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fastify/secure-json-parse"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/semver@7.8.6",
+      "name": "semver",
+      "version": "7.8.6",
+      "purl": "pkg:npm/semver@7.8.6",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/npm/node-semver"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/set-cookie-parser@4.0.0",
+      "name": "set-cookie-parser",
+      "version": "4.0.0",
+      "purl": "pkg:npm/set-cookie-parser@4.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/nfriedly/set-cookie-parser"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/sonic-boom@4.2.1",
+      "name": "sonic-boom",
+      "version": "4.2.1",
+      "purl": "pkg:npm/sonic-boom@4.2.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pinojs/sonic-boom"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/split2@4.2.0",
+      "name": "split2",
+      "version": "4.2.0",
+      "purl": "pkg:npm/split2@4.2.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/mcollina/split2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/thread-stream@4.2.1",
+      "name": "thread-stream",
+      "version": "4.2.1",
+      "purl": "pkg:npm/thread-stream@4.2.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/mcollina/thread-stream"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/toad-cache@3.7.4",
+      "name": "toad-cache",
+      "version": "3.7.4",
+      "purl": "pkg:npm/toad-cache@3.7.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/kibertoad/toad-cache"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:npm/%40fastify/ajv-compiler@4.0.9",
+      "dependsOn": [
+        "pkg:npm/ajv-formats@3.0.1",
+        "pkg:npm/ajv@8.20.0",
+        "pkg:npm/fast-uri@4.2.4"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40fastify/deepmerge@3.2.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40fastify/error@4.3.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40fastify/fast-json-stringify-compiler@5.2.0",
+      "dependsOn": [
+        "pkg:npm/fast-json-stringify@7.4.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40fastify/forwarded@3.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40fastify/merge-json-schemas@0.2.2",
+      "dependsOn": [
+        "pkg:npm/dequal@2.0.3"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40fastify/proxy-addr@5.1.3",
+      "dependsOn": [
+        "pkg:npm/%40fastify/forwarded@3.1.2",
+        "pkg:npm/ipaddr.js@2.5.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40pinojs/redact@0.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/abstract-logging@2.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/ajv-formats@3.0.1",
+      "dependsOn": [
+        "pkg:npm/ajv@8.20.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/ajv@8.20.0",
+      "dependsOn": [
+        "pkg:npm/fast-deep-equal@3.1.3",
+        "pkg:npm/fast-uri@3.1.9",
+        "pkg:npm/json-schema-traverse@1.0.0",
+        "pkg:npm/require-from-string@2.0.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/atomic-sleep@1.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/avvio@9.3.1",
+      "dependsOn": [
+        "pkg:npm/%40fastify/error@4.3.0",
+        "pkg:npm/fastq@1.20.3"
+      ]
+    },
+    {
+      "ref": "pkg:npm/cookie@2.0.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/dequal@2.0.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/fast-decode-uri-component@1.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/fast-deep-equal@3.1.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/fast-json-stringify@7.4.1",
+      "dependsOn": [
+        "pkg:npm/%40fastify/merge-json-schemas@0.2.2",
+        "pkg:npm/ajv-formats@3.0.1",
+        "pkg:npm/ajv@8.20.0",
+        "pkg:npm/fast-uri@4.2.4",
+        "pkg:npm/json-schema-ref-resolver@3.0.1",
+        "pkg:npm/rfdc@1.4.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/fast-querystring@1.1.2",
+      "dependsOn": [
+        "pkg:npm/fast-decode-uri-component@1.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/fast-uri@3.1.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/fast-uri@4.2.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/fastify@5.12.9",
+      "dependsOn": [
+        "pkg:npm/%40fastify/ajv-compiler@4.0.9",
+        "pkg:npm/%40fastify/error@4.3.0",
+        "pkg:npm/%40fastify/fast-json-stringify-compiler@5.2.0",
+        "pkg:npm/%40fastify/proxy-addr@5.1.3",
+        "pkg:npm/abstract-logging@2.0.1",
+        "pkg:npm/avvio@9.3.1",
+        "pkg:npm/fast-json-stringify@7.4.1",
+        "pkg:npm/find-my-way@9.10.2",
+        "pkg:npm/light-my-request@6.8.4",
+        "pkg:npm/pino@10.4.0",
+        "pkg:npm/process-warning@5.1.1",
+        "pkg:npm/rfdc@1.4.1",
+        "pkg:npm/secure-json-parse@4.1.1",
+        "pkg:npm/semver@7.8.6",
+        "pkg:npm/toad-cache@3.7.4"
+      ]
+    },
+    {
+      "ref": "pkg:npm/fastq@1.20.3",
+      "dependsOn": [
+        "pkg:npm/reusify@1.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/find-my-way@9.10.2",
+      "dependsOn": [
+        "pkg:npm/fast-deep-equal@3.1.3",
+        "pkg:npm/fast-querystring@1.1.2",
+        "pkg:npm/safe-regex2@5.1.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/ipaddr.js@2.5.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/json-schema-ref-resolver@3.0.1",
+      "dependsOn": [
+        "pkg:npm/dequal@2.0.3"
+      ]
+    },
+    {
+      "ref": "pkg:npm/json-schema-traverse@1.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/light-my-request@6.8.4",
+      "dependsOn": [
+        "pkg:npm/%40fastify/deepmerge@3.2.4",
+        "pkg:npm/cookie@2.0.2",
+        "pkg:npm/process-warning@5.1.1",
+        "pkg:npm/set-cookie-parser@4.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/on-exit-leak-free@2.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/pino-abstract-transport@3.0.0",
+      "dependsOn": [
+        "pkg:npm/split2@4.2.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/pino-std-serializers@7.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/pino@10.4.0",
+      "dependsOn": [
+        "pkg:npm/%40pinojs/redact@0.4.0",
+        "pkg:npm/atomic-sleep@1.0.0",
+        "pkg:npm/on-exit-leak-free@2.1.2",
+        "pkg:npm/pino-abstract-transport@3.0.0",
+        "pkg:npm/pino-std-serializers@7.1.0",
+        "pkg:npm/process-warning@5.1.1",
+        "pkg:npm/quick-format-unescaped@4.0.4",
+        "pkg:npm/real-require@1.0.0",
+        "pkg:npm/safe-stable-stringify@2.5.0",
+        "pkg:npm/sonic-boom@4.2.1",
+        "pkg:npm/thread-stream@4.2.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/process-warning@5.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/quick-format-unescaped@4.0.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/real-require@1.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/require-from-string@2.0.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/ret@0.5.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/reusify@1.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/rfdc@1.4.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/safe-regex2@5.1.2",
+      "dependsOn": [
+        "pkg:npm/ret@0.5.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/safe-stable-stringify@2.5.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/secure-json-parse@4.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/semver@7.8.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/set-cookie-parser@4.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/sonic-boom@4.2.1",
+      "dependsOn": [
+        "pkg:npm/atomic-sleep@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/split2@4.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/thread-stream@4.2.1",
+      "dependsOn": [
+        "pkg:npm/real-require@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/toad-cache@3.7.4",
+      "dependsOn": []
+    }
+  ]
+}

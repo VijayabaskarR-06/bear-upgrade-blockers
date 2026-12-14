@@ -1,0 +1,238 @@
+{
+  "checks": [
+    {
+      "details": [
+        "Info: security policy file detected: SECURITY.md:1",
+        "Info: Found linked content: SECURITY.md:1",
+        "Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1",
+        "Info: Found text in security policy: SECURITY.md:1"
+      ],
+      "documentation": {
+        "short": "Determines if the project has published a security policy.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#security-policy"
+      },
+      "name": "Security-Policy",
+      "reason": "security policy file detected",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dangerous-workflow"
+      },
+      "name": "Dangerous-Workflow",
+      "reason": "no dangerous workflow patterns detected",
+      "score": 10
+    },
+    {
+      "details": [
+        "Warn: no GitHub/GitLab publishing workflow detected."
+      ],
+      "documentation": {
+        "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#packaging"
+      },
+      "name": "Packaging",
+      "reason": "packaging workflow not detected",
+      "score": -1
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project is \"actively maintained\".",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#maintained"
+      },
+      "name": "Maintained",
+      "reason": "30 commit(s) and 18 issue activity found in the last 90 days -- score normalized to 10",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#code-review"
+      },
+      "name": "Code-Review",
+      "reason": "Found 16/30 approved changesets -- score normalized to 5",
+      "score": 5
+    },
+    {
+      "details": [
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/codeql-analysis.yml:21",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/codeql-analysis.yml:22",
+        "Warn: no topLevel permission defined: .github/workflows/codeql-analysis.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/lint.yml:1",
+        "Warn: topLevel 'contents' permission set to 'write': .github/workflows/loc-badge.yml:9",
+        "Warn: no topLevel permission defined: .github/workflows/pkgbuild.yml:1",
+        "Warn: no topLevel permission defined: .github/workflows/tests.yml:1",
+        "Info: no jobLevel write permissions found"
+      ],
+      "documentation": {
+        "short": "Determines if the project's workflows follow the principle of least privilege.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#token-permissions"
+      },
+      "name": "Token-Permissions",
+      "reason": "detected GitHub workflow tokens with excessive permissions",
+      "score": 0
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#binary-artifacts"
+      },
+      "name": "Binary-Artifacts",
+      "reason": "no binaries found in the repo",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#cii-best-practices"
+      },
+      "name": "CII-Best-Practices",
+      "reason": "no effort to earn an OpenSSF best practices badge detected",
+      "score": 0
+    },
+    {
+      "details": [
+        "Warn: no fuzzer integrations found"
+      ],
+      "documentation": {
+        "short": "Determines if the project uses fuzzing.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#fuzzing"
+      },
+      "name": "Fuzzing",
+      "reason": "project is not fuzzed",
+      "score": 0
+    },
+    {
+      "details": [
+        "Info: project has a license file: LICENSE:0",
+        "Info: FSF or OSI recognized license: BSD 2-Clause \"Simplified\" License: LICENSE:0"
+      ],
+      "documentation": {
+        "short": "Determines if the project has defined a license.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#license"
+      },
+      "name": "License",
+      "reason": "license file detected",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#branch-protection"
+      },
+      "name": "Branch-Protection",
+      "reason": "internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md",
+      "score": -1
+    },
+    {
+      "details": [
+        "Warn: release artifact v2.3.0 not signed: https://api.github.com/repos/caronc/apprise/releases/451957159",
+        "Warn: release artifact v2.2.0 not signed: https://api.github.com/repos/caronc/apprise/releases/438003446",
+        "Warn: release artifact v2.1.0 not signed: https://api.github.com/repos/caronc/apprise/releases/422936141",
+        "Warn: release artifact v2.0.1 not signed: https://api.github.com/repos/caronc/apprise/releases/402653515",
+        "Warn: release artifact v2.0.0 not signed: https://api.github.com/repos/caronc/apprise/releases/392565599",
+        "Warn: release artifact v2.3.0 is not immutable: https://api.github.com/repos/caronc/apprise/releases/451957159",
+        "Warn: release artifact v2.2.0 is not immutable: https://api.github.com/repos/caronc/apprise/releases/438003446",
+        "Warn: release artifact v2.1.0 is not immutable: https://api.github.com/repos/caronc/apprise/releases/422936141",
+        "Warn: release artifact v2.0.1 is not immutable: https://api.github.com/repos/caronc/apprise/releases/402653515",
+        "Warn: release artifact v2.0.0 is not immutable: https://api.github.com/repos/caronc/apprise/releases/392565599",
+        "Warn: release artifact v2.3.0 does not have provenance: https://api.github.com/repos/caronc/apprise/releases/451957159",
+        "Warn: release artifact v2.2.0 does not have provenance: https://api.github.com/repos/caronc/apprise/releases/438003446",
+        "Warn: release artifact v2.1.0 does not have provenance: https://api.github.com/repos/caronc/apprise/releases/422936141",
+        "Warn: release artifact v2.0.1 does not have provenance: https://api.github.com/repos/caronc/apprise/releases/402653515",
+        "Warn: release artifact v2.0.0 does not have provenance: https://api.github.com/repos/caronc/apprise/releases/392565599"
+      ],
+      "documentation": {
+        "short": "Determines if the project cryptographically signs release artifacts.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#signed-releases"
+      },
+      "name": "Signed-Releases",
+      "reason": "Project has not signed or included provenance with any releases.",
+      "score": 0
+    },
+    {
+      "details": [
+        "Info: SAST configuration detected: CodeQL",
+        "Warn: 23 commits out of 24 are checked with a SAST tool"
+      ],
+      "documentation": {
+        "short": "Determines if the project uses static code analysis.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#sast"
+      },
+      "name": "SAST",
+      "reason": "SAST tool detected but not run on all commits",
+      "score": 9
+    },
+    {
+      "details": [
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/codeql-analysis.yml:32: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/codeql-analysis.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/codeql-analysis.yml:36: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/codeql-analysis.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/codeql-analysis.yml:41: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/codeql-analysis.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/codeql-analysis.yml:44: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/codeql-analysis.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/lint.yml:17: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/lint.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/lint.yml:20: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/lint.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/loc-badge.yml:17: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/loc-badge.yml/master?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/loc-badge.yml:20: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/loc-badge.yml/master?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/loc-badge.yml:37: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/loc-badge.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pkgbuild.yml:32: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/pkgbuild.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pkgbuild.yml:47: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/pkgbuild.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pkgbuild.yml:55: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/pkgbuild.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pkgbuild.yml:78: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/pkgbuild.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pkgbuild.yml:84: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/pkgbuild.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:109: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/tests.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:112: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/tests.yml/master?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/tests.yml:140: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/tests.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:66: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/tests.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:70: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/tests.yml/master?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:93: update your workflow using https://app.stepsecurity.io/secureworkflow/caronc/apprise/tests.yml/master?enable=pin",
+        "Warn: containerImage not pinned by hash: tests/docker/Dockerfile.el10:30: pin your Docker image by updating rockylinux/rockylinux:10 to rockylinux/rockylinux:10@sha256:d24beedc58f79b9e0e9289fedaa4fcbcbe692b1438883a86f177fd7c51053ca8",
+        "Warn: containerImage not pinned by hash: tests/docker/Dockerfile.el9:30: pin your Docker image by updating rockylinux/rockylinux:9 to rockylinux/rockylinux:9@sha256:bb5755f96bec05ff26165e779ec843d7167544be9e50770508f307019a6d05c4",
+        "Warn: containerImage not pinned by hash: tests/docker/Dockerfile.f44:40: pin your Docker image by updating fedora:44 to fedora:44@sha256:15da97ed9aa94dd3d92c3925eb89520f6c80e07ea7ee24cba848d1f8b6912b3e",
+        "Warn: containerImage not pinned by hash: tests/docker/Dockerfile.py310:30: pin your Docker image by updating python:3.10-buster to python:3.10-buster@sha256:31a8498af27dba1f431f2df60189ca79ff5f440cfa7b6dea2da6ab15c74abcd4",
+        "Warn: containerImage not pinned by hash: tests/docker/Dockerfile.py311:30: pin your Docker image by updating python:3.11-buster to python:3.11-buster@sha256:3a19b4d6ce4402d11bb19aa11416e4a262a60a57707a5cda5787a81285df2666",
+        "Warn: containerImage not pinned by hash: tests/docker/Dockerfile.py312:30: pin your Docker image by updating python:3.12-bookworm to python:3.12-bookworm@sha256:5f0cc9bc924d72614831d2b1575de5d7c4114609a0d42ca60dfc2f0abca10dd6",
+        "Warn: containerImage not pinned by hash: tests/docker/Dockerfile.py39:30: pin your Docker image by updating python:3.9-bookworm to python:3.9-bookworm@sha256:ff12c273af1e1814efcd8dfdefe16a70a4d901afe94dce721ffed8a34176f285",
+        "Warn: containerImage not pinned by hash: tests/docker/Dockerfile.rawhide:40: pin your Docker image by updating fedora:rawhide to fedora:rawhide@sha256:78bb31de333664aa76c4bf54306791cd294c0bd4fbcfc4346e2286261de544c4",
+        "Warn: pipCommand not pinned by hash: tests/docker/Dockerfile.py310:34",
+        "Warn: pipCommand not pinned by hash: tests/docker/Dockerfile.py310:44",
+        "Warn: pipCommand not pinned by hash: tests/docker/Dockerfile.py311:34",
+        "Warn: pipCommand not pinned by hash: tests/docker/Dockerfile.py311:44",
+        "Warn: pipCommand not pinned by hash: tests/docker/Dockerfile.py312:34",
+        "Warn: pipCommand not pinned by hash: tests/docker/Dockerfile.py312:44",
+        "Warn: pipCommand not pinned by hash: tests/docker/Dockerfile.py39:34",
+        "Warn: pipCommand not pinned by hash: tests/docker/Dockerfile.py39:44",
+        "Warn: pipCommand not pinned by hash: .github/workflows/lint.yml:26",
+        "Warn: pipCommand not pinned by hash: .github/workflows/tests.yml:84",
+        "Warn: pipCommand not pinned by hash: .github/workflows/tests.yml:118",
+        "Info:   0 out of  17 GitHub-owned GitHubAction dependencies pinned",
+        "Info:   0 out of   3 third-party GitHubAction dependencies pinned",
+        "Info:   0 out of  11 pipCommand dependencies pinned",
+        "Info:   0 out of   8 containerImage dependencies pinned"
+      ],
+      "documentation": {
+        "short": "Determines if the project has declared and pinned the dependencies of its build process.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#pinned-dependencies"
+      },
+      "name": "Pinned-Dependencies",
+      "reason": "dependency not pinned by hash detected -- score normalized to 0",
+      "score": 0
+    }
+  ],
+  "date": "2026-11-30",
+  "repo": {
+    "commit": "bead4c7686da280039bba03cd3d6e6815515e6b5",
+    "name": "github.com/caronc/apprise"
+  },
+  "score": 5.6,
+  "scorecard": {
+    "commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+    "version": "v5.7.0"
+  }
+}

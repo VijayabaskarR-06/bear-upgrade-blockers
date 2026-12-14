@@ -6,6 +6,12 @@ from pydantic import BaseModel, Field
 
 Ecosystem = Literal["npm", "pypi"]
 BlockerBucket = Literal["root_actionable", "intermediary_blocked", "upstream_unfixed"]
+RiskSignal = Literal[
+    "confirmed_osv_exposure",
+    "scorecard_practice_weakness",
+    "incomplete_observation",
+]
+UpgradeType = Literal["confirmed_security_fix", "version_lag_upgrade", "none"]
 
 
 class SampleProject(BaseModel):
@@ -94,15 +100,42 @@ class RiskPath(BaseModel):
     leaf_purl: str
     leaf_name: str
     leaf_version: str
+    leaf_repo: str | None = None
     leaf_scorecard: float | None = None
     leaf_advisory_ids: list[str] = Field(default_factory=list)
+    risk_signal: RiskSignal = "scorecard_practice_weakness"
     risk_reasons: list[str] = Field(default_factory=list)
     target_version: str | None = None
     target_reason: str
+    upgrade_type: UpgradeType = "none"
     bucket: BlockerBucket
     intra_monorepo_pin: bool = False
     blocks_osv_fix: bool = False
     blocking_intermediaries: list[BlockingIntermediary] = Field(default_factory=list)
+
+
+class IncompleteObservation(BaseModel):
+    root_name: str
+    root_version: str
+    root_purl: str
+    ecosystem: Ecosystem
+    leaf_purl: str
+    leaf_name: str
+    leaf_version: str
+    leaf_repo: str | None = None
+    reason: Literal["unmapped_repository", "missing_scorecard"]
+
+
+class InterventionStep(BaseModel):
+    step: int
+    target_repo: str
+    role: str
+    new_pairs_covered: int
+    cumulative_pairs_covered: int
+    total_risk_pairs: int
+    cumulative_coverage_pct: float
+    distinct_roots_helped: int
+    roots_helped: list[str] = Field(default_factory=list)
 
 
 class GatekeeperIntermediary(BaseModel):
@@ -147,6 +180,9 @@ class RootProjectSummary(BaseModel):
     scorecard_score: float | None = None
     total_runtime_deps: int = 0
     weak_or_vulnerable_deps: int = 0
+    confirmed_osv_deps: int = 0
+    scorecard_weak_deps: int = 0
+    incomplete_observation_deps: int = 0
     stats: BucketStats = Field(default_factory=BucketStats)
 
 
@@ -156,7 +192,10 @@ class PilotDataset(BaseModel):
     roots: list[RootProjectSummary] = Field(default_factory=list)
     overall_stats: BucketStats = Field(default_factory=BucketStats)
     ecosystem_stats: dict[str, BucketStats] = Field(default_factory=dict)
+    signal_stats: dict[str, BucketStats] = Field(default_factory=dict)
+    incomplete_observations: list[IncompleteObservation] = Field(default_factory=list)
     gatekeepers: list[GatekeeperIntermediary] = Field(default_factory=list)
     cross_repo_gatekeepers: list[GatekeeperIntermediary] = Field(default_factory=list)
+    top_interventions: list[InterventionStep] = Field(default_factory=list)
     risk_paths: list[RiskPath] = Field(default_factory=list)
     enrichments: dict[str, PackageEnrichment] = Field(default_factory=dict)

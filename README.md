@@ -24,11 +24,19 @@ pytest -v
 bear-blockers run --sample samples/projects.yaml --out outputs/pilot_run
 ```
 
+## v2 Live Pilot Findings & Verification
+
+![OpenSSF BEAR v2 Pilot: Risk Signal Separation & Control Split](docs/images/v2_signal_and_control_split.svg)
+
+![Top-5 Budgeted Community Interventions & Verification Status](docs/images/v2_top5_interventions_and_tests.svg)
+
 ## Outputs (`outputs/pilot_run/`)
 
-- `dataset.json` — Full structured pilot dataset (roots, enrichments, paths, stats, gatekeepers).
-- `risk_paths.csv` — Per-path classification with `intra_monorepo_pin`, `blocks_osv_fix`, and exact blocking constraints.
+- `dataset.json` — Full structured pilot dataset (roots, enrichments, paths, signal stats, incomplete observations, gatekeepers, top-5 greedy interventions).
+- `risk_paths.csv` — Per-path classification with `risk_signal`, `upgrade_type`, `intra_monorepo_pin`, `blocks_osv_fix`, and exact blocking constraints.
 - `gatekeeper_intermediaries.csv` — All intermediary blockers ranked by downstream impact.
 - `cross_repo_gatekeepers.csv` — Cross-repo gatekeepers only (`intra_monorepo_pin == false`).
-- `report.md` — Summary report with fair-reporting split, ecosystem breakdown, and dual gatekeeper tables.
+- `top_interventions.csv` — Overlap-aware Top-5 greedy community interventions over distinct `(root, leaf)` risk pairs.
+- `report.md` — Summary report separating `confirmed_osv_exposure` vs. `scorecard_practice_weakness`, reporting `incomplete_observation` outside risk percentages, dual gatekeeper tables, and Top-5 interventions.
 - `guac_bundle/` & `guac/blocker_paths.graphql` — Deterministically sorted CycloneDX 1.6 SBOMs, OSV advisories, Scorecard snapshots, and GUAC v1.1.0 GraphQL queries.
+- `outputs/baseline_v1/` — Preserved baseline v1 snapshot matching `ossf/wg-bear#96`.

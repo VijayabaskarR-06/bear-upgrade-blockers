@@ -21,6 +21,7 @@ from bear_blockers.report import (
     write_gatekeepers_csv,
     write_markdown_report,
     write_risk_paths_csv,
+    write_top_interventions_csv,
 )
 
 app = typer.Typer(
@@ -169,6 +170,7 @@ def run(
         write_risk_paths_csv(dataset, out / "risk_paths.csv")
         write_gatekeepers_csv(dataset, out / "gatekeeper_intermediaries.csv", cross_repo_only=False)
         write_gatekeepers_csv(dataset, out / "cross_repo_gatekeepers.csv", cross_repo_only=True)
+        write_top_interventions_csv(dataset, out / "top_interventions.csv")
         write_markdown_report(dataset, out / "report.md")
         export_guac_bundle(
             graphs,
