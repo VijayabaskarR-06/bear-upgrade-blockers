@@ -1,6 +1,8 @@
 # bear-upgrade-blockers
 
-OpenSSF BEAR LFX Winter 2027 research pilot (`ossf/wg-bear`) measuring **who controls the fix along inherited dependency risk paths** across npm and PyPI production runtime dependency graphs.
+[![CI](https://github.com/VijayabaskarR-06/bear-upgrade-blockers/actions/workflows/ci.yml/badge.svg)](https://github.com/VijayabaskarR-06/bear-upgrade-blockers/actions/workflows/ci.yml)
+
+OpenSSF BEAR LFX Winter 2027 research pilot (`ossf/wg-bear`, see [ossf/wg-bear#96](https://github.com/ossf/wg-bear/issues/96)) measuring **who controls the fix along inherited dependency risk paths** across npm and PyPI production runtime dependency graphs.
 
 ## Research Question
 
@@ -10,17 +12,25 @@ Existing inherited-risk studies measure *whether* high-Scorecard projects depend
 2. **`intermediary_blocked`**: A patched/newer release exists upstream, but an intermediate dependency's version constraint blocks the upgrade. Each blocked edge is further tagged with:
    - `intra_monorepo_pin`: `true` if the intermediary and target leaf share the same canonical GitHub repository, separating monorepo self-pins from cross-repo gatekeepers.
    - `blocks_osv_fix`: `true` if the blocked upgrade fixes an active OSV advisory, `false` if it represents version lag on a low-Scorecard package.
-3. **`upstream_unfixed`**: No fixed version exists in OSV (`fixed` event absent), or the weak dependency is already on its latest published release.
+3. **`upstream_unfixed`** (reported as `upstream_no_newer_fix`): `no_osv_fixed_version_recorded` in OSV, or the low-Scorecard dependency is `already_at_latest_release`.
 
-## Quick Start
+Each dependency is separated into `confirmed_osv_exposure` (active OSV advisory), `scorecard_practice_weakness` (0 OSV advisories, Scorecard `< 5.0`), or `incomplete_observation` (unmapped repo URL or missing Scorecard — excluded from risk percentages).
+
+## Quick Start (Verify in ~30 Seconds)
 
 ```bash
-uv venv .venv
-source .venv/bin/activate
-uv pip install -e ".[dev]"
+git clone https://github.com/VijayabaskarR-06/bear-upgrade-blockers.git
+cd bear-upgrade-blockers
+python3 -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
 
 bear-blockers doctor
 pytest -v
+
+# Fast 2-project live smoke run (npm + PyPI, fresh cache)
+bear-blockers run --sample samples/demo_quick.yaml --out /tmp/bear_demo --cache /tmp/bear_demo.sqlite
+
+# Full 16-project pilot run
 bear-blockers run --sample samples/projects.yaml --out outputs/pilot_run
 ```
 

@@ -1,0 +1,11 @@
+projects:
+  # Fast 2-project cross-ecosystem smoke sample (~15s live, zero cache)
+  - name: cheerio
+    ecosystem: npm
+    version: "1.2.0"
+    repo: cheeriojs/cheerio
+
+  - name: celery
+    ecosystem: pypi
+    version: "5.7.0"
+    repo: celery/celery

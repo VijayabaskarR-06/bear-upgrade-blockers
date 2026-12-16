@@ -1,11 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="365" viewBox="0 0 840 365" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
-  <rect width="840" height="365" rx="12" fill="#0d1117" stroke="#30363d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="365" viewBox="0 0 920 365" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+  <rect width="920" height="365" rx="12" fill="#0d1117" stroke="#30363d"/>
   <text x="28" y="38" fill="#f0f6fc" font-size="18" font-weight="700">Top-5 Budgeted Community Interventions &amp; Verification Status</text>
   <text x="28" y="60" fill="#8b949e" font-size="12">Greedy Overlap-Aware Coverage over 241 Distinct (root, leaf) Risk Pairs · Excludes Intra-Monorepo Pins</text>
 
-  <text x="28" y="116" fill="#58a6ff" font-size="12" font-weight="700">k=1</text><text x="62" y="116" fill="#f0f6fc" font-size="12" font-weight="600">xtuc/webassemblyjs</text><text x="358" y="116" fill="#8b949e" font-size="11">Shared Leaf</text><rect x="515" y="100" width="260.0" height="20" rx="4" fill="#2ea043"/><text x="783.0" y="115" fill="#e6edf3" font-size="11">+15 (6.2% cum., 1 roots)</text><text x="28" y="160" fill="#58a6ff" font-size="12" font-weight="700">k=2</text><text x="62" y="160" fill="#f0f6fc" font-size="12" font-weight="600">benjaminp/six</text><text x="358" y="160" fill="#8b949e" font-size="11">Shared Leaf</text><rect x="515" y="144" width="86.7" height="20" rx="4" fill="#2ea043"/><text x="609.7" y="159" fill="#e6edf3" font-size="11">+5 (8.3% cum., 5 roots)</text><text x="28" y="204" fill="#58a6ff" font-size="12" font-weight="700">k=3</text><text x="62" y="204" fill="#f0f6fc" font-size="12" font-weight="600">python-jsonschema/jsonschema-specifications</text><text x="358" y="204" fill="#8b949e" font-size="11">Shared Leaf</text><rect x="515" y="188" width="86.7" height="20" rx="4" fill="#2ea043"/><text x="609.7" y="203" fill="#e6edf3" font-size="11">+5 (10.4% cum., 5 roots)</text><text x="28" y="248" fill="#58a6ff" font-size="12" font-weight="700">k=4</text><text x="62" y="248" fill="#f0f6fc" font-size="12" font-weight="600">python-hyper/h11</text><text x="358" y="248" fill="#8b949e" font-size="11">Shared Leaf</text><rect x="515" y="232" width="69.3" height="20" rx="4" fill="#2ea043"/><text x="592.3" y="247" fill="#e6edf3" font-size="11">+4 (12.0% cum., 4 roots)</text><text x="28" y="292" fill="#58a6ff" font-size="12" font-weight="700">k=5</text><text x="62" y="292" fill="#f0f6fc" font-size="12" font-weight="600">ajv-validator/ajv</text><text x="358" y="292" fill="#8b949e" font-size="11">Gatekeeper + Shared Leaf</text><rect x="515" y="276" width="69.3" height="20" rx="4" fill="#2ea043"/><text x="592.3" y="291" fill="#e6edf3" font-size="11">+4 (13.7% cum., 3 roots)</text>
+  <text x="28" y="116" fill="#58a6ff" font-size="12" font-weight="700">k=1</text>
+  <text x="64" y="116" fill="#f0f6fc" font-size="12" font-weight="600">xtuc/webassemblyjs</text>
+  <text x="382" y="116" fill="#8b949e" font-size="11">Shared Leaf</text>
+  <rect x="540" y="100" width="180.0" height="20" rx="4" fill="#2ea043"/>
+  <text x="728.0" y="115" fill="#e6edf3" font-size="11">+15 (6.2% cum., 1 root)</text>
+  <text x="28" y="160" fill="#58a6ff" font-size="12" font-weight="700">k=2</text>
+  <text x="64" y="160" fill="#f0f6fc" font-size="12" font-weight="600">benjaminp/six</text>
+  <text x="382" y="160" fill="#8b949e" font-size="11">Shared Leaf</text>
+  <rect x="540" y="144" width="60.0" height="20" rx="4" fill="#2ea043"/>
+  <text x="608.0" y="159" fill="#e6edf3" font-size="11">+5 (8.3% cum., 5 roots)</text>
+  <text x="28" y="204" fill="#58a6ff" font-size="12" font-weight="700">k=3</text>
+  <text x="64" y="204" fill="#f0f6fc" font-size="12" font-weight="600">python-jsonschema/jsonschema-specifications</text>
+  <text x="382" y="204" fill="#8b949e" font-size="11">Shared Leaf</text>
+  <rect x="540" y="188" width="60.0" height="20" rx="4" fill="#2ea043"/>
+  <text x="608.0" y="203" fill="#e6edf3" font-size="11">+5 (10.4% cum., 5 roots)</text>
+  <text x="28" y="248" fill="#58a6ff" font-size="12" font-weight="700">k=4</text>
+  <text x="64" y="248" fill="#f0f6fc" font-size="12" font-weight="600">python-hyper/h11</text>
+  <text x="382" y="248" fill="#8b949e" font-size="11">Shared Leaf</text>
+  <rect x="540" y="232" width="48.0" height="20" rx="4" fill="#2ea043"/>
+  <text x="596.0" y="247" fill="#e6edf3" font-size="11">+4 (12.0% cum., 4 roots)</text>
+  <text x="28" y="292" fill="#58a6ff" font-size="12" font-weight="700">k=5</text>
+  <text x="64" y="292" fill="#f0f6fc" font-size="12" font-weight="600">ajv-validator/ajv</text>
+  <text x="382" y="292" fill="#8b949e" font-size="11">Gatekeeper + Shared Leaf</text>
+  <rect x="540" y="276" width="48.0" height="20" rx="4" fill="#2ea043"/>
+  <text x="596.0" y="291" fill="#e6edf3" font-size="11">+4 (13.7% cum., 3 roots)</text>
 
-  <rect x="28" y="316" width="784" height="34" rx="6" fill="#161b22" stroke="#238636"/>
+  <rect x="28" y="316" width="864" height="34" rx="6" fill="#161b22" stroke="#238636"/>
   <text x="44" y="337" fill="#3fb950" font-size="12" font-weight="700">PASS</text>
-  <text x="88" y="337" fill="#e6edf3" font-size="12">pytest -v: 31 passed, 0 failed · compileall: OK · CycloneDX 1.6 GUAC v1.1.0 bundle: 16 SBOMs verified</text>
+  <text x="88" y="337" fill="#e6edf3" font-size="12">pytest -v: 33 passed, 0 failed · compileall: OK · CycloneDX 1.6 GUAC v1.1.0 bundle: 16 SBOMs verified</text>
 </svg>

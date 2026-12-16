@@ -7,5 +7,5 @@
 
   <rect x="28" y="320" width="784" height="32" rx="6" fill="#161b22" stroke="#238636"/>
   <text x="44" y="340" fill="#3fb950" font-size="12" font-weight="700">VERIFIED</text>
-  <text x="112" y="340" fill="#e6edf3" font-size="12">33/33 pytest passing · 6 live cross-repo confirmed_security_fix gatekeepers verified across npm &amp; PyPI</text>
+  <text x="112" y="340" fill="#e6edf3" font-size="12">33/33 pytest passing · 6 live cross-repo confirmed_security_fix gatekeepers verified (npm; across npm &amp; PyPI cohorts)</text>
 </svg>
