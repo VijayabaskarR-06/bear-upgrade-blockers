@@ -1,0 +1,468 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "bear-upgrade-blockers",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "bom-ref": "pkg:npm/cheerio@1.2.0",
+      "name": "cheerio",
+      "version": "1.2.0",
+      "purl": "pkg:npm/cheerio@1.2.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/cheeriojs/cheerio"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/boolbase@1.0.0",
+      "name": "boolbase",
+      "version": "1.0.0",
+      "purl": "pkg:npm/boolbase@1.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fb55/boolbase"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cheerio-select@2.1.0",
+      "name": "cheerio-select",
+      "version": "2.1.0",
+      "purl": "pkg:npm/cheerio-select@2.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/cheeriojs/cheerio-select"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/css-select@5.2.2",
+      "name": "css-select",
+      "version": "5.2.2",
+      "purl": "pkg:npm/css-select@5.2.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fb55/css-select"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/css-what@6.2.2",
+      "name": "css-what",
+      "version": "6.2.2",
+      "purl": "pkg:npm/css-what@6.2.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fb55/css-what"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/dom-serializer@2.0.0",
+      "name": "dom-serializer",
+      "version": "2.0.0",
+      "purl": "pkg:npm/dom-serializer@2.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/cheeriojs/dom-serializer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/domelementtype@2.3.0",
+      "name": "domelementtype",
+      "version": "2.3.0",
+      "purl": "pkg:npm/domelementtype@2.3.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fb55/domelementtype"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/domhandler@5.0.3",
+      "name": "domhandler",
+      "version": "5.0.3",
+      "purl": "pkg:npm/domhandler@5.0.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fb55/domhandler"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/domutils@3.2.2",
+      "name": "domutils",
+      "version": "3.2.2",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fb55/domutils"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/encoding-sniffer@0.2.1",
+      "name": "encoding-sniffer",
+      "version": "0.2.1",
+      "purl": "pkg:npm/encoding-sniffer@0.2.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fb55/encoding-sniffer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/entities@4.5.0",
+      "name": "entities",
+      "version": "4.5.0",
+      "purl": "pkg:npm/entities@4.5.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fb55/entities"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/entities@6.0.1",
+      "name": "entities",
+      "version": "6.0.1",
+      "purl": "pkg:npm/entities@6.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fb55/entities"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/entities@7.0.1",
+      "name": "entities",
+      "version": "7.0.1",
+      "purl": "pkg:npm/entities@7.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fb55/entities"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/htmlparser2@10.1.0",
+      "name": "htmlparser2",
+      "version": "10.1.0",
+      "purl": "pkg:npm/htmlparser2@10.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fb55/htmlparser2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/iconv-lite@0.6.3",
+      "name": "iconv-lite",
+      "version": "0.6.3",
+      "purl": "pkg:npm/iconv-lite@0.6.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/ashtuchkin/iconv-lite"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/nth-check@2.1.1",
+      "name": "nth-check",
+      "version": "2.1.1",
+      "purl": "pkg:npm/nth-check@2.1.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fb55/nth-check"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/parse5-htmlparser2-tree-adapter@7.1.0",
+      "name": "parse5-htmlparser2-tree-adapter",
+      "version": "7.1.0",
+      "purl": "pkg:npm/parse5-htmlparser2-tree-adapter@7.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/inikulin/parse5"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/parse5-parser-stream@7.1.2",
+      "name": "parse5-parser-stream",
+      "version": "7.1.2",
+      "purl": "pkg:npm/parse5-parser-stream@7.1.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/inikulin/parse5"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/parse5@7.3.0",
+      "name": "parse5",
+      "version": "7.3.0",
+      "purl": "pkg:npm/parse5@7.3.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/inikulin/parse5"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/safer-buffer@2.1.2",
+      "name": "safer-buffer",
+      "version": "2.1.2",
+      "purl": "pkg:npm/safer-buffer@2.1.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/ChALkeR/safer-buffer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/undici@7.30.5",
+      "name": "undici",
+      "version": "7.30.5",
+      "purl": "pkg:npm/undici@7.30.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/nodejs/undici"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/whatwg-encoding@3.1.1",
+      "name": "whatwg-encoding",
+      "version": "3.1.1",
+      "purl": "pkg:npm/whatwg-encoding@3.1.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jsdom/whatwg-encoding"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/whatwg-mimetype@4.0.0",
+      "name": "whatwg-mimetype",
+      "version": "4.0.0",
+      "purl": "pkg:npm/whatwg-mimetype@4.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jsdom/whatwg-mimetype"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:npm/boolbase@1.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/cheerio-select@2.1.0",
+      "dependsOn": [
+        "pkg:npm/boolbase@1.0.0",
+        "pkg:npm/css-select@5.2.2",
+        "pkg:npm/css-what@6.2.2",
+        "pkg:npm/domelementtype@2.3.0",
+        "pkg:npm/domhandler@5.0.3",
+        "pkg:npm/domutils@3.2.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/cheerio@1.2.0",
+      "dependsOn": [
+        "pkg:npm/cheerio-select@2.1.0",
+        "pkg:npm/dom-serializer@2.0.0",
+        "pkg:npm/domhandler@5.0.3",
+        "pkg:npm/domutils@3.2.2",
+        "pkg:npm/encoding-sniffer@0.2.1",
+        "pkg:npm/htmlparser2@10.1.0",
+        "pkg:npm/parse5-htmlparser2-tree-adapter@7.1.0",
+        "pkg:npm/parse5-parser-stream@7.1.2",
+        "pkg:npm/parse5@7.3.0",
+        "pkg:npm/undici@7.30.5",
+        "pkg:npm/whatwg-mimetype@4.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/css-select@5.2.2",
+      "dependsOn": [
+        "pkg:npm/boolbase@1.0.0",
+        "pkg:npm/css-what@6.2.2",
+        "pkg:npm/domhandler@5.0.3",
+        "pkg:npm/domutils@3.2.2",
+        "pkg:npm/nth-check@2.1.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/css-what@6.2.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/dom-serializer@2.0.0",
+      "dependsOn": [
+        "pkg:npm/domelementtype@2.3.0",
+        "pkg:npm/domhandler@5.0.3",
+        "pkg:npm/entities@4.5.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/domelementtype@2.3.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/domhandler@5.0.3",
+      "dependsOn": [
+        "pkg:npm/domelementtype@2.3.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/domutils@3.2.2",
+      "dependsOn": [
+        "pkg:npm/dom-serializer@2.0.0",
+        "pkg:npm/domelementtype@2.3.0",
+        "pkg:npm/domhandler@5.0.3"
+      ]
+    },
+    {
+      "ref": "pkg:npm/encoding-sniffer@0.2.1",
+      "dependsOn": [
+        "pkg:npm/iconv-lite@0.6.3",
+        "pkg:npm/whatwg-encoding@3.1.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/entities@4.5.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/entities@6.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/entities@7.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/htmlparser2@10.1.0",
+      "dependsOn": [
+        "pkg:npm/domelementtype@2.3.0",
+        "pkg:npm/domhandler@5.0.3",
+        "pkg:npm/domutils@3.2.2",
+        "pkg:npm/entities@7.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/iconv-lite@0.6.3",
+      "dependsOn": [
+        "pkg:npm/safer-buffer@2.1.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/nth-check@2.1.1",
+      "dependsOn": [
+        "pkg:npm/boolbase@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/parse5-htmlparser2-tree-adapter@7.1.0",
+      "dependsOn": [
+        "pkg:npm/domhandler@5.0.3",
+        "pkg:npm/parse5@7.3.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/parse5-parser-stream@7.1.2",
+      "dependsOn": [
+        "pkg:npm/parse5@7.3.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/parse5@7.3.0",
+      "dependsOn": [
+        "pkg:npm/entities@6.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/safer-buffer@2.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/undici@7.30.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/whatwg-encoding@3.1.1",
+      "dependsOn": [
+        "pkg:npm/iconv-lite@0.6.3"
+      ]
+    },
+    {
+      "ref": "pkg:npm/whatwg-mimetype@4.0.0",
+      "dependsOn": []
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "checks": [
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project is \"actively maintained\".",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#maintained"
+      },
+      "name": "Maintained",
+      "reason": "30 commit(s) and 9 issue activity found in the last 90 days -- score normalized to 10",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project's workflows follow the principle of least privilege.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#token-permissions"
+      },
+      "name": "Token-Permissions",
+      "reason": "No tokens found",
+      "score": -1
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#code-review"
+      },
+      "name": "Code-Review",
+      "reason": "all changesets reviewed",
+      "score": 10
+    },
+    {
+      "details": [
+        "Warn: no GitHub/GitLab publishing workflow detected."
+      ],
+      "documentation": {
+        "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#packaging"
+      },
+      "name": "Packaging",
+      "reason": "packaging workflow not detected",
+      "score": -1
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dangerous-workflow"
+      },
+      "name": "Dangerous-Workflow",
+      "reason": "no workflows found",
+      "score": -1
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#cii-best-practices"
+      },
+      "name": "CII-Best-Practices",
+      "reason": "badge detected: InProgress",
+      "score": 2
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#binary-artifacts"
+      },
+      "name": "Binary-Artifacts",
+      "reason": "no binaries found in the repo",
+      "score": 10
+    },
+    {
+      "details": [
+        "Info: project has a license file: COPYING:0",
+        "Info: FSF or OSI recognized license: GNU General Public License v3.0: COPYING:0"
+      ],
+      "documentation": {
+        "short": "Determines if the project has defined a license.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#license"
+      },
+      "name": "License",
+      "reason": "license file detected",
+      "score": 10
+    },
+    {
+      "details": [
+        "Info: OSSFuzz integration found"
+      ],
+      "documentation": {
+        "short": "Determines if the project uses fuzzing.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#fuzzing"
+      },
+      "name": "Fuzzing",
+      "reason": "project is fuzzed",
+      "score": 10
+    },
+    {
+      "details": [
+        "Info: Possibly incomplete results: error parsing shell code: `then` must be followed by a statement list: test/integration/targets/lineinfile/files/test_58923.txt:0",
+        "Info: Possibly incomplete results: error parsing shell code: `then` must be followed by a statement list: test/integration/targets/lineinfile/files/teststring_58923.txt:0",
+        "Warn: containerImage not pinned by hash: lib/ansible/galaxy/data/apb/Dockerfile.j2:2: pin your Docker image by updating ansibleplaybookbundle/apb-base to ansibleplaybookbundle/apb-base@sha256:783f7f4c1331db61c396c3c1e5a4b8022fb9f8a3590d052eae539f97c6a63cc2",
+        "Warn: pipCommand not pinned by hash: .azure-pipelines/scripts/report-coverage.sh:12",
+        "Warn: pipCommand not pinned by hash: test/integration/targets/ansible-test-installed/runme.sh:15",
+        "Warn: pipCommand not pinned by hash: test/integration/targets/ansible-vault/runme.sh:461",
+        "Warn: pipCommand not pinned by hash: test/integration/targets/builtin_vars_prompt/runme.sh:7",
+        "Warn: pipCommand not pinned by hash: test/integration/targets/collections_runtime_pythonpath/runme.sh:22",
+        "Warn: pipCommand not pinned by hash: test/integration/targets/collections_runtime_pythonpath/runme.sh:29",
+        "Warn: pipCommand not pinned by hash: test/integration/targets/debugger/runme.sh:7",
+        "Warn: pipCommand not pinned by hash: test/integration/targets/entry_points/runme.sh:37",
+        "Warn: pipCommand not pinned by hash: test/integration/targets/entry_points/runme.sh:43",
+        "Warn: pipCommand not pinned by hash: test/integration/targets/inventory_toml/runme.sh:9",
+        "Warn: pipCommand not pinned by hash: test/integration/targets/packaging_cli-doc/runme.sh:15",
+        "Warn: pipCommand not pinned by hash: test/integration/targets/packaging_cli-doc/runme.sh:24",
+        "Warn: pipCommand not pinned by hash: test/integration/targets/pause/runme.sh:7",
+        "Warn: pipCommand not pinned by hash: test/integration/targets/pyyaml/runme.sh:15",
+        "Warn: pipCommand not pinned by hash: test/integration/targets/setup_passlib_controller/runme.sh:12",
+        "Warn: pipCommand not pinned by hash: test/integration/targets/template_jinja2_non_native/runme.sh:6",
+        "Info:   0 out of   1 containerImage dependencies pinned",
+        "Info:   0 out of  16 pipCommand dependencies pinned"
+      ],
+      "documentation": {
+        "short": "Determines if the project has declared and pinned the dependencies of its build process.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#pinned-dependencies"
+      },
+      "name": "Pinned-Dependencies",
+      "reason": "dependency not pinned by hash detected -- score normalized to 0",
+      "score": 0
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project cryptographically signs release artifacts.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#signed-releases"
+      },
+      "name": "Signed-Releases",
+      "reason": "no releases found",
+      "score": -1
+    },
+    {
+      "details": [
+        "Info: security policy file detected: github.com/ansible/.github/SECURITY.md:1",
+        "Info: Found linked content: github.com/ansible/.github/SECURITY.md:1",
+        "Info: Found disclosure, vulnerability, and/or timelines in security policy: github.com/ansible/.github/SECURITY.md:1",
+        "Info: Found text in security policy: github.com/ansible/.github/SECURITY.md:1"
+      ],
+      "documentation": {
+        "short": "Determines if the project has published a security policy.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#security-policy"
+      },
+      "name": "Security-Policy",
+      "reason": "security policy file detected",
+      "score": 10
+    },
+    {
+      "details": [
+        "Info: 'allow deletion' disabled on branch 'devel'",
+        "Info: 'force pushes' disabled on branch 'devel'",
+        "Warn: 'branch protection settings apply to administrators' is disabled on branch 'devel'",
+        "Info: 'stale review dismissal' is required to merge on branch 'devel'",
+        "Warn: required approving review count is 1 on branch 'devel'",
+        "Warn: codeowners review is not required on branch 'devel'",
+        "Info: 'last push approval' is required to merge on branch 'devel'",
+        "Warn: 'up-to-date branches' is disabled on branch 'devel'",
+        "Info: status check found to merge onto on branch 'devel'",
+        "Info: PRs are required in order to make changes on branch 'devel'"
+      ],
+      "documentation": {
+        "short": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#branch-protection"
+      },
+      "name": "Branch-Protection",
+      "reason": "branch protection is not maximal on development and all release branches",
+      "score": 5
+    },
+    {
+      "details": [
+        "Warn: 0 commits out of 30 are checked with a SAST tool"
+      ],
+      "documentation": {
+        "short": "Determines if the project uses static code analysis.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#sast"
+      },
+      "name": "SAST",
+      "reason": "SAST tool is not run on all commits -- score normalized to 0",
+      "score": 0
+    }
+  ],
+  "date": "2026-11-30",
+  "repo": {
+    "commit": "8b4c729ef790728aac342fbdbab07a9f4d46e1e5",
+    "name": "github.com/ansible/ansible"
+  },
+  "score": 7.1,
+  "scorecard": {
+    "commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+    "version": "v5.7.0"
+  }
+}

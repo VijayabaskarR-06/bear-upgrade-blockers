@@ -1,0 +1,411 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "bear-upgrade-blockers",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "bom-ref": "pkg:pypi/google-cloud-storage@3.18.1",
+      "name": "google-cloud-storage",
+      "version": "3.18.1",
+      "purl": "pkg:pypi/google-cloud-storage@3.18.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/googleapis/python-storage"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/certifi@2026.11.20",
+      "name": "certifi",
+      "version": "2026.11.20",
+      "purl": "pkg:pypi/certifi@2026.11.20",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/certifi/python-certifi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cffi@2.1.1",
+      "name": "cffi",
+      "version": "2.1.1",
+      "purl": "pkg:pypi/cffi@2.1.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python-cffi/cffi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/charset-normalizer@3.5.3",
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "purl": "pkg:pypi/charset-normalizer@3.5.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jawah/charset_normalizer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cryptography@51.0.1",
+      "name": "cryptography",
+      "version": "51.0.1",
+      "purl": "pkg:pypi/cryptography@51.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pyca/cryptography"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/google-api-core@2.46.1",
+      "name": "google-api-core",
+      "version": "2.46.1",
+      "purl": "pkg:pypi/google-api-core@2.46.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/googleapis/google-cloud-python"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/google-auth@2.63.5",
+      "name": "google-auth",
+      "version": "2.63.5",
+      "purl": "pkg:pypi/google-auth@2.63.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/googleapis/google-cloud-python"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/google-cloud-core@2.9.1",
+      "name": "google-cloud-core",
+      "version": "2.9.1",
+      "purl": "pkg:pypi/google-cloud-core@2.9.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/googleapis/google-cloud-python"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/google-crc32c@1.9.1",
+      "name": "google-crc32c",
+      "version": "1.9.1",
+      "purl": "pkg:pypi/google-crc32c@1.9.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/googleapis/google-cloud-python"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/google-resumable-media@2.11.0",
+      "name": "google-resumable-media",
+      "version": "2.11.0",
+      "purl": "pkg:pypi/google-resumable-media@2.11.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/googleapis/google-cloud-python"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/googleapis-common-protos@1.76.0",
+      "name": "googleapis-common-protos",
+      "version": "1.76.0",
+      "purl": "pkg:pypi/googleapis-common-protos@1.76.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/googleapis/google-cloud-python"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/idna@3.22.0",
+      "name": "idna",
+      "version": "3.22.0",
+      "purl": "pkg:pypi/idna@3.22.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/kjd/idna"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/opentelemetry-api@1.46.1",
+      "name": "opentelemetry-api",
+      "version": "1.46.1",
+      "purl": "pkg:pypi/opentelemetry-api@1.46.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/open-telemetry/opentelemetry-python"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/proto-plus@1.29.0",
+      "name": "proto-plus",
+      "version": "1.29.0",
+      "purl": "pkg:pypi/proto-plus@1.29.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/googleapis/google-cloud-python"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/protobuf@7.37.0",
+      "name": "protobuf",
+      "version": "7.37.0",
+      "purl": "pkg:pypi/protobuf@7.37.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyasn1-modules@0.4.2",
+      "name": "pyasn1-modules",
+      "version": "0.4.2",
+      "purl": "pkg:pypi/pyasn1-modules@0.4.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pyasn1/pyasn1-modules"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyasn1@0.6.5",
+      "name": "pyasn1",
+      "version": "0.6.5",
+      "purl": "pkg:pypi/pyasn1@0.6.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pyasn1/pyasn1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pycparser@3.12.0",
+      "name": "pycparser",
+      "version": "3.12.0",
+      "purl": "pkg:pypi/pycparser@3.12.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/eliben/pycparser"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/requests@2.34.2",
+      "name": "requests",
+      "version": "2.34.2",
+      "purl": "pkg:pypi/requests@2.34.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/psf/requests"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typing-extensions@4.16.0",
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python/typing_extensions"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/urllib3@2.8.0",
+      "name": "urllib3",
+      "version": "2.8.0",
+      "purl": "pkg:pypi/urllib3@2.8.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/urllib3/urllib3"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:pypi/certifi@2026.11.20",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cffi@2.1.1",
+      "dependsOn": [
+        "pkg:pypi/pycparser@3.12.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/charset-normalizer@3.5.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cryptography@51.0.1",
+      "dependsOn": [
+        "pkg:pypi/cffi@2.1.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/google-api-core@2.46.1",
+      "dependsOn": [
+        "pkg:pypi/google-auth@2.63.5",
+        "pkg:pypi/googleapis-common-protos@1.76.0",
+        "pkg:pypi/opentelemetry-api@1.46.1",
+        "pkg:pypi/proto-plus@1.29.0",
+        "pkg:pypi/protobuf@7.37.0",
+        "pkg:pypi/requests@2.34.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/google-auth@2.63.5",
+      "dependsOn": [
+        "pkg:pypi/cryptography@51.0.1",
+        "pkg:pypi/pyasn1-modules@0.4.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/google-cloud-core@2.9.1",
+      "dependsOn": [
+        "pkg:pypi/google-api-core@2.46.1",
+        "pkg:pypi/google-auth@2.63.5"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/google-cloud-storage@3.18.1",
+      "dependsOn": [
+        "pkg:pypi/google-api-core@2.46.1",
+        "pkg:pypi/google-auth@2.63.5",
+        "pkg:pypi/google-cloud-core@2.9.1",
+        "pkg:pypi/google-crc32c@1.9.1",
+        "pkg:pypi/google-resumable-media@2.11.0",
+        "pkg:pypi/requests@2.34.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/google-crc32c@1.9.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/google-resumable-media@2.11.0",
+      "dependsOn": [
+        "pkg:pypi/google-crc32c@1.9.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/googleapis-common-protos@1.76.0",
+      "dependsOn": [
+        "pkg:pypi/protobuf@7.37.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/idna@3.22.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/opentelemetry-api@1.46.1",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/proto-plus@1.29.0",
+      "dependsOn": [
+        "pkg:pypi/protobuf@7.37.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/protobuf@7.37.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pyasn1-modules@0.4.2",
+      "dependsOn": [
+        "pkg:pypi/pyasn1@0.6.5"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pyasn1@0.6.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pycparser@3.12.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/requests@2.34.2",
+      "dependsOn": [
+        "pkg:pypi/certifi@2026.11.20",
+        "pkg:pypi/charset-normalizer@3.5.3",
+        "pkg:pypi/idna@3.22.0",
+        "pkg:pypi/urllib3@2.8.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/typing-extensions@4.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/urllib3@2.8.0",
+      "dependsOn": []
+    }
+  ]
+}

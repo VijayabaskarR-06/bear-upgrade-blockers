@@ -42,6 +42,39 @@ def classify_risk_signal(enrichment: PackageEnrichment) -> RiskSignal | None:
     return None
 
 
+def _group_advisories_by_alias(enrichment: PackageEnrichment) -> list[list[str]]:
+    """Merge fixed_versions across alias-linked OSV records (e.g. GHSA + PYSEC for the same CVE)."""
+    advs = enrichment.advisories
+    n = len(advs)
+    parent = list(range(n))
+
+    def find(i: int) -> int:
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+
+    def union(a: int, b: int) -> None:
+        ra, rb = find(a), find(b)
+        if ra != rb:
+            parent[rb] = ra
+
+    id_to_idx: dict[str, int] = {}
+    for idx, adv in enumerate(advs):
+        keys = [adv.id, *adv.aliases]
+        for k in keys:
+            if k in id_to_idx:
+                union(idx, id_to_idx[k])
+            else:
+                id_to_idx[k] = idx
+
+    groups: dict[int, set[str]] = {}
+    for idx, adv in enumerate(advs):
+        root = find(idx)
+        groups.setdefault(root, set()).update(adv.fixed_versions)
+    return [sorted(v) for v in groups.values()]
+
+
 def resolve_target_version(
     enrichment: PackageEnrichment,
 ) -> tuple[str | None, str, UpgradeType]:
@@ -51,10 +84,10 @@ def resolve_target_version(
 
     if enrichment.is_vulnerable:
         per_adv_min_fixes: list[str] = []
-        for adv in enrichment.advisories:
+        for fixed_versions in _group_advisories_by_alias(enrichment):
             candidates = [
                 fv
-                for fv in adv.fixed_versions
+                for fv in fixed_versions
                 if compare_versions(eco, fv, cur) > 0
             ]
             if not candidates:

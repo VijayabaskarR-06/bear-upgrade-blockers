@@ -1,0 +1,6 @@
+step,target_repo,role,new_pairs_covered,cumulative_pairs_covered,total_risk_pairs,cumulative_coverage_pct,distinct_roots_helped,roots_helped
+1,xtuc/webassemblyjs,Shared Leaf,15,15,224,6.7,1,webpack@5.89.0
+2,ajv-validator/ajv,Gatekeeper + Shared Leaf,6,21,224,9.4,3,eslint@8.56.0; fastify@4.25.0; webpack@5.89.0
+3,chalk/supports-color,Gatekeeper + Shared Leaf,4,25,224,11.2,2,eslint@8.56.0; webpack@5.89.0
+4,eslint/eslintrc,Gatekeeper,4,29,224,12.9,1,eslint@8.56.0
+5,epoberezkin/fast-deep-equal,Shared Leaf,3,32,224,14.3,3,eslint@8.56.0; fastify@4.25.0; webpack@5.89.0

@@ -1,0 +1,51 @@
+projects:
+  # Historical 2023-2024 releases to validate live confirmed_osv_exposure & blocks_osv_fix paths
+  - name: express
+    ecosystem: npm
+    version: "4.18.2"
+    repo: expressjs/express
+
+  - name: axios
+    ecosystem: npm
+    version: "1.6.0"
+    repo: axios/axios
+
+  - name: webpack
+    ecosystem: npm
+    version: "5.89.0"
+    repo: webpack/webpack
+
+  - name: eslint
+    ecosystem: npm
+    version: "8.56.0"
+    repo: eslint/eslint
+
+  - name: fastify
+    ecosystem: npm
+    version: "4.25.0"
+    repo: fastify/fastify
+
+  - name: requests
+    ecosystem: pypi
+    version: "2.31.0"
+    repo: psf/requests
+
+  - name: flask
+    ecosystem: pypi
+    version: "2.3.2"
+    repo: pallets/flask
+
+  - name: celery
+    ecosystem: pypi
+    version: "5.3.4"
+    repo: celery/celery
+
+  - name: scrapy
+    ecosystem: pypi
+    version: "2.11.0"
+    repo: scrapy/scrapy
+
+  - name: jupyterlab
+    ecosystem: pypi
+    version: "4.0.10"
+    repo: jupyterlab/jupyterlab

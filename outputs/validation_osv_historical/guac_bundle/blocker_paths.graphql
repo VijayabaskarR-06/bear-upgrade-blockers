@@ -1,0 +1,114 @@
+# GUAC v1.1.0 GraphQL query for traversing inherited risk paths
+# Ingest guac_bundle/sboms/*.cdx.json, guac_bundle/scorecard/*.json, and guac_bundle/osv/*.json
+# via `guacone collect files <guac_bundle_dir>`.
+
+query InheritedRiskPaths(
+  $rootType: String!
+  $rootNamespace: String
+  $rootName: String!
+  $rootVersion: String!
+) {
+  packages(
+    pkgSpec: {
+      type: $rootType
+      namespace: $rootNamespace
+      name: $rootName
+      version: $rootVersion
+    }
+  ) {
+    type
+    namespaces {
+      name
+      names {
+        name
+        versions {
+          version
+          id
+        }
+      }
+    }
+  }
+
+  IsDependency(
+    isDependencySpec: {
+      package: {
+        type: $rootType
+        namespace: $rootNamespace
+        name: $rootName
+        version: $rootVersion
+      }
+    }
+  ) {
+    id
+    versionRange
+    dependencyType
+    package {
+      type
+      namespaces {
+        name
+        names {
+          name
+          versions {
+            version
+          }
+        }
+      }
+    }
+    dependencyPackage {
+      type
+      namespaces {
+        name
+        names {
+          name
+          versions {
+            version
+          }
+        }
+      }
+    }
+  }
+}
+
+query LeafSecuritySignals($purlType: String!, $pkgName: String!, $pkgVersion: String!) {
+  CertifyVuln(
+    certifyVulnSpec: {
+      package: {
+        type: $purlType
+        name: $pkgName
+        version: $pkgVersion
+      }
+    }
+  ) {
+    vulnerability {
+      type
+      vulnerabilityIDs {
+        vulnerabilityID
+      }
+    }
+    metadata {
+      dbUri
+      scannerUri
+      timeScanned
+    }
+  }
+
+  CertifyScorecard(certifyScorecardSpec: {}) {
+    source {
+      type
+      namespaces {
+        name
+        names {
+          name
+        }
+      }
+    }
+    scorecard {
+      aggregateScore
+      timeScanned
+      checks {
+        check
+        score
+      }
+    }
+  }
+}

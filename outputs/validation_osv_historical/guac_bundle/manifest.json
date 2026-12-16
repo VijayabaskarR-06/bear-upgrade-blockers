@@ -1,0 +1,8 @@
+{
+  "graphql_query": "blocker_paths.graphql",
+  "guac_compatible_version": "v1.1.0",
+  "osv_count": 129,
+  "sbom_count": 10,
+  "sbom_format": "cyclonedx-json@1.6",
+  "scorecard_count": 320
+}

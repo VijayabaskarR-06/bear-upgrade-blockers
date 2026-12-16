@@ -12,7 +12,7 @@ from typer.testing import CliRunner
 from bear_blockers.analyze import analyze_pilot, enumerate_simple_paths
 from bear_blockers.cache import CachedHttpClient, SqliteCache
 from bear_blockers.cli import app, load_sample_projects
-from bear_blockers.enrich import enrich_nodes
+from bear_blockers.enrich import _extract_fixed_versions, enrich_nodes
 from bear_blockers.graph import extract_github_repo
 from bear_blockers.guac_export import export_guac_bundle
 from bear_blockers.models import (
@@ -38,6 +38,27 @@ def test_github_repo_extraction_variants() -> None:
     assert extract_github_repo("github:owner/project") == "owner/project"
     assert extract_github_repo("https://gitlab.com/org/repo") is None
     assert extract_github_repo(None) is None
+
+
+def test_osv_extract_fixed_versions_ignores_git_commit_shas() -> None:
+    vuln = {
+        "affected": [
+            {
+                "package": {"ecosystem": "PyPI", "name": "Twisted"},
+                "ranges": [
+                    {
+                        "type": "GIT",
+                        "events": [{"introduced": "0"}, {"fixed": "046a164f89a0f08d3239ecebd750360f8914df33"}],
+                    },
+                    {
+                        "type": "ECOSYSTEM",
+                        "events": [{"introduced": "0"}, {"fixed": "24.7.0"}],
+                    },
+                ],
+            }
+        ]
+    }
+    assert _extract_fixed_versions(vuln, "pypi", "twisted") == ["24.7.0"]
 
 
 def test_npm_semver_additional_edge_cases() -> None:

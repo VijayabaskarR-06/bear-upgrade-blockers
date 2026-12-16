@@ -1,0 +1,204 @@
+{
+  "checks": [
+    {
+      "details": [
+        "Warn: no reviews found for commit: cbe2eb69cc8d4a9afaa34ed1c070f1e43b9a07a6",
+        "Warn: no reviews found for commit: 525a5a6b23ee09a2f93d1607d902757ef01d8bb2",
+        "Warn: no reviews found for commit: 687e8625885a3656d44c41e7640c86925417d91f",
+        "Warn: no reviews found for commit: e6ea705c2237514fc4b896f2ef3365d2a2450281",
+        "Warn: no reviews found for commit: a748bb216b1938b50884aabb18b4cac2c0f95b12",
+        "Warn: no reviews found for commit: ccf5cf830b57c8a8da865cd992366f3ab8d675fd",
+        "Warn: no reviews found for commit: 71814099d360d9ced25fadcadd44acf22d827455",
+        "Warn: no reviews found for commit: 6da046213b2db08d9c1c28fb5f30c7b00d06e9b2",
+        "Warn: no reviews found for commit: a819e5684c935a04ddc567442ebf0d69e46f4ee2",
+        "Warn: no reviews found for commit: 33eebc5508045282a6f266cea49707811f699438",
+        "Warn: no reviews found for commit: 3b350f1d4ab2d383dd204d63992067a89dc80285",
+        "Warn: no reviews found for commit: 9e63137738f6c08de586785330a8604b2a5dba77",
+        "Warn: no reviews found for commit: 029b42588ae33b0eee7afde87b4ed746f143bf46",
+        "Warn: no reviews found for commit: e5d7d8a55fa6143334a7de90787abe01a178a351",
+        "Warn: no reviews found for commit: 70b57408ee4d119b8501613f6a6e29c881610d02",
+        "Warn: no reviews found for commit: 14fa78d35f2708fac49b9268bf2925ee1597dda7",
+        "Warn: no reviews found for commit: fb5be551fece0a098d875b5baba94413570f8e37",
+        "Warn: no reviews found for commit: 0a56e2ebc0e8b5ba687b1fbe34b14d15ab444bd7",
+        "Warn: no reviews found for commit: 042486c1921a97868d81889f732712a7d2e4a66f",
+        "Warn: no reviews found for commit: 19b2491101a4de3679b59db8eb7fdd9aa0fbc60b",
+        "Warn: no reviews found for commit: 0c2477722ac812e58bd99b40761e0433d0e8995e"
+      ],
+      "documentation": {
+        "short": "Determines if the project requires code review before pull requests (aka merge requests) are merged.",
+        "url": "https://github.com/ossf/scorecard/blob/777298477c07c262a4ec7e95ceee839b7b3b75ae/docs/checks.md#code-review"
+      },
+      "name": "Code-Review",
+      "reason": "GitHub code reviews found for 9 commits out of the last 30 -- score normalized to 3",
+      "score": 3
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project is \"actively maintained\".",
+        "url": "https://github.com/ossf/scorecard/blob/777298477c07c262a4ec7e95ceee839b7b3b75ae/docs/checks.md#maintained"
+      },
+      "name": "Maintained",
+      "reason": "2 commit(s) out of 30 and 0 issue activity out of 8 found in the last 90 days -- score normalized to 1",
+      "score": 1
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has a CII Best Practices Badge.",
+        "url": "https://github.com/ossf/scorecard/blob/777298477c07c262a4ec7e95ceee839b7b3b75ae/docs/checks.md#cii-best-practices"
+      },
+      "name": "CII-Best-Practices",
+      "reason": "no badge detected",
+      "score": 0
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has open, known unfixed vulnerabilities.",
+        "url": "https://github.com/ossf/scorecard/blob/777298477c07c262a4ec7e95ceee839b7b3b75ae/docs/checks.md#vulnerabilities"
+      },
+      "name": "Vulnerabilities",
+      "reason": "no vulnerabilities detected",
+      "score": 10
+    },
+    {
+      "details": [
+        "Warn: no GitHub releases found"
+      ],
+      "documentation": {
+        "short": "Determines if the project cryptographically signs release artifacts.",
+        "url": "https://github.com/ossf/scorecard/blob/777298477c07c262a4ec7e95ceee839b7b3b75ae/docs/checks.md#signed-releases"
+      },
+      "name": "Signed-Releases",
+      "reason": "no releases found",
+      "score": -1
+    },
+    {
+      "details": [
+        "Warn: branch protection not enabled for branch 'master'"
+      ],
+      "documentation": {
+        "short": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+        "url": "https://github.com/ossf/scorecard/blob/777298477c07c262a4ec7e95ceee839b7b3b75ae/docs/checks.md#branch-protection"
+      },
+      "name": "Branch-Protection",
+      "reason": "branch protection not enabled on development/release branches",
+      "score": 0
+    },
+    {
+      "details": [
+        "Info: : LICENSE:1"
+      ],
+      "documentation": {
+        "short": "Determines if the project has defined a license.",
+        "url": "https://github.com/ossf/scorecard/blob/777298477c07c262a4ec7e95ceee839b7b3b75ae/docs/checks.md#license"
+      },
+      "name": "License",
+      "reason": "license file detected",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+        "url": "https://github.com/ossf/scorecard/blob/777298477c07c262a4ec7e95ceee839b7b3b75ae/docs/checks.md#dangerous-workflow"
+      },
+      "name": "Dangerous-Workflow",
+      "reason": "no dangerous workflow patterns detected",
+      "score": 10
+    },
+    {
+      "details": [
+        "Info: security policy detected in current repo: SECURITY.md:1"
+      ],
+      "documentation": {
+        "short": "Determines if the project has published a security policy.",
+        "url": "https://github.com/ossf/scorecard/blob/777298477c07c262a4ec7e95ceee839b7b3b75ae/docs/checks.md#security-policy"
+      },
+      "name": "Security-Policy",
+      "reason": "security policy file detected",
+      "score": 10
+    },
+    {
+      "details": [
+        "Info: GitHub-owned GitHubActions are pinned",
+        "Info: Third-party GitHubActions are pinned",
+        "Info: Dockerfile dependencies are pinned",
+        "Info: no insecure (not pinned by hash) dependency downloads found in Dockerfiles",
+        "Info: no insecure (not pinned by hash) dependency downloads found in shell scripts"
+      ],
+      "documentation": {
+        "short": "Determines if the project has declared and pinned its dependencies.",
+        "url": "https://github.com/ossf/scorecard/blob/777298477c07c262a4ec7e95ceee839b7b3b75ae/docs/checks.md#pinned-dependencies"
+      },
+      "name": "Pinned-Dependencies",
+      "reason": "all dependencies are pinned",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project's workflows follow the principle of least privilege.",
+        "url": "https://github.com/ossf/scorecard/blob/777298477c07c262a4ec7e95ceee839b7b3b75ae/docs/checks.md#token-permissions"
+      },
+      "name": "Token-Permissions",
+      "reason": "tokens are read-only in GitHub workflows",
+      "score": 10
+    },
+    {
+      "details": [
+        "Warn: no GitHub publishing workflow detected"
+      ],
+      "documentation": {
+        "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+        "url": "https://github.com/ossf/scorecard/blob/777298477c07c262a4ec7e95ceee839b7b3b75ae/docs/checks.md#packaging"
+      },
+      "name": "Packaging",
+      "reason": "no published package detected",
+      "score": -1
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+        "url": "https://github.com/ossf/scorecard/blob/777298477c07c262a4ec7e95ceee839b7b3b75ae/docs/checks.md#binary-artifacts"
+      },
+      "name": "Binary-Artifacts",
+      "reason": "no binaries found in the repo",
+      "score": 10
+    },
+    {
+      "details": [
+        "Info: Dependabot detected"
+      ],
+      "documentation": {
+        "short": "Determines if the project uses a dependency update tool.",
+        "url": "https://github.com/ossf/scorecard/blob/777298477c07c262a4ec7e95ceee839b7b3b75ae/docs/checks.md#dependency-update-tool"
+      },
+      "name": "Dependency-Update-Tool",
+      "reason": "update tool detected",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project uses fuzzing.",
+        "url": "https://github.com/ossf/scorecard/blob/777298477c07c262a4ec7e95ceee839b7b3b75ae/docs/checks.md#fuzzing"
+      },
+      "name": "Fuzzing",
+      "reason": "project is not fuzzed",
+      "score": 0
+    }
+  ],
+  "date": "2022-08-15",
+  "repo": {
+    "commit": "cbe2eb69cc8d4a9afaa34ed1c070f1e43b9a07a6",
+    "name": "github.com/fb55/domelementtype"
+  },
+  "score": 6.7,
+  "scorecard": {
+    "commit": "777298477c07c262a4ec7e95ceee839b7b3b75ae",
+    "version": "v4.5.0-17-g7772984"
+  }
+}

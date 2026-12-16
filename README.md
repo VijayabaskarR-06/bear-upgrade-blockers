@@ -24,11 +24,15 @@ pytest -v
 bear-blockers run --sample samples/projects.yaml --out outputs/pilot_run
 ```
 
-## v2 Live Pilot Findings & Verification
+## v2 Live Pilot Findings & Cross-Dataset Validation
+
+![Cross-Dataset Independent Validation (36 Distinct Projects · 1,843 Risk Paths)](docs/images/cross_dataset_validation.svg)
 
 ![OpenSSF BEAR v2 Pilot: Risk Signal Separation & Control Split](docs/images/v2_signal_and_control_split.svg)
 
 ![Top-5 Budgeted Community Interventions & Verification Status](docs/images/v2_top5_interventions_and_tests.svg)
+
+See [docs/validation_summary.md](docs/validation_summary.md) for the full 3-cohort comparison across **36 distinct projects** (`samples/projects.yaml`, `samples/validation_independent.yaml`, and `samples/validation_osv_historical.yaml`).
 
 ## Outputs (`outputs/pilot_run/`)
 

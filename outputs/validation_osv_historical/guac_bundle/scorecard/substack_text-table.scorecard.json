@@ -1,0 +1,220 @@
+{
+  "checks": [
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project is \"actively maintained\".",
+        "url": "https://github.com/ossf/scorecard/blob/7c66ae860f5cf88737999f236978c126657d44e4/docs/checks.md#maintained"
+      },
+      "name": "Maintained",
+      "reason": "0 commit(s) out of 25 and 0 issue activity out of 11 found in the last 90 days -- score normalized to 0",
+      "score": 0
+    },
+    {
+      "details": [
+        "Warn: no reviews found for commit: 2f7f2baf205b0caf5b30f9ab665fdce267197fbd",
+        "Warn: no reviews found for commit: 934caf714f2b9df7fe270805ea44863cb87f484a",
+        "Warn: no reviews found for commit: 764d894dd476f0a6feed55f0395a86b313264b78",
+        "Warn: no reviews found for commit: 05c51ea83fe0667c605bd5dd2ca3817ecc6369eb",
+        "Warn: no reviews found for commit: e38963f3d9826485d5605719ae9dbd0fb80ef17a",
+        "Warn: no reviews found for commit: 2bf58ff5d5b5bb84957f37a31a2ad03d3886ada3",
+        "Warn: no reviews found for commit: c3447e16a6ff5b1a6c936e426fc76b49912abb48",
+        "Warn: no reviews found for commit: c736f0bd93219895e276658da362c26178d79f98",
+        "Warn: no reviews found for commit: e6696f49511859e80e59a0b85102552d5774ad2d",
+        "Warn: no reviews found for commit: bddd1cf225b2dcafb1f14e90522148a71bc898e5",
+        "Warn: no reviews found for commit: 7af5d35062a3195ad24055d89ec20f5e5a59d008",
+        "Warn: no reviews found for commit: 9c7385c135c65bce7e6f45c76e0af6658efda333",
+        "Warn: no reviews found for commit: 70d1dde0a6b7189bf542e2efa344bc9a39b8b0ac",
+        "Warn: no reviews found for commit: dc86b1b3108a8609664a60adae9ba0f159ca2626",
+        "Warn: no reviews found for commit: d47b22e66c0aa28a3c394502b89c25e4c2d731ac",
+        "Warn: no reviews found for commit: f29b87c3c76cdb7ff1096d7877de308c5543c04b",
+        "Warn: no reviews found for commit: 7f60b63dd51de02025c309b0ca9b5cc465a9444c",
+        "Warn: no reviews found for commit: be83175a5eeccb3f904a094f254192e01b557743",
+        "Warn: no reviews found for commit: 0cc2ca109a0c8a02fdaf6ad878d892db45692866",
+        "Warn: no reviews found for commit: 0cf0ed79c2d560ca7667f90ccbe5a84e9de1cc18",
+        "Warn: no reviews found for commit: ae8677dda8c1f4d90855ba4187412de4961b2c5a",
+        "Warn: no reviews found for commit: 7adb8203fcdae1d30ac657028a98e4a58a31523f",
+        "Warn: no reviews found for commit: a7642f27cf4effdff2cd70fcc1630d888158c6d6",
+        "Warn: no reviews found for commit: 815805a1c2496c5ff96790acd32084dae927a6d5",
+        "Warn: no reviews found for commit: 1fe305c7efd45945e62622e383473c83177d95c2"
+      ],
+      "documentation": {
+        "short": "Determines if the project requires code review before pull requests (aka merge requests) are merged.",
+        "url": "https://github.com/ossf/scorecard/blob/7c66ae860f5cf88737999f236978c126657d44e4/docs/checks.md#code-review"
+      },
+      "name": "Code-Review",
+      "reason": "no reviews found",
+      "score": 0
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has a CII Best Practices Badge.",
+        "url": "https://github.com/ossf/scorecard/blob/7c66ae860f5cf88737999f236978c126657d44e4/docs/checks.md#cii-best-practices"
+      },
+      "name": "CII-Best-Practices",
+      "reason": "no badge detected",
+      "score": 0
+    },
+    {
+      "details": [
+        "Warn: no GitHub releases found"
+      ],
+      "documentation": {
+        "short": "Determines if the project cryptographically signs release artifacts.",
+        "url": "https://github.com/ossf/scorecard/blob/7c66ae860f5cf88737999f236978c126657d44e4/docs/checks.md#signed-releases"
+      },
+      "name": "Signed-Releases",
+      "reason": "no releases found",
+      "score": -1
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has open, known unfixed vulnerabilities.",
+        "url": "https://github.com/ossf/scorecard/blob/7c66ae860f5cf88737999f236978c126657d44e4/docs/checks.md#vulnerabilities"
+      },
+      "name": "Vulnerabilities",
+      "reason": "no vulnerabilities detected",
+      "score": 10
+    },
+    {
+      "details": [
+        "Warn: branch protection not enabled for branch 'master'"
+      ],
+      "documentation": {
+        "short": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+        "url": "https://github.com/ossf/scorecard/blob/7c66ae860f5cf88737999f236978c126657d44e4/docs/checks.md#branch-protection"
+      },
+      "name": "Branch-Protection",
+      "reason": "branch protection not enabled on development/release branches",
+      "score": 0
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project's workflows follow the principle of least privilege.",
+        "url": "https://github.com/ossf/scorecard/blob/7c66ae860f5cf88737999f236978c126657d44e4/docs/checks.md#token-permissions"
+      },
+      "name": "Token-Permissions",
+      "reason": "tokens are read-only in GitHub workflows",
+      "score": 10
+    },
+    {
+      "details": [
+        "Warn: no GitHub publishing workflow detected"
+      ],
+      "documentation": {
+        "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+        "url": "https://github.com/ossf/scorecard/blob/7c66ae860f5cf88737999f236978c126657d44e4/docs/checks.md#packaging"
+      },
+      "name": "Packaging",
+      "reason": "no published package detected",
+      "score": -1
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+        "url": "https://github.com/ossf/scorecard/blob/7c66ae860f5cf88737999f236978c126657d44e4/docs/checks.md#dangerous-workflow"
+      },
+      "name": "Dangerous-Workflow",
+      "reason": "no dangerous workflow patterns detected",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+        "url": "https://github.com/ossf/scorecard/blob/7c66ae860f5cf88737999f236978c126657d44e4/docs/checks.md#binary-artifacts"
+      },
+      "name": "Binary-Artifacts",
+      "reason": "no binaries found in the repo",
+      "score": 10
+    },
+    {
+      "details": [
+        "Info: : LICENSE:1"
+      ],
+      "documentation": {
+        "short": "Determines if the project has defined a license.",
+        "url": "https://github.com/ossf/scorecard/blob/7c66ae860f5cf88737999f236978c126657d44e4/docs/checks.md#license"
+      },
+      "name": "License",
+      "reason": "license file detected",
+      "score": 10
+    },
+    {
+      "details": [
+        "Info: GitHub-owned GitHubActions are pinned",
+        "Info: Third-party GitHubActions are pinned",
+        "Info: Dockerfile dependencies are pinned",
+        "Info: no insecure (not pinned by hash) dependency downloads found in Dockerfiles",
+        "Info: no insecure (not pinned by hash) dependency downloads found in shell scripts"
+      ],
+      "documentation": {
+        "short": "Determines if the project has declared and pinned its dependencies.",
+        "url": "https://github.com/ossf/scorecard/blob/7c66ae860f5cf88737999f236978c126657d44e4/docs/checks.md#pinned-dependencies"
+      },
+      "name": "Pinned-Dependencies",
+      "reason": "all dependencies are pinned",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has published a security policy.",
+        "url": "https://github.com/ossf/scorecard/blob/7c66ae860f5cf88737999f236978c126657d44e4/docs/checks.md#security-policy"
+      },
+      "name": "Security-Policy",
+      "reason": "security policy file not detected",
+      "score": 0
+    },
+    {
+      "details": [
+        "Warn: dependabot config file not detected in source location.\n\t\t\tWe recommend setting this configuration in code so it can be easily verified by others.",
+        "Warn: renovatebot config file not detected in source location.\n\t\t\tWe recommend setting this configuration in code so it can be easily verified by others."
+      ],
+      "documentation": {
+        "short": "Determines if the project uses a dependency update tool.",
+        "url": "https://github.com/ossf/scorecard/blob/7c66ae860f5cf88737999f236978c126657d44e4/docs/checks.md#dependency-update-tool"
+      },
+      "name": "Dependency-Update-Tool",
+      "reason": "no update tool detected",
+      "score": 0
+    },
+    {
+      "details": [
+        "Warn: no pull requests merged into dev branch",
+        "Warn: CodeQL tool not detected"
+      ],
+      "documentation": {
+        "short": "Determines if the project uses static code analysis.",
+        "url": "https://github.com/ossf/scorecard/blob/7c66ae860f5cf88737999f236978c126657d44e4/docs/checks.md#sast"
+      },
+      "name": "SAST",
+      "reason": "no SAST tool detected",
+      "score": 0
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project uses fuzzing.",
+        "url": "https://github.com/ossf/scorecard/blob/7c66ae860f5cf88737999f236978c126657d44e4/docs/checks.md#fuzzing"
+      },
+      "name": "Fuzzing",
+      "reason": "project is not fuzzed",
+      "score": 0
+    }
+  ],
+  "date": "2022-09-05",
+  "repo": {
+    "commit": "2f7f2baf205b0caf5b30f9ab665fdce267197fbd",
+    "name": "github.com/substack/text-table"
+  },
+  "score": 4.6,
+  "scorecard": {
+    "commit": "7c66ae860f5cf88737999f236978c126657d44e4",
+    "version": "v4.6.0-29-g7c66ae8"
+  }
+}

@@ -58,6 +58,9 @@ def _extract_fixed_versions(
         for rng in affected.get("ranges") or []:
             if not isinstance(rng, dict):
                 continue
+            rng_type = str(rng.get("type", "")).upper()
+            if rng_type and rng_type not in ("ECOSYSTEM", "SEMVER"):
+                continue
             for ev in rng.get("events") or []:
                 if isinstance(ev, dict) and isinstance(ev.get("fixed"), str):
                     fixed_ver = ev["fixed"].strip()

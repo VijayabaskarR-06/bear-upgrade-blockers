@@ -1,0 +1,6 @@
+step,target_repo,role,new_pairs_covered,cumulative_pairs_covered,total_risk_pairs,cumulative_coverage_pct,distinct_roots_helped,roots_helped
+1,sindresorhus/execa,Gatekeeper + Shared Leaf,10,10,280,3.6,1,semantic-release@26.0.2
+2,chalk/chalk,Gatekeeper + Shared Leaf,8,18,280,6.4,1,semantic-release@26.0.2
+3,sindresorhus/string-width,Gatekeeper + Shared Leaf,7,25,280,8.9,1,semantic-release@26.0.2
+4,alexeyraspopov/picocolors,Shared Leaf,5,30,280,10.7,5,@babel/core@7.26.0; mocha@12.0.3; postcss@8.5.35; semantic-release@26.0.2; stylelint@18.2.0
+5,debug-js/debug,Shared Leaf,5,35,280,12.5,5,@babel/core@7.26.0; mocha@12.0.3; semantic-release@26.0.2; sequelize@6.37.8; socket.io@4.8.4

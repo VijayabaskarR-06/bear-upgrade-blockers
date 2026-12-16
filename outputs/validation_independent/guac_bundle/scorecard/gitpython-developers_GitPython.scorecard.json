@@ -1,0 +1,220 @@
+{
+  "checks": [
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project is \"actively maintained\".",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#maintained"
+      },
+      "name": "Maintained",
+      "reason": "30 commit(s) and 7 issue activity found in the last 90 days -- score normalized to 10",
+      "score": 10
+    },
+    {
+      "details": [
+        "Info: security policy file detected: SECURITY.md:1",
+        "Info: Found linked content: SECURITY.md:1",
+        "Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1",
+        "Info: Found text in security policy: SECURITY.md:1"
+      ],
+      "documentation": {
+        "short": "Determines if the project has published a security policy.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#security-policy"
+      },
+      "name": "Security-Policy",
+      "reason": "security policy file detected",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dangerous-workflow"
+      },
+      "name": "Dangerous-Workflow",
+      "reason": "no dangerous workflow patterns detected",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#code-review"
+      },
+      "name": "Code-Review",
+      "reason": "Found 3/5 approved changesets -- score normalized to 6",
+      "score": 6
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#binary-artifacts"
+      },
+      "name": "Binary-Artifacts",
+      "reason": "no binaries found in the repo",
+      "score": 10
+    },
+    {
+      "details": [
+        "Warn: no GitHub/GitLab publishing workflow detected."
+      ],
+      "documentation": {
+        "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#packaging"
+      },
+      "name": "Packaging",
+      "reason": "packaging workflow not detected",
+      "score": -1
+    },
+    {
+      "details": [
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/zizmor.yml:21",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/zizmor.yml:22",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/alpine-test.yml:14",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/backend-benchmark.yml:14",
+        "Info: found token with 'none' permissions: .github/workflows/codeql.yml:1",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/cygwin-test.yml:14",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/dependencies.yml:14",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/downstream.yml:14",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/git-cli.yml:14",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/lint.yml:14",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/pythonpackage.yml:17",
+        "Info: found token with 'none' permissions: .github/workflows/zizmor.yml:1",
+        "Info: no jobLevel write permissions found"
+      ],
+      "documentation": {
+        "short": "Determines if the project's workflows follow the principle of least privilege.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#token-permissions"
+      },
+      "name": "Token-Permissions",
+      "reason": "GitHub workflow tokens follow principle of least privilege",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#cii-best-practices"
+      },
+      "name": "CII-Best-Practices",
+      "reason": "no effort to earn an OpenSSF best practices badge detected",
+      "score": 0
+    },
+    {
+      "details": [
+        "Info: Possibly incomplete results: error parsing shell code: `foo(` must be followed by `)`: test/fixtures/polyglot:0",
+        "Warn: containerImage not pinned by hash: fuzzing/local-dev-helpers/Dockerfile:4: pin your Docker image by updating python:3.8-bookworm to python:3.8-bookworm@sha256:d411270700143fa2683cc8264d9fa5d3279fd3b6afff62ae81ea2f9d070e390c",
+        "Warn: pipCommand not pinned by hash: fuzzing/local-dev-helpers/Dockerfile:13-23",
+        "Warn: pipCommand not pinned by hash: fuzzing/local-dev-helpers/Dockerfile:13-23",
+        "Warn: pipCommand not pinned by hash: fuzzing/local-dev-helpers/Dockerfile:13-23",
+        "Warn: pipCommand not pinned by hash: build-release.sh:23",
+        "Warn: pipCommand not pinned by hash: fuzzing/oss-fuzz-scripts/build.sh:20",
+        "Warn: pipCommand not pinned by hash: fuzzing/oss-fuzz-scripts/container-environment-bootstrap.sh:115",
+        "Warn: pipCommand not pinned by hash: fuzzing/oss-fuzz-scripts/container-environment-bootstrap.sh:117",
+        "Warn: pipCommand not pinned by hash: .github/workflows/backend-benchmark.yml:52",
+        "Warn: pipCommand not pinned by hash: .github/workflows/backend-benchmark.yml:53",
+        "Warn: pipCommand not pinned by hash: .github/workflows/dependencies.yml:44",
+        "Warn: pipCommand not pinned by hash: .github/workflows/dependencies.yml:45",
+        "Warn: pipCommand not pinned by hash: .github/workflows/dependencies.yml:46",
+        "Warn: pipCommand not pinned by hash: .github/workflows/git-cli.yml:55",
+        "Warn: pipCommand not pinned by hash: .github/workflows/pythonpackage.yml:278",
+        "Info:  28 out of  28 GitHub-owned GitHubAction dependencies pinned",
+        "Info:   6 out of   6 third-party GitHubAction dependencies pinned",
+        "Info:   0 out of   1 containerImage dependencies pinned",
+        "Info:   0 out of  14 pipCommand dependencies pinned"
+      ],
+      "documentation": {
+        "short": "Determines if the project has declared and pinned the dependencies of its build process.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#pinned-dependencies"
+      },
+      "name": "Pinned-Dependencies",
+      "reason": "dependency not pinned by hash detected -- score normalized to 4",
+      "score": 4
+    },
+    {
+      "details": [
+        "Info: project has a license file: LICENSE:0",
+        "Info: FSF or OSI recognized license: BSD 3-Clause \"New\" or \"Revised\" License: LICENSE:0"
+      ],
+      "documentation": {
+        "short": "Determines if the project has defined a license.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#license"
+      },
+      "name": "License",
+      "reason": "license file detected",
+      "score": 10
+    },
+    {
+      "details": [
+        "Info: OSSFuzz integration found",
+        "Info: PythonAtherisFuzzer integration found: fuzzing/fuzz-targets/fuzz_blob.py:1",
+        "Info: PythonAtherisFuzzer integration found: fuzzing/fuzz-targets/fuzz_config.py:20",
+        "Info: PythonAtherisFuzzer integration found: fuzzing/fuzz-targets/fuzz_diff.py:7",
+        "Info: PythonAtherisFuzzer integration found: fuzzing/fuzz-targets/fuzz_repo.py:1",
+        "Info: PythonAtherisFuzzer integration found: fuzzing/fuzz-targets/fuzz_submodule.py:1",
+        "Info: PythonAtherisFuzzer integration found: fuzzing/fuzz-targets/utils.py:1"
+      ],
+      "documentation": {
+        "short": "Determines if the project uses fuzzing.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#fuzzing"
+      },
+      "name": "Fuzzing",
+      "reason": "project is fuzzed",
+      "score": 10
+    },
+    {
+      "details": null,
+      "documentation": {
+        "short": "Determines if the project cryptographically signs release artifacts.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#signed-releases"
+      },
+      "name": "Signed-Releases",
+      "reason": "no releases found",
+      "score": -1
+    },
+    {
+      "details": [
+        "Info: 'allow deletion' disabled on branch 'main'",
+        "Info: 'force pushes' disabled on branch 'main'",
+        "Info: 'branch protection settings apply to administrators' is required to merge on branch 'main'",
+        "Warn: 'stale review dismissal' is disabled on branch 'main'",
+        "Warn: branch 'main' does not require approvers",
+        "Warn: codeowners review is not required on branch 'main'",
+        "Warn: 'last push approval' is disabled on branch 'main'",
+        "Warn: no status checks found to merge onto branch 'main'",
+        "Info: PRs are required in order to make changes on branch 'main'"
+      ],
+      "documentation": {
+        "short": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#branch-protection"
+      },
+      "name": "Branch-Protection",
+      "reason": "branch protection is not maximal on development and all release branches",
+      "score": 3
+    },
+    {
+      "details": [
+        "Info: SAST configuration detected: CodeQL",
+        "Info: all commits (30) are checked with a SAST tool"
+      ],
+      "documentation": {
+        "short": "Determines if the project uses static code analysis.",
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#sast"
+      },
+      "name": "SAST",
+      "reason": "SAST tool is run on all commits",
+      "score": 10
+    }
+  ],
+  "date": "2026-11-30",
+  "repo": {
+    "commit": "1672a16a5516f99abbf583d24a3541538d0d3921",
+    "name": "github.com/gitpython-developers/GitPython"
+  },
+  "score": 8.1,
+  "scorecard": {
+    "commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+    "version": "v5.7.0"
+  }
+}

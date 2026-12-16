@@ -7,6 +7,7 @@ from bear_blockers.analyze import (
     classify_path,
     classify_risk_signal,
     compute_top_interventions,
+    resolve_target_version,
 )
 from bear_blockers.models import (
     DependencyEdge,
@@ -449,5 +450,24 @@ def test_greedy_top_k_intervention_overlap_deduplication() -> None:
     assert steps[1].cumulative_pairs_covered == 4
     assert steps[1].cumulative_coverage_pct == 100.0
     assert sum(s.new_pairs_covered for s in steps) == 4
+
+
+def test_osv_alias_deduplication_merges_fixed_versions() -> None:
+    enr = PackageEnrichment(
+        purl="pkg:pypi/twisted@22.10.0",
+        ecosystem="pypi",
+        name="twisted",
+        version="22.10.0",
+        advisories=[
+            OsvAdvisory(id="GHSA-abc", aliases=["CVE-2026-9999", "PYSEC-2026-1"], fixed_versions=["24.7.0"]),
+            OsvAdvisory(id="PYSEC-2026-1", aliases=["CVE-2026-9999", "GHSA-abc"], fixed_versions=[]),
+        ],
+        is_vulnerable=True,
+    )
+    target, reason, upgrade_type = resolve_target_version(enr)
+    assert target == "24.7.0"
+    assert reason == "osv_fixed_version_recorded"
+    assert upgrade_type == "confirmed_security_fix"
+
 
 

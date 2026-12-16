@@ -1,0 +1,405 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "bear-upgrade-blockers",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "bom-ref": "pkg:npm/sequelize@6.37.8",
+      "name": "sequelize",
+      "version": "6.37.8",
+      "purl": "pkg:npm/sequelize@6.37.8",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sequelize/sequelize"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/debug@4.1.13",
+      "name": "@types/debug",
+      "version": "4.1.13",
+      "purl": "pkg:npm/%40types/debug@4.1.13",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/ms@2.1.0",
+      "name": "@types/ms",
+      "version": "2.1.0",
+      "purl": "pkg:npm/%40types/ms@2.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/node@26.6.12",
+      "name": "@types/node",
+      "version": "26.6.12",
+      "purl": "pkg:npm/%40types/node@26.6.12",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/validator@13.15.11",
+      "name": "@types/validator",
+      "version": "13.15.11",
+      "purl": "pkg:npm/%40types/validator@13.15.11",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/debug@4.4.3",
+      "name": "debug",
+      "version": "4.4.3",
+      "purl": "pkg:npm/debug@4.4.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/debug-js/debug"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/dottie@2.0.7",
+      "name": "dottie",
+      "version": "2.0.7",
+      "purl": "pkg:npm/dottie@2.0.7",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/mickhansen/dottie.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/inflection@1.13.4",
+      "name": "inflection",
+      "version": "1.13.4",
+      "purl": "pkg:npm/inflection@1.13.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/dreamerslab/node.inflection"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/lodash@4.18.1",
+      "name": "lodash",
+      "version": "4.18.1",
+      "purl": "pkg:npm/lodash@4.18.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/lodash/lodash"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/moment-timezone@0.5.48",
+      "name": "moment-timezone",
+      "version": "0.5.48",
+      "purl": "pkg:npm/moment-timezone@0.5.48",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/moment/moment-timezone"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/moment@2.31.0",
+      "name": "moment",
+      "version": "2.31.0",
+      "purl": "pkg:npm/moment@2.31.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/moment/moment"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ms@2.1.3",
+      "name": "ms",
+      "version": "2.1.3",
+      "purl": "pkg:npm/ms@2.1.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/vercel/ms"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/pg-connection-string@2.14.1",
+      "name": "pg-connection-string",
+      "version": "2.14.1",
+      "purl": "pkg:npm/pg-connection-string@2.14.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/brianc/node-postgres"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/retry-as-promised@7.1.1",
+      "name": "retry-as-promised",
+      "version": "7.1.1",
+      "purl": "pkg:npm/retry-as-promised@7.1.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/mickhansen/retry-as-promised"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/semver@7.8.6",
+      "name": "semver",
+      "version": "7.8.6",
+      "purl": "pkg:npm/semver@7.8.6",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/npm/node-semver"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/sequelize-pool@7.1.0",
+      "name": "sequelize-pool",
+      "version": "7.1.0",
+      "purl": "pkg:npm/sequelize-pool@7.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sushantdhiman/sequelize-pool"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/toposort-class@1.0.1",
+      "name": "toposort-class",
+      "version": "1.0.1",
+      "purl": "pkg:npm/toposort-class@1.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/gustavohenke/toposort"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/undici-types@8.9.0",
+      "name": "undici-types",
+      "version": "8.9.0",
+      "purl": "pkg:npm/undici-types@8.9.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/nodejs/undici"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/uuid@8.3.2",
+      "name": "uuid",
+      "version": "8.3.2",
+      "purl": "pkg:npm/uuid@8.3.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/uuidjs/uuid"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/validator@13.15.35",
+      "name": "validator",
+      "version": "13.15.35",
+      "purl": "pkg:npm/validator@13.15.35",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/validatorjs/validator.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/wkx@0.5.0",
+      "name": "wkx",
+      "version": "0.5.0",
+      "purl": "pkg:npm/wkx@0.5.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/cschwarz/wkx"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:npm/%40types/debug@4.1.13",
+      "dependsOn": [
+        "pkg:npm/%40types/ms@2.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40types/ms@2.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40types/node@26.6.12",
+      "dependsOn": [
+        "pkg:npm/undici-types@8.9.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40types/validator@13.15.11",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/debug@4.4.3",
+      "dependsOn": [
+        "pkg:npm/ms@2.1.3"
+      ]
+    },
+    {
+      "ref": "pkg:npm/dottie@2.0.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/inflection@1.13.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/lodash@4.18.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/moment-timezone@0.5.48",
+      "dependsOn": [
+        "pkg:npm/moment@2.31.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/moment@2.31.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/ms@2.1.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/pg-connection-string@2.14.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/retry-as-promised@7.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/semver@7.8.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/sequelize-pool@7.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/sequelize@6.37.8",
+      "dependsOn": [
+        "pkg:npm/%40types/debug@4.1.13",
+        "pkg:npm/%40types/validator@13.15.11",
+        "pkg:npm/debug@4.4.3",
+        "pkg:npm/dottie@2.0.7",
+        "pkg:npm/inflection@1.13.4",
+        "pkg:npm/lodash@4.18.1",
+        "pkg:npm/moment-timezone@0.5.48",
+        "pkg:npm/moment@2.31.0",
+        "pkg:npm/pg-connection-string@2.14.1",
+        "pkg:npm/retry-as-promised@7.1.1",
+        "pkg:npm/semver@7.8.6",
+        "pkg:npm/sequelize-pool@7.1.0",
+        "pkg:npm/toposort-class@1.0.1",
+        "pkg:npm/uuid@8.3.2",
+        "pkg:npm/validator@13.15.35",
+        "pkg:npm/wkx@0.5.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/toposort-class@1.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/undici-types@8.9.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/uuid@8.3.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/validator@13.15.35",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/wkx@0.5.0",
+      "dependsOn": [
+        "pkg:npm/%40types/node@26.6.12"
+      ]
+    }
+  ]
+}
